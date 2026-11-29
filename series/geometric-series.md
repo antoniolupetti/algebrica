@@ -8,193 +8,158 @@ tags:
   - geometric-series
   - series
 ---
-## Definition
+## Definition of a geometric series
 
-A geometric series is based on a [geometric sequence](../geometric-sequence/), where each term is obtained by multiplying the previous term by a constant ratio. It is defined as the following sum:
-
-$$
-\sum_{n=0}^{\infty} r^n
-$$
-
-The value $r$ is the constant factor used to multiply each term to produce the next. If $r = 0$, the series converges to $1$, because all subsequent terms are zero:
-$$
-\sum_{n=0}^{\infty} 0^n = 1 + 0 + 0 + \dots = 1
-$$
-
-If $r = 1$, the series diverges, because the sequence of partial sums grows without bound:
+A geometric series is the sum of the terms of a [geometric sequence](../geometric-sequence/) in which each term after the first is obtained by multiplying the preceding term by a constant $r,$ called the common ratio. If we denote the first term by $a$ and assume that $a,r\in\mathbb{R},$ the series takes the following form:
 
 $$
-s_n = 1 + 1 + \dots + 1 = n + 1 \quad \rightarrow \quad \lim_{n \to \infty} s_n = \infty
+\sum_{n=0}^{\infty} ar^n = a+ar+ar^2+ar^3+\dots \tag{1}
 $$
 
-The geometric series serves as a reference model for analyzing more complex series, because its behavior is well understood and defined. For [series with positive terms](../series-with-positive-terms/), it is used in comparison tests to determine convergence or divergence. If a given series can be bounded above or below by a geometric series, we can often deduce the nature of the series by analogy.
+When $a=0$ in $(1),$ all the terms are zero, so the sum is zero for every $r,$ whereas for $a\ne 0$ the series converges if and only if $|r|\lt 1,$ in which case its sum is:
 
-- - -
+$$\sum_{n=0}^{\infty} ar^n = \frac{a}{1-r} \tag{2}$$
 
-The $n$-th partial sum of a geometric [series](../series/) with $r \ne 0$ and $r \ne 1$ is given by:
-
-$$
-S_n = \sum_{k=0}^{n} r^k = \frac{1 - r^{n+1}}{1 - r}
-$$
-
-This result is obtained starting from:
+To derive $(2),$ we set $a=1$ in $(1)$ and compute the [partial sum](../series/) $s_n$ of the first $n+1$ terms:
 
 $$
-s_n = 1 + r + r^2 + r^3 + \dots + r^n
+s_n = \sum_{k=0}^{n} r^k = 1+r+r^2+\dots+r^n \tag{3}
 $$
 
-Multiplying both sides by $r$, we get:
+Multiplying both sides of $(3)$ by $r,$ we obtain
 
 $$
-\begin{align}
-r \cdot s_n &= r(1 + r + r^2 + \dots + r^n) \\[6pt]
-&= r + r^2 + r^3 + \dots + r^n + r^{n+1} \\[6pt]
-&= 1+ r + r^2 + r^3 + \dots + r^n + r^{n+1} -1 \\[6pt]
-\end{align}
+r s_n = r+r^2+\dots+r^n+r^{n+1} \tag{4}
 $$
 
-In the last term of the equation, we added and subtracted $+1$. This way, the expression from $1 + \dots + r^n$ becomes $s_n$. By substituting the values, we obtain:
+Subtracting $(4)$ from $(3),$ we cancel the terms from $r$ through $r^n$ and obtain:
+
+$$(1-r)s_n=1-r^{n+1} \tag{5}$$
+
+For $r\ne 1,$ dividing both sides of $(5)$ by $1-r$ gives the following partial sum:
+
+$$
+s_n = \frac{1-r^{n+1}}{1-r} \tag{6}
+$$
+
+In the general case $(1),$ we factor out $a$ and apply $(6)$:
 
 $$
 \begin{align}
-r \cdot s_n &= s_n + r^{n+1} - 1 \\[6pt]
-s_n (1 - r) &= 1 - r^{n+1}
+\sum_{k=0}^{n} ar^k &= a\sum_{k=0}^{n} r^k \notag \\[6pt]
+&= a\frac{1-r^{n+1}}{1-r} \tag{7}
 \end{align}
 $$
 
-and finally:
+If $r=1,$ each of the first $n+1$ terms equals $a,$ so their sum is:
+
+$$s_n = (n+1)a$$
+
+Together with $(7),$ this determines the partial sum for every common ratio $r.$
+
+## Convergence, divergence, and oscillation
+
+The partial sums of $(1)$ may [converge to a finite limit](../convergent-and-divergent-sequences/), tend to infinity, or oscillate without approaching a limit. To determine when the series converges, we examine how the limit of its partial sums depends on $r.$ We first assume that $a\ne 0$ and distinguish three cases:
 
 $$
-s_n = \frac{1 - r^{n+1}}{1 - r} \quad \text{for } r \ne 1
+\begin{align}
+|r| &\lt 1 \tag{8} \\[6pt]
+r &\ge 1 \tag{9} \\[6pt]
+r &\le -1 \tag{10}
+\end{align}
 $$
 
-> The condition $r \ne 1$ is essential; otherwise, the denominator becomes zero and the formula is undefined.
+In case $(8),$ the partial sums in $(7)$ approach a finite limit because $r^{n+1}$ tends to zero, so the series converges to the sum given in $(2)$:
+
+$$
+\begin{align}
+\sum_{k=0}^{\infty} ar^k
+&= \lim_{n\to\infty} a\frac{1-r^{n+1}}{1-r} \notag \\[6pt]
+&= \frac{a}{1-r} \notag
+\end{align}
+$$
+
+In case $(9),$ since $r\ge 1,$ all the terms have the same sign as $a$ and their [absolute values](../absolute-value/) are at least $|a|,$ so the absolute value of the partial sum satisfies the inequality:
+
+$$|s_n|\ge (n+1)|a|\tag{11}$$
+
+By $(11),$ the series diverges to $+\infty$ when $a\gt 0$ and to $-\infty$ when $a\lt 0.$
+
+There are two possibilities in case $(10).$ When $r=-1,$ the terms $a$ and $-a$ cancel in pairs, so the even-indexed partial sums equal $a$ and the odd-indexed partial sums are zero. When $r\lt -1,$ the factor $r^{n+1}$ alternates in sign and grows without bound in absolute value. It follows from $(7)$ that if $a\gt 0,$ the even-indexed partial sums tend to $+\infty$ and the odd-indexed partial sums tend to $-\infty.$ If $a\lt 0,$ the two limits are reversed. For both $r=-1$ and $r\lt -1,$ the sequence of partial sums $s_n$ has no limit and the series diverges by oscillation.
+
+To see how the partial sums oscillate when $r\lt -1,$ we set $a=1$ and $r=-2$ in $(1)$ to obtain the series:
+
+$$
+\sum_{k=0}^{\infty}(-2)^k = 1-2+4-8+16-\dots
+$$
+
+Formula $(7)$ gives the partial sum:
+
+$$s_n=\frac{1-(-2)^{n+1}}{3} \tag{12}$$
+
+In $(12),$ the even-indexed partial sums increase toward $+\infty,$ beginning with $1,3,11,\dots,$ while the odd-indexed partial sums decrease toward $-\infty,$ beginning with $-1,-5,-21,\dots.$ Since the two subsequences have different limits, the sequence of partial sums has no limit and the series diverges by oscillation.
 
 - - -
 
-When $|r| < 1$ the geometric series converges, because the terms decrease in absolute value. The infinite sum is computed using the formula:
+As an example, we compute the sum of the following series:
 
 $$
-\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r}
+S = \sum_{n=0}^{\infty} \frac{3^n+4^n}{5^n} \tag{13}
 $$
 
-This result holds because $\lim_{n \to \infty} r^{n+1} = 0$ when $|r| < 1$, which simplifies the formula for the partial sum:
+We first split the general term of $(13)$ as follows:
 
 $$
-s_n = \frac{1 - r^{n+1}}{1 - r} \quad \rightarrow \quad \lim_{n \to \infty} s_n = \frac{1}{1 - r}
+\frac{3^n+4^n}{5^n}
+= \left(\frac{3}{5}\right)^n + \left(\frac{4}{5}\right)^n
 $$
 
-A geometric series may have a first term different from $1$. Multiplying every term by a constant $a$ gives the general form:
+We can therefore express $(13)$ as the sum of two geometric series, each with first term $1,$ whose common ratios $3/5$ and $4/5$ satisfy $(8),$ so both series converge. To compute $S,$ we apply $(2)$ to each series and use the linearity of summation to add the results, obtaining the sum $15/2$:
 
 $$
-\sum_{n=0}^{\infty} ar^n = a + ar + ar^2 + \dots
+\begin{align}
+S &= \sum_{n=0}^{\infty}\left(\frac{3}{5}\right)^n
+   + \sum_{n=0}^{\infty}\left(\frac{4}{5}\right)^n \notag \\[6pt]
+  &= \frac{1}{1-\frac{3}{5}} + \frac{1}{1-\frac{4}{5}} \notag \\[6pt]
+  &= \frac{5}{2}+5 = \frac{15}{2} \notag
+\end{align}
 $$
 
-The constant $a$ factors out of the sum, so the partial sum follows from the case with first term $1$:
+## Applications of geometric series
+
+Geometric series have several practical applications. For instance, treating the common ratio $r$ in $(2)$ as a variable $x$ gives us a first example of a [power series](../power-series/). In general, a power series centered at $x_0$ has the following form:
 
 $$
-S_n = a\frac{1 - r^{n+1}}{1 - r}
+\sum_{n=0}^{\infty} c_n(x-x_0)^n \tag{14}
 $$
 
-When $|r| < 1$ the series converges, and its sum is:
+Setting $x_0=0$ and $c_n=1$ for every $n$ in $(14)$ gives the geometric series with first term $1$ and common ratio $x,$ whose sum for $|x|\lt 1$ is given by $(2)$:
 
 $$
-\sum_{n=0}^{\infty} ar^n = \frac{a}{1 - r}
+\sum_{n=0}^{\infty} x^n = \frac{1}{1-x} \tag{15}
 $$
 
-A nonzero constant $a$ scales every term by the same factor, so it changes the value of the limit but not whether the series converges. In general, when the index starts at a value $n > 0$, for example $\alpha$, the formula for the sum of the geometric series becomes:
+By $(8),$ the interval of convergence of $(15)$ is $(-1,1),$ so its radius of convergence is $1.$ Geometric series are also useful for studying other series by comparison. Suppose we have a series of the form:
+
+$$\sum u_n \tag{16}$$
+
+If $0\le u_n\le Cq^n$ for all sufficiently large $n,$ with $C\gt 0$ and $0\lt q\lt 1,$ then $(16)$ converges by [comparison](../series-with-positive-terms/) with the geometric series $\sum Cq^n.$ This bound underlies the [ratio](../ratio-test-for-series-convergence/) and [root tests](../root-test-for-series-convergence/) discussed in their respective entries. If instead, from some index onward, each term $u_n$ is at least as large as the corresponding term of a divergent geometric series with positive terms, then $\sum u_n$ also diverges to $+\infty.$
+
+Another application of $(2)$ is to express a [repeating decimal](../rational-numbers/) as a fraction in lowest terms. Consider $0.\overline{12},$ where the first block of digits $12$ contributes twelve hundredths and each successive block contributes one hundredth as much as the preceding one. We can express this repeating decimal as the following series:
 
 $$
-\sum_{n=\alpha}^{\infty} r^n = \frac{r^{\alpha}}{1 - r}
+0.\overline{12} = \frac{12}{100}+\frac{12}{100^2}+\dots
+= \sum_{n=1}^{\infty}\frac{12}{100^n} \tag{17}
 $$
 
-- - -
-
-When $r > 1$ the geometric series diverges, because the terms $r^n$ grow without bound as $n \to \infty$, and so does the sequence of partial sums:
+Series $(17)$ has first term $12/100$ and common ratio $1/100,$ and since the ratio satisfies $(8),$ we can apply $(2)$ to obtain the equivalent fraction $4/33$:
 
 $$
-\lim_{n \to \infty} s_n = \lim_{n \to \infty} \sum_{k=0}^{n} r^k = \infty
+\begin{align}
+0.\overline{12}
+&= \frac{12/100}{1-1/100} \notag \\[6pt]
+&= \frac{12}{99} = \frac{4}{33} \tag{18}
+\end{align}
 $$
 
-Since the terms do not tend to zero and their sum grows without bound, the series does not have a finite limit and therefore diverges.
-
-- - -
-
-When $r \leq -1$ the limit of $s_n$ does not exist, and the series is indeterminate. The terms $r^n$ alternate in sign and grow in magnitude, so the partial sums $s_n$ oscillate without approaching any finite value, and the series neither converges nor diverges to infinity. For example, if $r = -2$, the terms become:
-
-$$
-1 - 2 + 4 - 8 + 16 - \dots
-$$
-
-and the partial sums fluctuate without stabilizing.
-
-A different behavior appears at the boundary $r = -1$, where the terms keep a constant magnitude instead of growing:
-
-$$
-1 - 1 + 1 - 1 + \dots
-$$
-
-The partial sums alternate between $1$ and $0$, so they stay bounded yet still fail to approach a single value. The series is indeterminate, like every case with $r \leq -1$.
-
-- - -
-
-Therefore, we can conclude that the series:
-
-+ converges if $|r| < 1$ and its sum is $\dfrac{1}{1 - r}$ when the index starts at a value $n = 0$, or $\dfrac{r^\alpha}{1 - r}$ when the index starts at a value $n > 0$;
-+ diverges to $+\infty$ if $r \geq 1$;
-+ is indeterminate if $r \leq -1$.
-
-## Relation to power series
-
-Replacing the common ratio with a variable $x$ turns the geometric series into a [power series](../power-series/):
-
-$$
-\sum_{n=0}^{\infty} x^n = \frac{1}{1 - x} \quad \text{for } |x| < 1
-$$
-
-This is the simplest power series, the one whose coefficients are all equal to $1$, and the condition $|x| < 1$ gives it a radius of convergence equal to $1$. The same identity supports the [ratio test](../ratio-test-for-series-convergence/) and the [root test](../root-test-for-series-convergence/), which establish the convergence of a general series by comparing it to a geometric one.
-
-## Example
-
-We study the following geometric series and compute its sum.
-
-$$\sum_{n=0}^{\infty} \frac{3^n + 4^n}{5^n}$$
-
-By the linearity of summation, we can rewrite the series as the sum of two geometric series:
-
-$$\sum_{n=0}^{\infty} \left( \frac{3}{5} \right)^n +  \sum_{n=0}^{\infty} \left( \frac{4}{5} \right)^n$$
-
-The common ratio of both series is $< 1$, so by the properties of geometric series both converge. The sum of a geometric series is given by:
-
-$$
-\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r}
-$$
-
-We have:
-
-$$\sum_{n=0}^{\infty} \left( \frac{3}{5} \right)^n = \frac{1}{1 - \frac{3}{5}} = \frac{1}{\frac{2}{5}} = \frac{5}{2}$$
-
-$$\sum_{n=0}^{\infty} \left( \frac{4}{5} \right)^n = \frac{1}{1 - \frac{4}{5}} = \frac{1}{\frac{1}{5}} = 5$$
-
-By adding the two values, we obtain:
-
-$$\frac{5}{2} + 5 = \frac{15}{2}$$
-
-Therefore, the series converges and its sum is:
-$$ \frac{15}{2} $$
-
-## Repeating decimals
-
-A decimal with an infinitely repeating pattern can be written as a geometric series, which turns it into a ratio of two integers. Consider the number $0.\overline{12} = 0.121212\dots$, where the block $12$ repeats without end. It can be expressed as:
-
-$$
-0.\overline{12} = \sum_{n=1}^{\infty} \frac{12}{100^n}
-$$
-
-This is a geometric series with first term $a=\frac{12}{100}$ and common ratio $r=\frac{1}{100}$. Since $|r| < 1$, the series converges, and applying the formula for the sum gives:
-
-$$
-0.\overline{12} = \frac{\frac{12}{100}}{1 - \frac{1}{100}} = \frac{\frac{12}{100}}{\frac{99}{100}} = \frac{12}{99} = \frac{4}{33}
-$$
-
-The same procedure rewrites any repeating decimal as a fraction, which shows that every such number is [rational](../rational-numbers/).
+If the repeating block has $m$ digits, each repetition shifts the block $m$ places to the right. The geometric series representing the repeating part therefore has common ratio $10^{-m}.$ Its sum is rational by $(2)$ and remains rational when we add any nonrepeating part, which has finitely many digits.
