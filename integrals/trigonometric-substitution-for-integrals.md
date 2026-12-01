@@ -12,407 +12,284 @@ tags:
   - right-triangle
   - trigonometric-substitution
 ---
-## How trigonometric substitution works
+## Introduction
 
-Trigonometric substitution is a method for evaluating [integrals](../indefinite-integrals/) that contain [square roots](../radicals/) of quadratic expressions. Certain algebraic forms become considerably easier to handle once they are rewritten through the [Pythagorean identities](../pythagorean-identity/) of trigonometry. The method consists in a change of variables $x = \phi(\theta)$ chosen so that the quadratic expression under the radical is transformed into the square of a trigonometric function in the new variable.
+Trigonometric substitution allows us to evaluate [integrals involving the square root of a quadratic expression](../integrals-of-irrational-functions/) by introducing a variable $\theta$ and choosing a [substitution](../integration-by-substitution/) $x = \phi(\theta)$ so that a trigonometric identity turns the radicand into a perfect square. For $a \gt 0,$ the radical has one of the following three standard forms:
 
-After an appropriate algebraic manipulation, many integrals in elementary calculus can be reduced to one of the following canonical forms, with $a > 0$:
+$$
+\begin{align}
+\sqrt{a^2 - x^2} &\qquad x \in [-a, a] \tag{1}\\[6pt]
+\sqrt{x^2 + a^2} &\qquad x \in \mathbb{R} \tag{2}\\[6pt]
+\sqrt{x^2 - a^2} &\qquad x \in (-\infty, -a] \cup [a, +\infty) \tag{3}
+\end{align}
+$$
 
-$$\sqrt{a^2 - x^2} \qquad \sqrt{x^2 + a^2} \qquad \sqrt{x^2 - a^2}$$
+To choose a substitution, we factor $a^2$ out of the radicand, which in $(1)$ leaves the factor $1-(x/a)^2,$ which suggests setting $x/a=\sin\theta.$ The same reasoning, applied to the [Pythagorean identities](../pythagorean-identity/), leads us to use the [tangent](../tangent-and-cotangent/) in $(2)$ and the [secant](../secant-and-cosecant/) in $(3):$
 
-For the radical to be real-valued, the variable $x$ must lie in the corresponding domain:
+$$
+\begin{align}
+x = a\sin\theta &\qquad 1 - \sin^2\theta = \cos^2\theta \\[6pt]
+x = a\tan\theta &\qquad 1 + \tan^2\theta = \sec^2\theta \\[6pt]
+x = a\sec\theta &\qquad \sec^2\theta - 1 = \tan^2\theta
+\end{align}
+$$
 
-+ $\sqrt{a^2 - x^2}$ requires $x \in [-a, a]$.
-+ $\sqrt{x^2 + a^2}$ is defined for every $x \in \mathbb{R}$.
-+ $\sqrt{x^2 - a^2}$ requires $x \in (-\infty, -a] \cup [a, +\infty)$.
+For each interval of integration, we choose a range of values for $\theta$ on which the substitution is [invertible](../inverse-function/) and the sign of the function being squared can be determined. For example, in $(1)$ we take $\theta \in [-\pi/2,\pi/2],$ where $\cos\theta \geq 0,$ so the radical reduces to $a\cos\theta.$
 
-These restrictions are essential, since they determine not only where the integrand is defined, but also the admissible range of the auxiliary [angle](../angles-and-angular-measure/) $\theta$ introduced in the substitution. In particular, the choice of the [interval](../intervals/) for $\theta$ ensures that inverse trigonometric functions are well defined and that absolute values arising from square roots can be handled consistently. Each of these expressions is naturally linked to a Pythagorean identity:
+In practice, the expression under the [square root](../radicals/) rarely appears in one of the standard forms above. A common preliminary step is to [complete the square](../completing-the-square/) in a quadratic expression $ax^2 + bx + c$ to reduce it to one of the standard cases. For example, to complete the square in $x^2 + 4x + 5,$ we write:
 
-$$1 - \sin^2\theta = \cos^2\theta$$
+$$
+\begin{align}
+x^2 + 4x + 5 &= (x^2 + 4x + 4) + 1 \\[6pt]
+             &= (x + 2)^2 + 1
+\end{align}
+$$
 
-$$1 + \tan^2\theta = \sec^2\theta$$
+Setting $u = x + 2$ puts the radical in the form $(2)$ with $a = 1:$
 
-$$\sec^2\theta - 1 = \tan^2\theta$$
+$$
+\begin{align}
+\sqrt{x^2 + 4x + 5} &= \sqrt{(x + 2)^2 + 1} \\[6pt]
+                    &= \sqrt{u^2 + 1}
+\end{align}
+$$
 
-> The substitution in each case is chosen so that the term inside the square root matches the left-hand side of one of these identities, which turns the radical into an expression without radicals. Integrals involving rational functions of $\sin x$ and $\cos x$ are instead usually treated through the [Weierstrass substitution](../the-weierstrass-substitution/), which transforms trigonometric expressions into rational functions of a new variable.
+In terms of this variable, we can then use the substitution $u = \tan\theta.$ The substitutions chosen for $(1),$ $(2)$ and $(3)$ also have a geometric interpretation. If $y$ denotes the value of the radical, squaring gives the equations of three [conics](../introduction-to-conics/), one [circle](../circumference/) and two hyperbolas:
+
+$$
+\begin{align}
+x^2 + y^2 &= a^2 \tag{4}\\[6pt]
+y^2 - x^2 &= a^2 \tag{5}\\[6pt]
+x^2 - y^2 &= a^2 \tag{6}
+\end{align}
+$$
+
+Since $y$ is a square root, we consider only the part of each conic for which $y \geq 0.$
 
 - - -
 
-In practice, the expression under the square root is rarely presented in one of the three canonical forms straight away. A common preliminary step is to rewrite a general quadratic $ax^2 + bx + c$ in a form that matches one of the standard patterns, by [completing the square](../completing-the-square/). For instance, $x^2 + 4x + 5$ becomes $(x + 2)^2 + 1$ after completing the square, which is of the form $u^2 + a^2$ with $u = x + 2$ and $a = 1$. Once the quadratic has been rewritten in this way, a simple substitution $u = x + k$ reduces the integral to one of the three cases described below, and the appropriate trigonometric substitution can then be applied.
+In the first quadrant, the equations of the conics $(4)$–$(6)$ can also be read as relations among the side lengths of a [right triangle](../right-triangle-trigonometry/). When $0 \lt x \lt a,$ equation $(4)$ gives $x$ and $y$ as the lengths of the legs and $a$ as the length of the hypotenuse.
 
-> Recognising this preliminary step often determines which substitution is needed. When the integrand does not immediately match a familiar pattern, the rewriting by completing the square is what makes the correct case visible.
+![Fig. 1](svg/trigonometric-substitution-for-integrals-1.svg)
 
-## From substitutions to geometry
+Taking $\theta$ to be the angle opposite the side of length $x,$ we can read the following ratios from the figure:
 
-From a geometric point of view, these substitutions can be interpreted as parametrisations of [conic sections](../introduction-to-conics/). The correspondence between each Pythagorean identity and the curve it describes is the following.
+$$
+\begin{align}
+\sin\theta &= \frac{x}{a} \\[6pt]
+\cos\theta &= \frac{y}{a} = \frac{\sqrt{a^2-x^2}}{a}
+\end{align}
+$$
 
-+ The identity $\sin^2\theta + \cos^2\theta = 1$ corresponds to the [unit circle](../unit-circle/) and underlies the case $\sqrt{a^2 - x^2}$.
-+ The identities $1 + \tan^2\theta = \sec^2\theta$ and $\sec^2\theta - 1 = \tan^2\theta$ are related to the geometry of the [hyperbola](../hyperbola/) $x^2 - y^2 = a^2$, and underlie the forms $\sqrt{x^2 + a^2}$ and $\sqrt{x^2 - a^2}$.
-
-Trigonometric substitution can therefore be understood as a geometric reparametrisation of quadratic curves, and not only as an algebraic device.
+For the [hyperbola](../hyperbola/) $(5)$ we have $x^2+a^2=y^2.$ When $x \gt 0,$ the hypotenuse has length $y,$ and taking $\theta$ opposite the side of length $x$ gives $\tan\theta=x/a.$ For $(6)$ the relation is $a^2+y^2=x^2.$ When $x \gt a,$ the hypotenuse has length $x,$ and taking $\theta$ to be the acute angle adjacent to the side of length $a$ gives $\sec\theta=x/a.$
 
 ## The form $\sqrt{a^2 - x^2}$
 
-When the integrand contains an expression of the form $\sqrt{a^2 - x^2}$, the appropriate trigonometric substitution reflects the Pythagorean identity $1 - \sin^2\theta = \cos^2\theta$, which itself follows from the fundamental relation between [sine and cosine](../sine-and-cosine/). Set:
+We now examine $(1)$ in more detail, with the radical giving the vertical coordinate of a point on the upper semicircle defined by $(4).$ To express both coordinates in terms of $\theta,$ we set:
 
-$$x = a\sin\theta$$
+$$
+x = a\sin\theta \qquad -\frac{\pi}{2} \leq \theta \leq \frac{\pi}{2} \tag{7}
+$$
 
-so that the algebraic quantity under the square root can be rewritten in terms of a trigonometric [function](../functions/). Differentiating both sides with respect to $\theta$:
-
-$$dx = a\cos\theta \ d\theta$$
-
-Substituting $x = a\sin\theta$ into the radical expression:
-
-$$\sqrt{a^2 - x^2} = \sqrt{a^2 - a^2\sin^2\theta}$$
-
-Factoring $a^2$ from the expression inside the radical yields:
-
-$$\sqrt{a^2(1 - \sin^2\theta)}$$
-
-Using the identity $1 - \sin^2\theta = \cos^2\theta$, this becomes:
-
-$$\sqrt{a^2\cos^2\theta} = a\sqrt{\cos^2\theta} = a|\cos\theta|$$
-
-To avoid ambiguity related to the absolute value, the angle $\theta$ is customarily restricted to the interval:
-
-$$\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$$
-
-since on this interval $\cos\theta \geq 0$. Under this restriction, the absolute value is no longer necessary, and the radical simplifies to:
-
-$$\sqrt{a^2 - x^2} = a\cos\theta$$
-
-Returning to the original variable $x$, the relationships implied by the substitution can be written explicitly as:
-
-$$\sin\theta = \frac{x}{a} \qquad \cos\theta = \frac{\sqrt{a^2 - x^2}}{a}$$
-
-The angle can be expressed through the [arcsine](../arcsine-function/):
-
-$$\theta = \arcsin\left(\frac{x}{a}\right)$$
-
-These relations allow the final result of the integration to be expressed entirely in terms of the original variable.
-
-> A geometric interpretation is often helpful. If $\sin\theta = x/a$, a [right triangle](../right-triangle-trigonometry/) with hypotenuse $a$, opposite side $x$, and adjacent side $\sqrt{a^2 - x^2}$ encodes the relevant identities.
-
-The standard correspondences for $\sqrt{a^2 - x^2}$ can be summarised as follows:
-
-+ Radical form: $\sqrt{a^2 - x^2}$.
-+ Substitution: $x = a\sin\theta$.
-+ Identity used: $1 - \sin^2\theta = \cos^2\theta$.
-
-## Geometric interpretation
-
-When working with trigonometric substitutions, it is often useful to visualise the relationship between $\theta$ and $x$ through a right triangle. Reading the values of the trigonometric functions directly from the sides of the triangle removes the need to solve for $\theta$ explicitly.
-
-![Img. 1](svg/trigonometric-substitution-for-integrals-1.svg)
-
-From $x = a\sin\theta$, a right triangle is constructed where:
-
-+ the hypotenuse is $a$,
-+ the opposite side is $x$,
-+ the adjacent side is $\sqrt{a^2 - x^2}$.
-
-Since $\sin\theta = x/a$, it follows that $\cos\theta = \sqrt{a^2 - x^2}/a$. This geometric representation allows all trigonometric functions of $\theta$ to be rewritten directly in terms of $x$.
-
-> The same construction applies to the other two standard forms. For $\sqrt{x^2 + a^2}$ the triangle has opposite side $x$, adjacent side $a$, and hypotenuse $\sqrt{x^2 + a^2}$; for $\sqrt{x^2 - a^2}$ the hypotenuse becomes $x$, the adjacent side $a$, and the opposite side $\sqrt{x^2 - a^2}$. In each case the triangle is built directly from the substitution and serves as a guide for the back-substitution step.
-
-## Example 1
-
-Evaluate the following integral:
-
-$$\int \sqrt{a^2 - x^2} \ dx \qquad (a > 0)$$
-
-Since the integrand contains the expression $\sqrt{a^2 - x^2}$, introduce the trigonometric substitution:
-
-$$x = a\sin\theta \qquad \theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$$
-
-so that the identity $1 - \sin^2\theta = \cos^2\theta$ applies with $\cos\theta \geq 0$ on this interval. Differentiating the substitution gives:
-
-$$dx = a\cos\theta \ d\theta$$
-
-The radical rewrites as:
-
-$$\sqrt{a^2 - x^2} = \sqrt{a^2 - a^2\sin^2\theta} = a\sqrt{1 - \sin^2\theta} = a\cos\theta$$
-
-Substituting everything into the integral:
+Under the substitution $(7),$ the factor $1-\sin^2\theta=\cos^2\theta$ appears under the square root. The cosine is nonnegative on the chosen interval, so we obtain:
 
 $$
 \begin{align}
-\int \sqrt{a^2 - x^2} \ dx &= \int (a\cos\theta)(a\cos\theta \ d\theta) \\[6pt]
-                          &= a^2 \int \cos^2\theta \ d\theta
+\sqrt{a^2-x^2} &= \sqrt{a^2(1-\sin^2\theta)} \\[6pt]
+               &= a|\cos\theta| \\[6pt]
+               &= a\cos\theta \tag{8}
 \end{align}
 $$
 
-To integrate $\cos^2\theta$, use the [double-angle identity](../reduction-formulas-and-reference-angles/):
+To integrate the radical in $(8),$ we obtain $dx=a\cos\theta \ d\theta$ from $(7).$ The product of the radical and the [differential](../differential-of-a-function/) is therefore $a^2\cos^2\theta \ d\theta.$ The [double-angle formula for cosine](../trigonometric-identities/) allows us to integrate term by term:
 
-$$\cos^2\theta = \frac{1 + \cos 2\theta}{2}$$
+$$
+\begin{align}
+\int \sqrt{a^2-x^2} \ dx
+    &= a^2\int \cos^2\theta \ d\theta \\[6pt]
+    &= \frac{a^2}{2}\int (1+\cos 2\theta) \ d\theta \\[6pt]
+    &= \frac{a^2}{2}\theta+\frac{a^2}{4}\sin 2\theta+c \tag{9}
+\end{align}
+$$
 
-Therefore:
+To express $(9)$ in terms of $x,$ we find the angle from $(7)$ and use $(8)$ in the double-angle formula for sine:
 
-$$a^2 \int \cos^2\theta \ d\theta = \frac{a^2}{2}\int (1 + \cos 2\theta) \ d\theta$$
+$$
+\begin{align}
+\theta &= \arcsin\left(\frac{x}{a}\right) \\[6pt]
+\sin 2\theta &= 2\sin\theta\cos\theta
+              = \frac{2x\sqrt{a^2-x^2}}{a^2}
+\end{align}
+$$
 
-Integrating term by term:
+Evaluating the integral therefore gives:
 
-$$\frac{a^2}{2}\theta + \frac{a^2}{4}\sin 2\theta + c$$
-
-Returning to the variable $x$, the substitution $x = a\sin\theta$ gives:
-
-$$\theta = \arcsin\left(\frac{x}{a}\right)$$
-
-Using the identity $\sin 2\theta = 2\sin\theta\cos\theta$ together with:
-
-$$\sin\theta = \frac{x}{a} \qquad \cos\theta = \frac{\sqrt{a^2 - x^2}}{a}$$
-
-one obtains:
-
-$$\sin 2\theta = 2 \cdot \frac{x}{a} \cdot \frac{\sqrt{a^2 - x^2}}{a} = \frac{2x\sqrt{a^2 - x^2}}{a^2}$$
-
-Substituting back:
-
-$$\frac{a^2}{2}\theta + \frac{a^2}{4}\sin 2\theta = \frac{a^2}{2}\arcsin\left(\frac{x}{a}\right) + \frac{x}{2}\sqrt{a^2 - x^2}$$
-
-The result is:
-
-$$\int \sqrt{a^2 - x^2} \ dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\arcsin\left(\frac{x}{a}\right) + c$$
-
-> The integral has been reduced to a trigonometric form, evaluated through standard identities, and finally rewritten entirely in terms of the original variable $x$.
+$$
+\int \sqrt{a^2-x^2} \ dx
+= \frac{x}{2}\sqrt{a^2-x^2}+\frac{a^2}{2}\arcsin\left(\frac{x}{a}\right)+c
+$$
 
 ## The form $\sqrt{x^2 + a^2}$
 
-When the integrand contains an expression of the form $\sqrt{x^2 + a^2}$, a substitution based on the Pythagorean identity:
+For $(2),$ the triangle associated with the hyperbola $(5)$ suggests the substitution $\tan\theta=x/a.$ To extend it to every $x\in\mathbb{R},$ we choose the interval on which the tangent increases from $-\infty$ to $+\infty:$
 
-$$1 + \tan^2\theta = \sec^2\theta$$
+$$
+x=a\tan\theta \qquad -\frac{\pi}{2}\lt\theta\lt\frac{\pi}{2} \tag{10}
+$$
 
-is convenient. This identity relates the [tangent](../tangent-and-cotangent/) and the [secant](../secant-and-cosecant/). Set $x = a\tan\theta$ so that the quadratic expression inside the square root can be rewritten in terms of a trigonometric function. Differentiating both sides with respect to $\theta$:
-
-$$dx = a\sec^2\theta \ d\theta$$
-
-Substituting $x = a\tan\theta$ into the radical expression:
-
-$$\sqrt{x^2 + a^2} = \sqrt{a^2\tan^2\theta + a^2}$$
-
-Factoring $a^2$ from the expression inside the square root:
-
-$$\sqrt{a^2(\tan^2\theta + 1)}$$
-
-Using the identity $1 + \tan^2\theta = \sec^2\theta$, this becomes:
-
-$$\sqrt{a^2\sec^2\theta} = a\sqrt{\sec^2\theta} = a|\sec\theta|$$
-
-To eliminate the ambiguity introduced by the absolute value, the angle $\theta$ is restricted to:
-
-$$\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$$
-
-since on this interval $\cos\theta > 0$ and therefore $\sec\theta > 0$. Under this restriction, the radical simplifies to:
-
-$$\sqrt{x^2 + a^2} = a\sec\theta$$
-
-Returning to the original variable $x$, the relationships implied by the substitution can be written explicitly as:
-
-$$\tan\theta = \frac{x}{a} \qquad \sec\theta = \frac{\sqrt{x^2 + a^2}}{a} \qquad \theta = \arctan\left(\frac{x}{a}\right)$$
-
-> The geometric interpretation is immediate. From the relation $\tan\theta = x/a$, a right triangle can be constructed in which the adjacent side has length $a$, the opposite side has length $x$, and the hypotenuse, by the [Pythagorean theorem](../pythagorean-theorem/), has length $\sqrt{x^2 + a^2}$. The triangle provides a geometric picture of the substitution and clarifies why the radical expression collapses into a trigonometric function.
-
-The standard correspondences for $\sqrt{x^2 + a^2}$ can be summarised as follows:
-
-+ Radical form: $\sqrt{x^2 + a^2}$.
-+ Substitution: $x = a\tan\theta$.
-+ Identity used: $1 + \tan^2\theta = \sec^2\theta$.
-
-## Example 2
-
-Evaluate the following integral:
-
-$$\int \frac{dx}{\sqrt{x^2 + a^2}} \qquad (a > 0)$$
-
-Since the integrand contains $\sqrt{x^2 + a^2}$, introduce the trigonometric substitution:
-
-$$x = a\tan\theta \qquad \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$$
-
-so that the identity $1 + \tan^2\theta = \sec^2\theta$ applies with $\sec\theta > 0$ on this interval. Differentiating the substitution gives:
-
-$$dx = a\sec^2\theta \ d\theta$$
-
-The radical rewrites as:
+Applying the identity $1+\tan^2\theta=\sec^2\theta$ to the radical gives:
 
 $$
 \begin{align}
-\sqrt{x^2 + a^2} &= \sqrt{a^2\tan^2\theta + a^2} \\[6pt]
-                 &= a\sqrt{\tan^2\theta + 1} \\[6pt]
-                 &= a\sec\theta
+\sqrt{x^2+a^2} &= a\sqrt{1+\tan^2\theta} \\[6pt]
+               &= a|\sec\theta| \\[6pt]
+               &= a\sec\theta \tag{11}
 \end{align}
 $$
 
-Substituting everything into the integral:
+Differentiating $(10)$ gives $dx=a\sec^2\theta \ d\theta,$ and to return to $x$ after integration, we use $(10)$ to obtain $\theta=\arctan(x/a)$ and $(11)$ to express the secant as $\sec\theta=\sqrt{x^2+a^2}/a.$ As an example, consider the following integral:
 
-$$\int \frac{dx}{\sqrt{x^2 + a^2}} = \int \frac{a\sec^2\theta}{a\sec\theta} \ d\theta = \int \sec\theta \ d\theta$$
+$$\int \frac{dx}{\sqrt{x^2+a^2}}$$
 
-To evaluate $\int \sec\theta \ d\theta$, multiply the integrand by $(\sec\theta + \tan\theta)/(\sec\theta + \tan\theta)$:
+Using the differential obtained from $(10)$ and substituting $(11)$ into the denominator gives:
 
 $$
 \begin{align}
-\int \sec\theta \ d\theta &= \int \frac{\sec\theta(\sec\theta + \tan\theta)}{\sec\theta + \tan\theta} \ d\theta \\[6pt]
-                          &= \int \frac{\sec^2\theta + \sec\theta\tan\theta}{\sec\theta + \tan\theta} \ d\theta
+\int \frac{dx}{\sqrt{x^2+a^2}}
+    &= \int \frac{a\sec^2\theta}{a\sec\theta} \ d\theta \\[6pt]
+    &= \int \sec\theta \ d\theta \tag{12}
 \end{align}
 $$
 
-Setting $u = \sec\theta + \tan\theta$ gives $du = (\sec^2\theta + \sec\theta\tan\theta) \ d\theta$, so the numerator is exactly $du$ and the integral reduces to:
+To integrate the secant, observe that the [derivative](../derivatives/) of $\sec\theta+\tan\theta$ is:
 
-$$\int \frac{du}{u} = \ln|u| + c = \ln|\sec\theta + \tan\theta| + c$$
+$$\sec\theta\tan\theta+\sec^2\theta$$
 
-Returning to the variable $x$, using:
+We can therefore write $(12)$ as:
 
-$$\tan\theta = \frac{x}{a} \qquad \sec\theta = \frac{\sqrt{x^2 + a^2}}{a}$$
+$$
+\begin{align}
+\int \sec\theta \ d\theta
+    &= \int \frac{\sec\theta\tan\theta+\sec^2\theta}{\sec\theta+\tan\theta} \ d\theta \\[6pt]
+    &= \ln|\sec\theta+\tan\theta|+c \tag{13}
+\end{align}
+$$
 
-one obtains:
+Equations $(10)$ and $(11)$ give:
 
-$$\ln|\sec\theta + \tan\theta| + c = \ln\left|\frac{\sqrt{x^2 + a^2} + x}{a}\right| + c$$
+$$\sec\theta+\tan\theta=\frac{\sqrt{x^2+a^2}+x}{a}$$
 
-Since $\sqrt{x^2 + a^2} > |x|$ for every $x \in \mathbb{R}$, the quantity $\sqrt{x^2 + a^2} + x$ is strictly positive, and the absolute value can be dropped. Moreover:
+Since $a\gt 0,$ we have $\sqrt{x^2+a^2}\gt |x|$ for every $x\in\mathbb{R}.$ The sum $x+\sqrt{x^2+a^2}$ is therefore positive, and in $(13)$ we can write:
 
-$$\ln\left|\frac{\sqrt{x^2 + a^2} + x}{a}\right| = \ln\!\left(\sqrt{x^2 + a^2} + x\right) - \ln a$$
+$$
+\begin{align}
+\ln|\sec\theta+\tan\theta|
+    &= \ln\left(\frac{x+\sqrt{x^2+a^2}}{a}\right) \\[6pt]
+    &= \ln\left(x+\sqrt{x^2+a^2}\right)-\ln a
+\end{align}
+$$
 
-and $\ln a$ is a constant that can be absorbed into $c$. The result is:
+Absorbing $-\ln a$ into the constant of integration gives:
 
-$$\int \frac{dx}{\sqrt{x^2 + a^2}} = \ln\!\left(\sqrt{x^2 + a^2} + x\right) + c$$
-
-> The integral has been reduced to a trigonometric form, evaluated through a standard manipulation of the secant, and finally rewritten entirely in terms of the original variable $x$.
+$$
+\int \frac{dx}{\sqrt{x^2+a^2}}=\ln\left(x+\sqrt{x^2+a^2}\right)+c
+$$
 
 ## The form $\sqrt{x^2 - a^2}$
 
-When the integrand contains an expression of the form $\sqrt{x^2 - a^2}$, the natural substitution is based on the Pythagorean identity:
-
-$$\sec^2\theta - 1 = \tan^2\theta$$
-
-which is equivalent to the fundamental relation $1 + \tan^2\theta = \sec^2\theta$. Set:
-
-$$x = a\sec\theta$$
-
-so that the quadratic expression inside the square root can be rewritten in terms of trigonometric functions. Differentiating both sides with respect to $\theta$:
-
-$$dx = a\sec\theta\tan\theta \ d\theta$$
-
-Substituting $x = a\sec\theta$ into the radical expression:
-
-$$\sqrt{x^2 - a^2} = \sqrt{a^2\sec^2\theta - a^2}$$
-
-Factoring $a^2$ inside the square root:
-
-$$\sqrt{a^2(\sec^2\theta - 1)}$$
-
-Using the identity $\sec^2\theta - 1 = \tan^2\theta$, this becomes:
-
-$$\sqrt{a^2\tan^2\theta} = a\sqrt{\tan^2\theta} = a|\tan\theta|$$
-
-The presence of the absolute value reflects the fact that the sign of $\tan\theta$ depends on the chosen domain for $\theta$. Working under the assumption $x \geq a$, a convenient restriction is:
-
-$$\theta \in \left[0, \frac{\pi}{2}\right)$$
-
-since on this interval $\sec\theta \geq 1$ and $\tan\theta \geq 0$. Under this restriction, the radical simplifies to:
-
-$$\sqrt{x^2 - a^2} = a\tan\theta$$
-
-> When $x \leq -a$, the corresponding restriction is $\theta \in \left(\frac{\pi}{2}, \pi\right]$, so that $\sec\theta \leq -1$ and $\tan\theta \leq 0$; in that case $|\tan\theta| = -\tan\theta$. For most textbook problems it suffices to assume $x \geq a$ and work with the interval $\left[0, \frac{\pi}{2}\right)$.
-
-- - -
-
-Returning to the original variable $x$, the relationships implied by the substitution can be written explicitly as:
-
-$$\sec\theta = \frac{x}{a} \qquad \tan\theta = \frac{\sqrt{x^2 - a^2}}{a}$$
-
-Equivalently, the angle itself can be expressed through an inverse trigonometric function:
-
-$$\theta = \operatorname{arcsec}\left(\frac{x}{a}\right)$$
-
-on a suitable domain. In many practical situations, however, it is sufficient to rewrite $\tan\theta$ and $\sec\theta$ directly in terms of $x$ and $\sqrt{x^2 - a^2}$, without explicitly solving for $\theta$.
-
-> The geometric interpretation follows directly from the relation $\sec\theta = x/a$. A [right triangle](../right-triangle-trigonometry/) can be constructed in which the hypotenuse has length $x$, the adjacent side has length $a$, and the opposite side, by the Pythagorean theorem, has length $\sqrt{x^2 - a^2}$. This triangle makes the substitution geometrically transparent and provides a way to read off the values of $\sec\theta$ and $\tan\theta$ directly from the sides, without solving for $\theta$ explicitly.
-
-## Example 3
-
-Evaluate the following integral:
-
-$$\int \frac{dx}{\sqrt{x^2 - a^2}} \qquad (a > 0, \ x > a)$$
-
-Since the integrand contains $\sqrt{x^2 - a^2}$, introduce the trigonometric substitution:
-
-$$x = a\sec\theta \qquad \theta \in \left[0, \frac{\pi}{2}\right)$$
-
-so that the identity $\sec^2\theta - 1 = \tan^2\theta$ applies with $\tan\theta \geq 0$ on this interval. Differentiating the substitution gives:
-
-$$dx = a\sec\theta\tan\theta \ d\theta$$
-
-The radical rewrites as:
+For $(3),$ the triangle associated with the hyperbola $(6)$ suggests setting $x=a\sec\theta.$ Differentiating this relation and applying the identity $\sec^2\theta-1=\tan^2\theta$ to the radical gives:
 
 $$
 \begin{align}
-\sqrt{x^2 - a^2} &= \sqrt{a^2\sec^2\theta - a^2} \\[6pt]
-                 &= a\sqrt{\sec^2\theta - 1} \\[6pt]
-                 &= a\tan\theta
+dx &= a\sec\theta\tan\theta \ d\theta \tag{14}\\[6pt]
+\sqrt{x^2-a^2} &= a\sqrt{\sec^2\theta-1}
+                 = a|\tan\theta| \tag{15}
 \end{align}
 $$
 
-Substituting everything into the integral:
+For $x\geq a$ we choose $0\leq\theta\lt\pi/2,$ so that $|\tan\theta|=\tan\theta$ in $(15).$ For $x\leq -a$ we choose $\pi/2\lt\theta\leq\pi,$ where $|\tan\theta|=-\tan\theta.$ As an example, consider the following integral:
 
-$$\int \frac{dx}{\sqrt{x^2 - a^2}} = \int \frac{a\sec\theta\tan\theta}{a\tan\theta} \ d\theta = \int \sec\theta \ d\theta$$
+$$\int \frac{dx}{\sqrt{x^2-a^2}}$$
 
-Evaluating $\int \sec\theta \ d\theta$ as in Example 2:
+We find an [antiderivative](../indefinite-integrals/) on the positive branch, where the denominator is nonzero for $x\gt a.$ On this interval $\tan\theta\gt 0,$ so the factor $a\tan\theta$ cancels when we divide $(14)$ by $(15),$ leaving the secant integral already evaluated in $(13):$
 
-$$\int \sec\theta \ d\theta = \ln|\sec\theta + \tan\theta| + c$$
+$$
+\begin{align}
+\int \frac{dx}{\sqrt{x^2-a^2}}
+    &= \int \frac{a\sec\theta\tan\theta}{a\tan\theta} \ d\theta \\[6pt]
+    &= \int \sec\theta \ d\theta \\[6pt]
+    &= \ln(\sec\theta+\tan\theta)+c
+\end{align}
+$$
 
-Returning to the variable $x$, using:
+On this branch the secant and the tangent are both positive, and their sum is $(x+\sqrt{x^2-a^2})/a.$ Returning to $x$ and absorbing $-\ln a$ into the constant of integration gives:
 
-$$\sec\theta = \frac{x}{a} \qquad \tan\theta = \frac{\sqrt{x^2 - a^2}}{a}$$
+$$
+\int \frac{dx}{\sqrt{x^2-a^2}}
+= \ln\left(x+\sqrt{x^2-a^2}\right)+c \qquad (x\gt a)
+$$
 
-one obtains:
+For $x\lt -a$ the sum $x+\sqrt{x^2-a^2}$ is negative because $\sqrt{x^2-a^2}\lt |x|.$ With the [absolute value](../absolute-value/), the formula holds on both branches:
 
-$$\ln|\sec\theta + \tan\theta| + c = \ln\!\left|\frac{x + \sqrt{x^2 - a^2}}{a}\right| + c$$
+$$
+\int \frac{dx}{\sqrt{x^2-a^2}}
+= \ln\left|x+\sqrt{x^2-a^2}\right|+c \qquad (|x|\gt a)
+$$
 
-Since $x > a > 0$ and $\sqrt{x^2 - a^2} \geq 0$, the quantity $x + \sqrt{x^2 - a^2}$ is strictly positive, and the absolute value can be dropped. Moreover:
+The constant $c$ can be chosen independently on each of the two intervals.
 
-$$\ln\!\left(\frac{x + \sqrt{x^2 - a^2}}{a}\right) = \ln\!\left(x + \sqrt{x^2 - a^2}\right) - \ln a$$
+## Completing the square under the radical
 
-and $\ln a$ is a constant that can be absorbed into $c$. The result is:
+In the preceding examples, the radical was already in one of the three standard forms, but in practice the quadratic expression under the square root is often a general [trinomial](../trinomials/), and the appropriate substitution becomes apparent only after completing the square. As an example, consider the following integral:
 
-$$\int \frac{dx}{\sqrt{x^2 - a^2}} = \ln\!\left(x + \sqrt{x^2 - a^2}\right) + c$$
+$$
+\int \frac{dx}{\sqrt{x^2+4x+5}} \tag{16}
+$$
 
-> The structure of the derivation closely mirrors that of Example 2. In both cases the substitution reduces the integral to $\int \sec\theta \ d\theta$, and the difference lies entirely in the back-substitution step, where the expressions for $\sec\theta$ and $\tan\theta$ in terms of $x$ reflect the geometry of the two distinct radical forms.
+The radical in the denominator of $(16)$ is not yet in one of the forms $(1)$–$(3).$ To complete the square in the radicand, observe that $4x$ is twice the product of $x$ and $2.$ The square of $x+2$ therefore contains the terms $x^2$ and $4x,$ but its constant term is $4.$ Writing $5=4+1$ and grouping the first three terms into a perfect square gives:
 
-## Example 4
+$$
+\begin{align}
+x^2+4x+5 &= (x^2+4x+4)+1 \\[6pt]
+         &= (x+2)^2+1
+\end{align}
+$$
 
-The previous examples all began with a radical already written in one of the three canonical forms. In practice the quadratic under the square root is often a general trinomial, and the substitution becomes visible only after completing the square. Consider the following integral:
+Setting $u=x+2$ now puts the radical in the form $(2)$ with $a=1.$ Since $du=dx,$ we can use the antiderivative already found with the substitution $(10)$ and then return to $x:$
 
-$$\int \frac{dx}{\sqrt{x^2 + 4x + 5}}$$
+$$
+\begin{align}
+\int \frac{dx}{\sqrt{x^2+4x+5}}
+    &= \int \frac{du}{\sqrt{u^2+1}} \\[6pt]
+    &= \ln\left(u+\sqrt{u^2+1}\right)+c \\[6pt]
+    &= \ln\left(x+2+\sqrt{x^2+4x+5}\right)+c
+\end{align}
+$$
 
-The expression under the radical is not yet in a canonical form. The first step is to complete the square in the quadratic:
+## Changing the limits of integration in a definite integral
 
-$$x^2 + 4x + 5 = (x + 2)^2 + 1$$
+When one of the forms $(1),$ $(2)$ or $(3)$ occurs in a [definite integral](../definite-integrals/), remember that a trigonometric substitution also requires a change in the limits of integration. For each limit in $x,$ we find the corresponding value of $\theta$ on the chosen branch. As an example, consider the following integral:
 
-This rewriting shows that the radical has the form $\sqrt{u^2 + a^2}$ with $u = x + 2$ and $a = 1$. Introduce the auxiliary substitution:
+$$
+\int_{1}^{\sqrt{3}} \frac{dx}{\sqrt{4-x^2}}
+$$
 
-$$u = x + 2 \qquad du = dx$$
+The radical has the form $(1)$ with $a=2,$ so we set $x=2\sin\theta$ as in $(7).$ On the interval $[-\pi/2,\pi/2]$ the inverse relation is $\theta=\arcsin(x/2),$ which gives the new limits:
 
-which transforms the integral into:
+$$
+\begin{align}
+x=1 &\quad\Longrightarrow\quad \theta=\arcsin(1/2)=\frac{\pi}{6} \\[6pt]
+x=\sqrt{3} &\quad\Longrightarrow\quad \theta=\arcsin(\sqrt{3}/2)=\frac{\pi}{3}
+\end{align}
+$$
 
-$$\int \frac{dx}{\sqrt{x^2 + 4x + 5}} = \int \frac{du}{\sqrt{u^2 + 1}}$$
+Since $dx=2\cos\theta \ d\theta$ and $(8)$ gives $\sqrt{4-x^2}=2\cos\theta,$ the factor $2\cos\theta$ cancels throughout the interval of integration, and we can evaluate the antiderivative directly at the new limits to obtain:
 
-The integral on the right is exactly the canonical form treated in Example 2, with $a = 1$. Applying the trigonometric substitution $u = \tan\theta$ with $\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, the same derivation gives:
-
-$$\int \frac{du}{\sqrt{u^2 + 1}} = \ln\!\left(\sqrt{u^2 + 1} + u\right) + c$$
-
-Substituting $u = x + 2$ back into the result:
-
-$$\int \frac{dx}{\sqrt{x^2 + 4x + 5}} = \ln\!\left(\sqrt{x^2 + 4x + 5} + x + 2\right) + c$$
-
-> The decisive step is the initial completion of the square, which exposes the canonical form hidden inside the general quadratic. Once the radical has been rewritten as $\sqrt{u^2 + a^2}$, the problem reduces to a case already solved, and the trigonometric substitution proceeds as before.
-
-## Decision procedure
-
-The following stepwise procedure summarises the application of trigonometric substitution to a generic integral containing a radical of a quadratic.
-
-+ Examine the expression under the square root. When the quadratic is not in a canonical form, complete the square to rewrite it as $u^2 \pm a^2$ or $a^2 - u^2$, and introduce the auxiliary substitution $u = x + k$ to reduce to a standard radical.
-+ Identify the canonical form and choose the corresponding trigonometric substitution: $x = a\sin\theta$ for $\sqrt{a^2 - x^2}$, $x = a\tan\theta$ for $\sqrt{x^2 + a^2}$, $x = a\sec\theta$ for $\sqrt{x^2 - a^2}$.
-+ Differentiate the substitution to obtain $dx$ in terms of $d\theta$, and apply the relevant Pythagorean identity so that the radical collapses to a single trigonometric function on the chosen interval for $\theta$.
-+ Evaluate the resulting trigonometric integral. For the definite version of the problem, update the limits of integration according to the substitution, as discussed on the page on [integration by substitution](../integration-by-substitution/).
-+ For an indefinite integral, back-substitute through the right triangle, or through the inverse trigonometric function, to return to the original variable $x$.
-
-> When the integrand is a [rational function](../rational-functions/) of $x$ rather than the radical of a quadratic, [partial fraction decomposition](../partial-fraction-decomposition/) and the techniques on the page on [integrals of rational functions](../integral-of-rational-functions/) are the appropriate tools. For rational functions of $\sin x$ and $\cos x$, the [Weierstrass substitution](../the-weierstrass-substitution/) provides a systematic alternative.
+$$
+\begin{align}
+\int_{1}^{\sqrt{3}} \frac{dx}{\sqrt{4-x^2}}
+    &= \int_{\pi/6}^{\pi/3} \frac{2\cos\theta}{2\cos\theta} \ d\theta \\[6pt]
+    &= \int_{\pi/6}^{\pi/3} 1 \ d\theta \\[6pt]
+    &= \frac{\pi}{3}-\frac{\pi}{6}=\frac{\pi}{6}
+\end{align}
+$$

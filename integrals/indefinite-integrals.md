@@ -17,7 +17,7 @@ tags:
 
 Integrals have a notoriously bad reputation among secondary school students and university students in their first few years. When students first encounter them, at least, they see them as mathematical objects whose sheer complexity makes them, to put it mildly, rather forbidding.
 There is some truth to that.
-Take, for example, the following [improper integral](../improper-integrals/) over the entire real line, known as the [Gaussian integral](../gaussian-function/):
+Take, for example, the following [improper integral](../improper-integrals/) over the entire real line, known as the [Gaussian integral](../gaussian-integral/):
 
 $$
 \int_{-\infty}^{+\infty} e^{-x^2}\,dx = \sqrt{\pi}

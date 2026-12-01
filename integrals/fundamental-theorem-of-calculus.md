@@ -268,7 +268,7 @@ The integrand $f(t) = e^{-t^2}$ is the [exponential function](../exponential-fun
 
 $$\frac{d}{dx} \int_1^x e^{-t^2} \ dt = e^{-x^2}$$
 
-No elementary antiderivative is needed here, since $e^{-t^2}$ has none, but the derivative written above is explicit. A definite integral of this function can be approximated [numerically](../numerical-integration/) or expressed through the [error function](../gaussian-function/) $\mathrm{erf},$ defined by:
+No elementary antiderivative is needed here, since $e^{-t^2}$ has none, but the derivative written above is explicit. A definite integral of this function can be approximated [numerically](../numerical-integration/) or expressed through the [error function](../normal-distribution/) $\mathrm{erf},$ defined by:
 
 $$\mathrm{erf}(x) = \frac{2}{\sqrt{\pi}}\int_0^x e^{-t^2} \ dt$$
 
