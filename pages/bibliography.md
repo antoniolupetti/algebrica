@@ -35,9 +35,12 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 ## Linear algebra
 
 + [Advanced Linear Algebra](https://link.springer.com/book/10.1007/978-0-387-72831-5), Steven Roman
++ [Comprehensive Introduction to Linear Algebra, Vol. 1](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart1.pdf), Joel G. Broida, S. Gill Williamson
++ [Comprehensive Introduction to Linear Algebra, Vol. 2](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart2.pdf), Joel G. Broida, S. Gill Williamson
++ [Comprehensive Introduction to Linear Algebra, Vol. 3](https://cseweb.ucsd.edu/~gill/CILASite/Resources/ComprehensiveIntroductionLinearAlgegraPart3.pdf), Joel G. Broida, S. Gill Williamson
 + [Discover Linear Algebra](https://sites.ualberta.ca/~jsylvest/books/pdf/JSylvestre-DiscoverLinearAlgebra1-2025-PreRelease-Electronic.pdf), Jeremy Sylvestre
 + [Fundamentals of Linear Algebra](https://personal.math.ubc.ca/~carrell/NB.pdf), James B. Carrell
-+ [Fundamentals of Matrix Algebra](https://www.apexcalculus.com/downloads/MatrixAlgebra.pdf), Gregory Hartman
++ [Fundamentals of Matrix Algebra](https://drive.google.com/uc?export=download&id=18m2ZaPfomgYTQ3LQxSwu9YlFy3-JvwVw), Gregory Hartman
 + [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/vmls.pdf), Stephen Boyd, Lieven Vandenberghe
 + [Introduction to Vectors and Tensors](https://oaktrust.library.tamu.edu/server/api/core/bitstreams/06032ff0-a5bc-40d8-926d-965121f54d50/content), Ray M. Bowen, C.-C. Wang
 + [Lectures on Applied Mathematics Part 1: Linear Algebra](https://oaktrust.library.tamu.edu/bitstreams/43a7c801-5a35-41b6-a486-b8a8c3e1b16d/download), Ray M. Bowen
@@ -55,6 +58,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Analytic Geometry](https://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf), Lewis Parker Siceloff, George Wentworth, David Eugene Smith
 + [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf), Emily Clader, Dustin Ross
 + [College Trigonometry](https://www.stitz-zeager.com/szct07042013.pdf), Carl Stitz, Jeff Zeager
++ [Differential Geometry: A First Course in Curves and Surfaces](https://www.math.uga.edu/sites/default/files/inline-files/ShifrinDiffGeo.pdf), Theodore Shifrin
 + [Differential Geometry: From Elastic Curves to Willmore Surfaces](https://link.springer.com/content/pdf/10.1007/978-3-031-39838-4.pdf), Ulrich Pinkall, Oliver Gross
 + [Elementary College Geometry](https://open.umn.edu/opentextbooks/textbooks/elementary-college-geometry), Henry Africk
 + [Elementary Geometry from an Advanced Standpoint](https://www.ime.usp.br/~toscano/disc/2021/Moise.pdf), Edwin E. Moise
@@ -80,6 +84,8 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf), Gilbert Strang
 + [Calculus in Context](https://www.science.smith.edu/~callahan/cic/book.pdf), James Callahan, David Cox, Kenneth Hoffman, Donal O'Shea, Harriet Pollatsek, Lester Senechal
 + [Calculus: Early Transcendentals](https://open.umn.edu/opentextbooks/textbooks/415), David Guichard
++ [CLP-2 Integral Calculus: Problem Book](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_problems.pdf), Joel Feldman, Andrew Rechnitzer, Elyse Yeager
++ [CLP-4 Vector Calculus](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc_text.pdf), Joel Feldman, Andrew Rechnitzer, Elyse Yeager
 + [Differential Calculus: From Practice to Theory](https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/), Eugene Boman, Robert Rogers
 + [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html), H. Jerome Keisler
 + [Honors Calculus](https://academicweb.nd.edu/~andyp/teaching/2020FallMath10850/ClarkNotes.pdf), Pete L. Clark
@@ -144,7 +150,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Classical Mechanics](https://www.physics.rutgers.edu/~shapiro/507/book.pdf), Joel A. Shapiro
 + [Introduction to Advanced Engineering Mathematics and Analysis](https://open.oregonstate.education/app/uploads/sites/246/2023/06/Introduction_to_Advanced_Engineering_Mathematics_and_AnalysisA.pdf), Brian D. Wood
 + [Lectures on Classical Dynamics](https://www.damtp.cam.ac.uk/user/tong/dynamics/clas.pdf), David Tong
-+ [Mathematical Methods for Physics](https://theory.physics.manchester.ac.uk/~godfrey/lecture/PHYS30672/Notes.pdf), Niels Walet
++ [Mathematical Methods for Physics](https://web.archive.org/web/20160807113844id_/http://www.theory.physics.manchester.ac.uk/~godfrey/lecture/PHYS30672/Notes.pdf), Niels Walet
 + [Mathematics for Physics](https://people.physics.illinois.edu/stone/bookmaster.pdf), Michael Stone, Paul Goldbart
 
 ## Foundations and general references

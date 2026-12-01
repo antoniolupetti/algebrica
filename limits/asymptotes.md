@@ -31,8 +31,6 @@ By $(2),$ there is therefore a horizontal asymptote at $y=1$ that describes the 
 
 ![IMG. 1](svg/asymptotes-1.svg)
 
-
-
 As described in the entry on [curve sketching](../analyzing-the-graphs-of-functions/), asymptotes help us sketch the graph of a general function qualitatively by indicating which lines it approaches under the specified conditions.
 
 ## Vertical asymptotes
@@ -62,12 +60,7 @@ By $(7),$ the function diverges on both sides, so we can conclude that the line 
 ![IMG. 2](svg/asymptotes-2.svg)
 
 
-
-> In general, it is worth noting that a rational function may often have vertical asymptotes at points where it is undefined.
-
-- - -
-
-The presence of a vertical asymptote does not rule out a horizontal asymptote, and to check whether the function $(6)$ has one, we apply $(1),$ obtaining:
+In general, it is worth noting that a rational function may often have vertical asymptotes at points where it is undefined. The presence of a vertical asymptote does not rule out a horizontal asymptote, and to check whether the function $(6)$ has one, we apply $(1),$ obtaining:
 
 $$
 \begin{align}

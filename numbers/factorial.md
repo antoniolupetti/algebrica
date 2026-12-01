@@ -196,7 +196,7 @@ $$
 \end{align}
 $$
 
-> The factor $\sqrt{\pi}$ comes from evaluating the Gaussian integral. We refer to that calculation for a justification of this result.
+> The factor $\sqrt{\pi}$ comes from evaluating the [Gaussian integral](../gaussian-integral/). We refer to that calculation for a justification of this result.
 
 ## Stirling's approximation
 

@@ -8,140 +8,173 @@ tags:
   - inverse-trigonometric-functions
   - trigonometry
 ---
+ 
+## Definition and properties
 
-## Introduction
-
-The entry [arctangent and arccotangent](../arctangent-and-arccotangent/) defines the arctangent on the [unit circle](../unit-circle/) and lists its reference values. Here the arctangent is a real [function](../functions/) of a real variable, with emphasis on its analytic properties and its links with [inverse functions](../inverse-function/).
-
-The [tangent](../tangent-function/) has period $\pi,$ so it is not one-to-one on its whole domain and has no inverse there. On the open interval $\left(-\pi/2, \pi/2\right)$ it is continuous, strictly increasing, and has range $\mathbb{R},$ hence it is bijective. Its [inverse function](../inverse-function/) on that interval is the arctangent:
-
-$$\arctan : \mathbb{R} \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$$
-
-The function $f(x) = \arctan(x)$ sends a real number $x$ to the unique angle in $\left(-\pi/2, \pi/2\right)$ whose tangent is $x,$ with angles measured in [radians](../angles-and-angular-measure/). Reflecting the principal branch of the tangent in the line $y = x$ produces the graph of the arctangent.
-
-![IMG. 1](svg/arctangent-function-1.svg)
-
-The tangent and the arctangent are inverse functions between the principal interval and $\mathbb{R}.$ Thus the first composition below is the identity for every real $x.$ When $\tan(\theta)$ is defined, the second composition returns $\theta$ exactly when $\theta$ belongs to the principal interval:
+The arctangent is the [inverse](../inverse-function/) of the [tangent](../tangent-function/) restricted to the principal interval $\left(-\pi/2,\pi/2\right)$ and assigns to each real number $x$ the unique angle in this interval whose tangent is $x.$ Formally, the function is defined as follows:
 
 $$
 \begin{align}
-\tan(\arctan(x)) &= x \\[6pt]
-\arctan(\tan(\theta)) &= \theta \iff \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)
+\arctan &: \mathbb{R} \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \tag{1}
 \end{align}
 $$
 
-> When $\theta$ lies outside the principal interval and $\tan(\theta)$ is defined, the arctangent returns $\theta - k\pi,$ where $k$ is the unique integer such that $\theta - k\pi \in \left(-\pi/2, \pi/2\right).$ For $\theta = \frac{5\pi}{6}$ we have $k = 1,$ so $\arctan(\tan(5\pi/6)) = -\frac{\pi}{6}.$
+The graph of $(1)$ is the reflection of the principal branch of the tangent across the line $y=x.$
 
-## Properties
+![Graph of the arctangent function](svg/arctangent-function-1.svg)
 
-As the inverse of the restricted tangent, the arctangent has the following properties.
 
-+ [Domain](../determining-the-domain-of-a-function/): $x \in \mathbb{R}$
-+ Range: $-\pi/2 < y < \pi/2$
-+ Periodicity: the arctangent is not periodic.
-+ Parity: [odd](../even-and-odd-functions/), with $\arctan(-x) = -\arctan(x)$
-+ Monotonicity: strictly [increasing](../increasing-and-decreasing-functions/) on the whole domain
-+ Root: $x = 0,$ the only point of the domain at which the function vanishes
-+ [Maximum and minimum points](../maximum-minimum-and-inflection-points/): none, because the two bounds are not attained
+These properties follow from the definition of the arctangent and the interval in $(1).$
 
-The arctangent is odd because the tangent is odd and the principal interval is symmetric about the origin, so its graph is symmetric with respect to the origin. The function is bounded and satisfies the [absolute-value](../absolute-value/) inequality $\left|\arctan(x)\right| < \pi/2$ for every real $x.$ Its supremum $\pi/2$ and its infimum $-\pi/2$ lie outside the range, so the arctangent has neither a maximum nor a minimum.
++ Domain: $\mathbb{R}$
++ Range: $(-\pi/2,\pi/2)$
++ Periodicity: the function is not periodic.
++ Parity: the function is [odd](../even-and-odd-functions/), that is, $\arctan(-x)=-\arctan(x).$
++ Monotonicity: strictly increasing throughout its domain
++ Only zero: $x=0$
++ Maximum and minimum: the function attains neither endpoint of its range.
 
-The arctangent has a closed form in terms of the [complex logarithm](../complex-logarithm/). Set $w = \arctan(x)$ and $u = e^{2iw}.$ [Euler's formula](../eulers-formula/) rewrites $\tan(w) = x$ as the equation:
+For real $x,$ the arctangent can be expressed in terms of the [complex logarithm](../complex-logarithm/). To obtain this expression, we set $w=\arctan(x)$ and use [Euler's formula](../eulers-formula/) for the sine and cosine to derive the following identities:
 
-$$-i\frac{u - 1}{u + 1} = x$$
+$$
+\begin{align}
+x &= \tan(w)=-i\frac{e^{2iw}-1}{e^{2iw}+1} \\[6pt]
+(1-ix)e^{2iw} &= 1+ix \\[6pt]
+e^{2iw} &= \frac{1+ix}{1-ix} \tag{2}
+\end{align}
+$$
 
-Solving for $u$ gives $u = \dfrac{1 + ix}{1 - ix}.$ The number $u$ has modulus $1.$ Since $2w$ lies in $(-\pi, \pi),$ it is the principal argument of $u,$ and $\mathrm{Log}(u) = 2iw.$ Substituting the expression for $u$ gives the formula:
+By $(1),$ we have $-\pi\lt 2w\lt\pi,$ so $2w$ is the principal argument of $e^{2iw}.$ Since $e^{2iw}$ has modulus $1,$ its principal logarithm is $\mathrm{Log}(e^{2iw})=2iw.$ Applying $\mathrm{Log}$ to both sides of $(2)$ and dividing by $2i$ gives:
 
-$$\arctan(x) = -\frac{i}{2}\mathrm{Log}\left(\frac{1 + ix}{1 - ix}\right)$$
-
-Here $\mathrm{Log}$ is the principal logarithm on $\mathbb{C} \setminus (-\infty, 0],$ defined by $\mathrm{Log}(z) = \ln|z| + i\mathrm{Arg}(z)$ with $\mathrm{Arg}(z) \in (-\pi, \pi).$ For real $x$ the quotient never lies on the branch cut.
+$$
+\begin{align}
+\arctan(x) &= -\frac{i}{2}\mathrm{Log}\left(\frac{1+ix}{1-ix}\right) \tag{3}
+\end{align}
+$$
 
 ## Limits and horizontal asymptotes
 
-The tangent tends to $+\infty$ as its argument approaches $\pi/2$ from the left and to $-\infty$ as its argument approaches $-\pi/2$ from the right. The inverse relation gives the corresponding limits at infinity:
+Since the arctangent is increasing, its limits at infinity are the endpoints of the interval in $(1):$
 
-$$
+$$\tag{4}
 \begin{align}
-\lim_{x \to +\infty} \arctan(x) &= \frac{\pi}{2} \\[6pt]
-\lim_{x \to -\infty} \arctan(x) &= -\frac{\pi}{2}
+\lim_{x\to+\infty}\arctan(x) &= \frac{\pi}{2} \\[6pt]
+\lim_{x\to-\infty}\arctan(x) &= -\frac{\pi}{2}
 \end{align}
 $$
 
-The lines $y = \pi/2$ and $y = -\pi/2$ are [horizontal asymptotes](../asymptotes/) of the graph. They are the images of the vertical asymptotes of the tangent under reflection in the line $y = x.$ Near the origin the graph is approximated by the line $y = x.$ With $y = \arctan(x),$ we have $x = \tan(y)$ and $y \to 0$ as $x \to 0.$ The [standard limit](../remarkable-limits/) $\tan(y)/y \to 1$ then gives the limit:
+By $(4),$ the lines $y=\pi/2$ and $y=-\pi/2$ are [horizontal asymptotes](../asymptotes/) of the graph and are the reflections across $y=x$ of the vertical asymptotes of the principal branch of the tangent.
 
-$$\lim_{x \to 0} \frac{\arctan(x)}{x} = 1$$
+The arctangent satisfies the following [standard limit](../remarkable-limits/):
 
-The same limit describes the approach to the upper asymptote. For $x > 0,$ the [arccotangent function](../arccotangent-function/) satisfies $\mathrm{arccot}(x) = \arctan\left(\frac{1}{x}\right) = \pi/2 - \arctan(x).$ The substitution $t = 1/x$ gives the limit:
+$$
+\begin{align}
+\lim_{x\to 0}\frac{\arctan(x)}{x} &= 1 \tag{5}
+\end{align}
+$$
 
-$$\lim_{x \to +\infty} x\left(\frac{\pi}{2} - \arctan(x)\right) = 1$$
+This follows from the standard limit:
 
-The vertical gap $\pi/2 - \arctan(x)$ is therefore asymptotic to $1/x$ as $x \to +\infty.$
+$$ \tag{6}
+\begin{align}
+\lim_{t\to 0}\frac{\tan(t)}{t} &= 1
+\end{align}
+$$
 
-## Derivative and integrals of the arctangent function
+Setting $t=\arctan(x)$ in $(6)$ gives $x=\tan(t),$ and by continuity $t\to 0$ as $x\to 0.$ We can therefore evaluate the limit in $(5)$ in a few steps:
 
-The arctangent is [continuous](../continuous-functions/) on $\mathbb{R}.$ The restricted tangent has derivative $1 + \tan^2(t) > 0$ on the principal interval, so the rule for the [derivative of an inverse function](../derivative-of-the-inverse-function/) applies at every point. Fix a real number $x$ and set $y = \arctan(x),$ so that $\tan(y) = x.$ Differentiating this identity with respect to $x$ gives $\left(1 + \tan^2(y)\right)y' = 1.$ Since $\tan(y) = x,$ the [derivative](../derivatives/) is:
+$$
+\begin{align}
+\lim_{x\to 0}\frac{\arctan(x)}{x}
+&= \lim_{t\to 0}\frac{t}{\tan(t)} \\[6pt]
+&= \frac{1}{\displaystyle\lim_{t\to 0}\frac{\tan(t)}{t}} = 1
+\end{align}
+$$
 
-$$\frac{d}{dx}\arctan(x) = \frac{1}{1 + x^2}$$
+## Derivative, monotonicity and convexity
 
-The derivative of the arctangent is positive and at most $1,$ with equality only at the origin. [Lagrange's theorem](../lagrange-theorem/) shows that the arctangent is Lipschitz with constant $1.$ For every $a, b \in \mathbb{R},$ it satisfies the inequality:
+By $(5),$ the derivative of the arctangent at the origin is $1.$ More generally, for every $x\in\mathbb{R}$ the derivative is given by:
 
-$$\left|\arctan(a) - \arctan(b)\right| \leq |a - b|$$
+$$
+\begin{align}
+\frac{d}{dx}\arctan(x) &= \frac{1}{1+x^2} \tag{7}
+\end{align}
+$$
 
-A Lipschitz function is [uniformly continuous](../uniform-continuity/), so the arctangent is uniformly continuous on the whole real line. Since the derivative of the arctangent is $\dfrac{1}{1 + x^2}$ and $\arctan(0) = 0,$ the function has the integral representation:
+The derivative is positive on $\mathbb{R},$ so the arctangent is strictly increasing and has no stationary points or local extrema. Since the derivative is at most $1,$ the [mean value theorem](../lagrange-theorem/) gives the following inequality for all $a,b\in\mathbb{R},$ showing that the function is Lipschitz continuous:
 
-$$\arctan(x) = \int_0^x \frac{dt}{1 + t^2}$$
+$$ \tag{8}
+\begin{align}
+|\arctan(b)-\arctan(a)| &\leq |b-a|
+\end{align}
+$$
 
-The integral representation and the limits at $\pm\infty$ give the [improper integral](../improper-integrals/). The corresponding elementary antiderivative is also listed among the [common indefinite integrals](../indefinite-integrals/):
+It follows that the arctangent is [uniformly continuous](../uniform-continuity/) on all of $\mathbb{R}.$ To study its [convexity](../convexity-and-concavity-of-functions/), we differentiate $(7)$ to obtain:
 
-$$\int_{-\infty}^{+\infty} \frac{dx}{1 + x^2} = \pi$$
+$$
+\begin{align}
+\frac{d^2}{dx^2}\arctan(x) &= -\frac{2x}{(1+x^2)^2} \tag{9}
+\end{align}
+$$
 
-In the [integration-by-parts](../integration-by-parts/) formula for this [indefinite integral](../indefinite-integrals/), we differentiate the arctangent and integrate the factor $1:$
+Since the denominator in $(9)$ is positive, the second derivative has the same sign as $-x,$ so the arctangent is convex for $x\lt 0$ and concave for $x\gt 0,$ with an [inflection point](../maximum-minimum-and-inflection-points/) at the origin.
 
-$$\int \arctan(x) \ dx = x\arctan(x) - \int \frac{x}{1 + x^2} \ dx$$
+## Integrals
 
-The numerator of the remaining integrand is half the derivative of $1 + x^2.$ With $u = 1 + x^2,$ the remaining integral becomes:
+We now turn to integrals involving the arctangent, starting with the following integral obtained from $(7)$:
 
-$$\frac{1}{2}\int \frac{1}{u} \ du$$ 
-The antiderivative is:
+$$
+\begin{align}
+\arctan(x) &= \int_0^x\frac{dt}{1+t^2} \tag{10}
+\end{align}
+$$
 
-$$\int \arctan(x) \ dx = x\arctan(x) - \frac{1}{2}\ln\left(1 + x^2\right) + C$$
+Using $(10)$ and the limits in $(4),$ we obtain the value of the [improper integral](../improper-integrals/) over the entire real line:
 
-Over an interval symmetric about the origin the [definite integral](../definite-integrals/) vanishes, since the arctangent is odd. On the unit interval the antiderivative gives the value:
+$$ \tag{11}
+\begin{align}
+\int_{-\infty}^{+\infty}\frac{dx}{1+x^2}
+&= \frac{\pi}{2}-\left(-\frac{\pi}{2}\right)=\pi
+\end{align}
+$$
 
-$$\int_0^1 \arctan(x) \ dx = \frac{\pi}{4} - \frac{\ln 2}{2}$$
+To find an [antiderivative](../indefinite-integrals/) of the arctangent itself, we [integrate by parts](../integration-by-parts/), differentiating $\arctan(x),$ and then [substitute](../integration-by-substitution/) $u=1+x^2$ with $du=2x \ dx$ to obtain:
 
-## Monotonicity and convexity
+$$
+\begin{align}
+\int\arctan(x) \ dx
+&= x\arctan(x)-\int\frac{x}{1+x^2} \ dx \\[6pt]
+&= x\arctan(x)-\frac{1}{2}\ln(1+x^2)+C \tag{12}
+\end{align}
+$$
 
-The derivative $\dfrac{1}{1 + x^2}$ is positive everywhere, so the arctangent is strictly increasing on the whole real line and has no stationary points or local extrema. Its bounds are not attained, so it has neither a maximum nor a minimum. The sign of the second derivative determines [convexity and concavity](../convexity-and-concavity-of-functions/):
+Since the arctangent is odd, its [definite integral](../definite-integrals/) over any bounded interval symmetric about the origin is zero.
 
-$$\frac{d^2}{dx^2}\arctan(x) = -\frac{2x}{\left(1 + x^2\right)^2}$$
+## Arctangent series
 
-Since the denominator is positive, the sign of the second derivative is that of $-x.$ The graph is convex on $(-\infty, 0)$ and concave on $(0, +\infty).$ At the origin the second derivative vanishes and changes sign, so $(0, 0)$ is an [inflection point](../maximum-minimum-and-inflection-points/).
+To derive the [Maclaurin series](../taylor-series/) for the arctangent, we expand the integrand in $(10)$ as a [geometric series](../geometric-series/) with common ratio $-t^2,$ which for $|t|\lt 1$ gives:
 
-## Maclaurin series
+$$
+\begin{align}
+\frac{1}{1+t^2} &= \sum_{n=0}^{\infty}(-1)^n t^{2n} \tag{13}
+\end{align}
+$$
 
-For $|t| < 1,$ the derivative of the arctangent has a [geometric series](../geometric-series/) expansion with ratio $-t^2:$
+For fixed $x$ with $|x|\lt 1,$ we have $|t|\leq |x|\lt 1$ throughout the interval between $0$ and $x.$ The geometric series in $(13)$ therefore converges uniformly on this interval and can be integrated term by term with respect to $t.$ From $(10)$ we obtain:
 
-$$\frac{1}{1 + t^2} = \sum_{n=0}^{\infty} (-1)^n t^{2n}$$
+$$
+\begin{align}
+\arctan(x) &= \sum_{n=0}^{\infty}(-1)^n\frac{x^{2n+1}}{2n+1} \tag{14} \\[6pt]
+&= x-\frac{x^3}{3}+\frac{x^5}{5}-\frac{x^7}{7}+\cdots
+\end{align}
+$$
 
-Inside its interval of convergence a [power series](../power-series/) may be integrated term by term. Integrating over $[0, x]$ and using $\arctan(0) = 0$ gives the following series for $|x| < 1:$
+At $x=1$ the series in $(14)$ converges by the [alternating series test](../leibniz-criterion/), and its [interval of convergence](../power-series/) is $[-1,1]$. To determine its sum at this endpoint, we use the fact that the same series sums to $\arctan(x)$ for $0\leq x\lt 1.$ Abel's theorem allows us to take the limit from the left, and continuity of the arctangent gives:
 
-$$\arctan(x) = \sum_{n=0}^{\infty} (-1)^n \frac{x^{2n+1}}{2n+1} = x - \frac{x^3}{3} + \frac{x^5}{5} - \frac{x^7}{7} + \cdots$$
-
-Only odd powers occur, and the coefficients alternate in sign. Truncating after the first term gives $\arctan(x) \approx x$ for small $x.$ At $x = 1$ the series for the derivative diverges, but the series for the arctangent converges by the [Leibniz criterion](../leibniz-criterion/), since the absolute values of its terms decrease to zero and their signs alternate. Abel's theorem identifies its sum with the limit of $\arctan(x)$ as $x \to 1^-:$
-
-$$\sum_{n=0}^{\infty} \frac{(-1)^n}{2n+1} = 1 - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \cdots = \frac{\pi}{4}$$
-
-By oddness, the series also converges at $x = -1,$ where its sum is $-\pi/4.$ Its interval of convergence is therefore $[-1, 1].$ By the alternating-series estimate, the error after the term of index $N$ is smaller in absolute value than the first term omitted:
-
-$$\dfrac{1}{2N+3}$$If
-$$\pi_N = 4\sum_{n=0}^{N}\dfrac{(-1)^n}{2n+1}$$ 
-
-then
-
-$$|\pi - \pi_N| < \dfrac{4}{2N+3}$$ 
-This estimate guarantees an absolute error below $10^{-6}$ when the sum contains at least two million terms. The addition formula for the arctangent gives an identity in which both arctangent arguments have absolute value less than $1:$
-
-$$\frac{\pi}{4} = 4\arctan\left(\frac{1}{5}\right) - \arctan\left(\frac{1}{239}\right)$$
-
-The successive powers in the two series have ratios $1/25$ and $1/239^2,$ so truncating each series after ten terms gives an approximation to $\pi$ with error less than $1.6 \cdot 10^{-15}.$
+$$
+\begin{align}
+\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}
+&= 1-\frac{1}{3}+\frac{1}{5}-\frac{1}{7}+\cdots \\[6pt]
+&= \lim_{x\to 1^-}\arctan(x)=\arctan(1)=\frac{\pi}{4} \tag{15}
+\end{align}
+$$

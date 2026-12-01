@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="390px" height="261px" viewBox="0 0 390 261" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 28</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="215" y="10">The curve reaches its maximum at</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="215" y="23">(0, 1). The total area under it is √π.</tspan>
+            </text>
+            <line x1="226.5" y1="33.5" x2="226.5" y2="89.5" stroke="#BEB8B7" fill="#312f2f" fill-rule="nonzero"></line>
+            <path d="M0,237.5 L387,237.5 M379,233.5 L387,237.5 L379,241.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M192.5,245.5 L192.5,25.5 M188.5,33.5 L192.5,25.5 L196.5,33.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></path>
+            <line x1="64.5" y1="233.5" x2="64.5" y2="241.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <line x1="128.5" y1="233.5" x2="128.5" y2="241.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <line x1="256.5" y1="233.5" x2="256.5" y2="241.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <line x1="320.5" y1="233.5" x2="320.5" y2="241.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <path d="M8,237.4573 L10,237.4489 L12,237.4391 L14,237.4274 L16,237.4138 L18,237.3977 L20,237.3788 L22,237.3568 L24,237.3311 L26,237.3012 L28,237.2665 L30,237.2262 L32,237.1795 L34,237.1257 L36,237.0637 L38,236.9924 L40,236.9106 L42,236.8169 L44,236.71 L46,236.588 L48,236.4493 L50,236.2918 L52,236.1134 L54,235.9118 L56,235.6845 L58,235.4287 L60,235.1414 L62,234.8195 L64,234.4596 L66,234.0581 L68,233.6113 L70,233.115 L72,232.565 L74,231.9568 L76,231.2858 L78,230.5473 L80,229.7361 L82,228.8472 L84,227.8753 L86,226.8152 L88,225.6614 L90,224.4087 L92,223.0516 L94,221.585 L96,220.0037 L98,218.3029 L100,216.4777 L102,214.524 L104,212.4377 L106,210.2154 L108,207.8539 L110,205.3508 L112,202.7045 L114,199.9138 L116,196.9785 L118,193.8993 L120,190.6776 L122,187.3159 L124,183.8178 L126,180.1879 L128,176.432 L130,172.5569 L132,168.5707 L134,164.4825 L136,160.3028 L138,156.0431 L140,151.7161 L142,147.3355 L144,142.9161 L146,138.4736 L148,134.0248 L150,129.5872 L152,125.1788 L154,120.8184 L156,116.5253 L158,112.3189 L160,108.2191 L162,104.2454 L164,100.4177 L166,96.7551 L168,93.2767 L170,90.0007 L172,86.9445 L174,84.125 L176,81.5574 L178,79.2563 L180,77.2345 L182,75.5037 L184,74.0736 L186,72.9526 L188,72.1472 L190,71.662 L192,71.5 L194,71.662 L196,72.1472 L198,72.9526 L200,74.0736 L202,75.5037 L204,77.2345 L206,79.2563 L208,81.5574 L210,84.125 L212,86.9445 L214,90.0007 L216,93.2767 L218,96.7551 L220,100.4177 L222,104.2454 L224,108.2191 L226,112.3189 L228,116.5253 L230,120.8184 L232,125.1788 L234,129.5872 M242,147.3355 L244,151.7161 L246,156.0431 L248,160.3028 L250,164.4825 L252,168.5707 L254,172.5569 L256,176.432 L258,180.1879 L260,183.8178 L262,187.3159 L264,190.6776 L266,193.8993 L268,196.9785 L270,199.9138 L272,202.7045 L274,205.3508 L276,207.8539 L278,210.2154 L280,212.4377 L282,214.524 L284,216.4777 L286,218.3029 L288,220.0037 L290,221.585 L292,223.0516 L294,224.4087 L296,225.6614 L298,226.8152 L300,227.8753 L302,228.8472 L304,229.7361 L306,230.5473 L308,231.2858 L310,231.9568 L312,232.565 L314,233.115 L316,233.6113 L318,234.0581 L320,234.4596 L322,234.8195 L324,235.1414 L326,235.4287 L328,235.6845 L330,235.9118 L332,236.1134 L334,236.2918 L336,236.4493 L338,236.588 L340,236.71 L342,236.8169 L344,236.9106 L346,236.9924 L348,237.0637 L350,237.1257 L352,237.1795 L354,237.2262 L356,237.2665 L358,237.3012 L360,237.3311 L362,237.3568 L364,237.3788 L366,237.3977 L368,237.4138 L370,237.4274 L372,237.4391 L374,237.4489 L376,237.4573" stroke="#312f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="192" cy="71.5" r="2.5"></circle>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="381.5" y="258">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="175.5" y="33">y</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="54.5" y="258">−2</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="121.5" y="258">−1</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="254.5" y="258">1</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="319.5" y="258">2</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="190.5" y="258">0</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="196.5" y="64">1</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="233.5" y="142">y = e</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="263.5" y="136">- x</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="9" font-weight="normal">
+                <tspan x="276.5" y="133">2</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
