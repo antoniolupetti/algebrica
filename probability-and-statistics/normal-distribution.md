@@ -13,192 +13,178 @@ tags:
   - statistics
   - variance
 ---
-## Definition of the normal distribution
+## Definition
 
-The normal distribution, also called the Gaussian distribution, is a continuous probability distribution whose density function is symmetric and bell-shaped. It models a [continuous random variable](../continuous-random-variables/) $X$ whose values cluster around a central value and whose larger deviations are progressively less frequent. The distribution has two parameters: the [mean](../introduction-to-the-mean/) $\mu,$ which is its center, and the [standard deviation](../variance/) $\sigma > 0,$ which determines its spread. We write:
+The normal distribution, also called the Gaussian distribution, is a continuous probability distribution for a [continuous random variable](../continuous-random-variables/) $X$ whose values cluster around a central value, with larger deviations occurring less frequently. We write:
 
-$$X \sim \mathcal{N}(\mu, \sigma^{2})$$
+$$X \sim \mathcal{N}(\mu, \sigma^{2})\tag{1}$$
+
+A random variable $X$ with this distribution is called normal or Gaussian, and its probability density function is given by:
+
+$$\mathcal{N}(x; \mu, \sigma) = \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \tag{2}$$
+
+The [mean](../introduction-to-the-mean/) $\mu\in\mathbb{R}$ determines the center of the curve, while the [standard deviation](../variance/) $\sigma\gt 0$ determines its width, as the figure shows:
 
 ![IMG. 1](svg/normal-distribution-1.svg)
 
-The density is symmetric about $x = \mu$ and has the following properties.
-
-+ The total area under the curve equals $1,$ since the integral of the density over the whole real line, from $-\infty$ to $+\infty,$ is $1.$
-+ The curve is symmetric about the mean $\mu,$ so half of the probability lies to the left of $\mu$ and half to the right.
-+ The curve has two [inflection points](../maximum-minimum-and-inflection-points/), at $x = \mu - \sigma$ and $x = \mu + \sigma,$ where the [curvature changes sign](../sign-analysis-in-inequalities/).
-+ The curve is [asymptotic](../asymptotes/) to the horizontal axis as $x$ moves away from the mean in either direction.
-
-The parameter $\mu$ shifts the whole curve along the horizontal axis without altering its shape. The parameter $\sigma$ stretches or compresses the curve about the mean, so a smaller $\sigma$ concentrates the probability in a narrow, tall peak and a larger $\sigma$ spreads it into a low, wide curve.
-
-## Key features
-
-For $X \sim \mathcal{N}(\mu, \sigma^{2})$ the density, mean, variance, and standard deviation are as follows. The parameters $\mu$ and $\sigma^{2}$ are respectively the mean and the variance of the distribution.
-
-[class="table-1"]
-
-|                                                                                                  |
-| ------------------------------------------------------------------------------------------------ |
-| $\mathcal{N}(x; \mu, \sigma) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}$ |
-| $E(X) = \mu$                                                                                     |
-| $\mathrm{Var}(X) = \sigma^{2}$                                                                   |
-| $\mathrm{SD}(X) = \sigma$                                                                        |
-
-[/class]
-
-> The density is determined by the mean $\mu$ and the standard deviation $\sigma.$ The mean is the center of the bell, while the standard deviation determines its width.
-
-## Probability density function of the normal distribution
-
-A random variable $X$ with this distribution is a normal random variable. Its probability density [function](../functions/) is:
-
-$$\mathcal{N}(x; \mu, \sigma) = \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}}$$
-
-The density is defined for every [real number](../real-numbers/) $x.$ It gives the relative concentration of probability across the values of $X$ and depends only on $\mu$ and $\sigma.$ For the mean, variance, and standard deviation of a random variable, whether [discrete](../discrete-random-variables/) or [continuous](../continuous-random-variables/), see [mean or expected value of a random variable](../mean-or-expected-value-of-a-random-variable/) and [variance and covariance of a random variable](../variance-and-covariance-of-a-random-variable/).
-
-- - -
-
-The [improper integral](../improper-integrals/) of the density over the whole real line equals $1$:
-
-$$\frac{1}{\sqrt{2\pi}\sigma} \int_{-\infty}^{+\infty} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx = 1$$
-
-To find the area under the curve between two points $x_0$ and $x_1,$ we evaluate the [definite integral](../definite-integrals/) of the density over that [interval](../intervals/).
-
-![IMG. 2](svg/normal-distribution-2.svg)
-
-This area is the probability that $X$ falls in $[x_0, x_1],$ so the probability that $X$ lies between $x_0$ and $x_1$ is:
+The line $x=\mu$ divides the area under the curve into two equal parts. By symmetry, $P(X\lt\mu)=P(X\gt\mu)=1/2.$ The curve has two [inflection points](../maximum-minimum-and-inflection-points/) at the following values of $x$:
 
 $$
 \begin{align}
-P(x_0 < X < x_1) &= \int_{x_0}^{x_1} \mathcal{N}(x; \mu, \sigma) \ dx \\[6pt]
+x &= \mu - \sigma \\[6pt]
+x &= \mu + \sigma
+\end{align}
+$$
+
+The density also tends to zero in both tails, so the $x$-axis is a [horizontal asymptote](../asymptotes/). Varying $\mu$ shifts the curve along the horizontal axis without changing its shape. To summarize, the distribution in $(1)$ has mean:
+
+$$E(X) = \mu \tag{3}$$
+
+Its variance is given by:
+
+$$\mathrm{Var}(X) = \sigma^{2} \tag{4}$$
+
+From $(4),$ its standard deviation is:
+
+$$\mathrm{SD}(X) = \sigma \tag{5}$$
+
+As noted above, the area under the curve is one and can be calculated by taking the [improper integral](../improper-integrals/) of the density in $(2)$ over the entire real line:
+
+$$\frac{1}{\sqrt{2\pi}\sigma} \int_{-\infty}^{+\infty} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx = 1 \tag{6}$$
+
+Integrating the density from $x_0$ to $x_1$ gives the probability that $X$ falls in this interval. In the figure, this probability corresponds to the shaded area:
+
+![IMG. 2](svg/normal-distribution-2.svg)
+
+From $(2)$ we obtain:
+
+$$ \tag{7}
+\begin{align}
+P(x_0 \lt X \lt x_1) &= \int_{x_0}^{x_1} \mathcal{N}(x; \mu, \sigma) \ dx \\[6pt]
 &= \frac{1}{\sqrt{2\pi}\sigma} \int_{x_0}^{x_1} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx
 \end{align}
 $$
 
-The density has no elementary antiderivative, so this integral has no elementary closed form. It can be approximated by [numerical integration](../numerical-integration/).
+Since the [normal density](../gaussian-function/) has no elementary [antiderivative](../indefinite-integrals/), the probability in $(7)$ can be approximated by [numerical integration](../numerical-integration/).
 
 ## Standard normal distribution
 
-Every normal random variable $X$ has a standardized form $Z,$ defined by:
+The normal distribution in $(1)$ can be transformed into the standard normal distribution, which has mean $0$ and standard deviation $1.$ This transformation uses the standardized variable $Z,$ defined by:
 
-$$Z = \frac{X - \mu}{\sigma}$$
+$$Z = \frac{X - \mu}{\sigma} \tag{8}$$
 
-The variable $Z$ has the standard normal distribution, which has mean $0$ and standard deviation $1,$ written $Z \sim \mathcal{N}(0, 1).$ Subtracting $\mu$ centers the variable at $0,$ and dividing by $\sigma$ rescales the spread to $1.$ The transformation is reversible because $X = \sigma Z + \mu,$ so every normal distribution corresponds to the same standard curve. This reduces every probability calculation to a single reference distribution, whose values are read from [the standard normal Z table](../standard-normal-z-table/) instead of a separate integral for each pair $\mu,$ $\sigma.$
+The inverse of $(8),$ $X=\mu+\sigma Z,$ gives the original value of $X$ directly. Since an affine transformation of a normal variable, such as the one in $(8),$ is itself normal, we can write the distribution of the standardized variable as:
 
-- - -
+$$Z \sim \mathcal{N}(0,1)\tag{9}$$
 
-For a generic interval $[x_0, x_1]$ the probability is:
+For any interval $[x_0, x_1],$ such as the one shown in the figure above, the following integral gives the area under the curve and hence the probability:
 
-$$P(x_0 < X < x_1) = \frac{1}{\sqrt{2\pi}\sigma} \int_{x_0}^{x_1} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx$$
+$$P(x_0 \lt X \lt x_1) = \frac{1}{\sqrt{2\pi}\sigma} \int_{x_0}^{x_1} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx \tag{10}$$
 
-Applying [integration by substitution](../integration-by-substitution/) with $z = (x-\mu)/\sigma,$ we have $dx = \sigma \ dz,$ and the interval for $X$ is equivalent to an interval for $Z$:
-
-$$P(x_0 < X < x_1) = P\left(\frac{x_0 - \mu}{\sigma} < Z < \frac{x_1 - \mu}{\sigma}\right)$$
-
-The standardized bounds are $z_0 = (x_0-\mu)/\sigma$ and $z_1 = (x_1-\mu)/\sigma.$ The factor $\sigma$ cancels, and the same probability is an integral of the standard density:
+Setting $z=(x-\mu)/\sigma$ in the integral in $(10),$ as in $(8),$ gives the following limits of integration:
 
 $$
 \begin{align}
-P(x_0 < X < x_1) &= \frac{1}{\sqrt{2\pi}\sigma} \int_{x_0}^{x_1} e^{-\frac{(x-\mu)^{2}}{2\sigma^{2}}} \ dx \\[6pt]
-&= \frac{1}{\sqrt{2\pi}} \int_{z_0}^{z_1} e^{-\frac{z^{2}}{2}} \ dz = P(z_0 < Z < z_1)
+z_0 &= \frac{x_0-\mu}{\sigma} \notag \\[6pt]
+z_1 &= \frac{x_1-\mu}{\sigma} \tag{11}
 \end{align}
 $$
 
-Standardization links every normal distribution to the standard normal curve, so a probability for $X$ is obtained from tabulated values of $Z.$
+Since $dx=\sigma \ dz,$ the factor $\sigma$ cancels with the one in the denominator of $(10),$ giving:
+
+$$\tag{12}
+\begin{align}
+P(x_0 \lt X \lt x_1)
+&= \frac{1}{\sqrt{2\pi}}\int_{z_0}^{z_1} e^{-z^2/2} \ dz \\[12pt]
+&= P(z_0 \lt Z \lt z_1)
+\end{align}
+$$
+
+To calculate the probability in $(12),$ we therefore subtract the cumulative probability at $z_0$ from the cumulative probability at $z_1.$
 
 ## Cumulative distribution function
 
-The cumulative distribution function of the standard normal variable is denoted by $\Phi.$ For every real number $z,$ it is the probability to the left of $z$:
+We now introduce the cumulative distribution function to express the cumulative probability used in calculating $(12).$ For the standard normal variable $Z,$ this function is denoted by $\Phi$ and gives, for each $z\in\mathbb{R},$ the probability that $Z$ is less than or equal to $z$:
 
-$$\Phi(z) = P(Z \le z) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{z} e^{-\frac{t^{2}}{2}} \ dt$$
+$$
+\begin{align}
+\Phi(z) &= P(Z \le z) \notag \\[6pt]
+        &= \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{z} e^{-t^2/2} \ dt \tag{13}
+\end{align}
+$$
 
-The value $\Phi(z)$ is the area under the standard normal curve to the left of $z.$ It increases from $0$ to $1$ as $z$ runs over the real line, and $\Phi(0) = 1/2$ by symmetry. The symmetry identity is:
+In this notation, the probability in $(12)$ is $P(z_0\lt Z\lt z_1)=\Phi(z_1)-\Phi(z_0).$
 
-$$\Phi(-z) = 1 - \Phi(z)$$
+To write the integral in $(13)$ in terms of the error function, recall its definition:
 
-The values for negative arguments follow from this identity and the values with $z \ge 0.$ For a general variable $X \sim \mathcal{N}(\mu, \sigma^{2}),$ the probability $P(X \le x)$ equals $\Phi((x-\mu)/\sigma)$ after standardization. The [standard normal Z table](../standard-normal-z-table/) tabulates $\Phi$ and shows how to read its values and combine them for specific probabilities.
+$$\mathrm{erf}(x)=\frac{2}{\sqrt{\pi}}\int_0^x e^{-u^2} \ du \tag{14}$$
 
-## Quantiles of the standard normal distribution
+As we saw earlier, the integral of the density in $(13)$ from $-\infty$ to $0$ is $1/2,$ and substituting $u=t/\sqrt{2}$ in the integral from $0$ to $z$ puts it in the form of $(14),$ giving:
 
-In some problems the probability is known and the corresponding value is unknown, so the inverse of $\Phi$ is required. For $\alpha \in (0, 1),$ the [quantile](../median-and-quantiles/) $z_\alpha$ of the standard normal distribution is the value with probability $\alpha$ to its left:
+$$
+\begin{align}
+\Phi(z) &= \frac{1}{2}+\frac{1}{\sqrt{\pi}}\int_0^{z/\sqrt{2}} e^{-u^2} \ du \notag \\[6pt]
+        &= \frac{1}{2}\left(1+\mathrm{erf}\left(\frac{z}{\sqrt{2}}\right)\right) \tag{15}
+\end{align}
+$$
 
-$$P(Z \le z_\alpha) = \Phi(z_\alpha) = \alpha$$
+At $z=0,$ equation $(15)$ gives $\Phi(0)=1/2,$ and by symmetry the area to the left of $-z$ equals the area to the right of $z,$ so:
 
-The quantile $z_\alpha$ is the argument corresponding to $\alpha$ in the table of $\Phi.$ The quantiles that recur in interval estimation are:
+$$\Phi(-z)=1-\Phi(z) \tag{16}$$
+
+Identity $(16)$ is important because it allows us to use a [standard normal table](../standard-normal-z-table/) even when it lists values only for $z\ge 0.$ In general, for a variable $X\sim\mathcal{N}(\mu,\sigma^2),$ we can standardize the threshold $x$ as in $(8)$ and read off the corresponding cumulative probability, given by:
+
+$$P(X\le x)=\Phi\left(\frac{x-\mu}{\sigma}\right) \tag{17}$$
+
+## Quantiles
+
+In $(17)$ we obtained the cumulative probability from a given threshold, but in some problems the probability $\alpha\in(0,1)$ is known and we seek the threshold, which is given by the inverse of $\Phi$:
+
+$$z_\alpha=\Phi^{-1}(\alpha)$$
+
+This threshold is called the $\alpha$-quantile of the standard normal distribution and satisfies:
+
+$$P(Z\le z_\alpha)=\Phi(z_\alpha)=\alpha \tag{18}$$
+
+In practice, the quantile $z_\alpha$ is the argument corresponding to the value $\alpha$ in a table of $\Phi.$ The following [quantiles](../median-and-quantiles/) are among those most commonly used in interval estimation:
 
 | $\alpha$   | $0.90$ | $0.95$  | $0.975$ | $0.99$ | $0.995$ |
 | ---------- | ------ | ------- | ------- | ------ | ------- |
 | $z_\alpha$ | $1.28$ | $1.645$ | $1.96$  | $2.33$ | $2.58$  |
 
-By symmetry, for $t > 0,$ the interval $[-t, t]$ has probability:
+For example, we can use the table to find the value $t\ge 0$ for which the interval $[-t,t]$ contains $95\%$ of the probability. Again using the symmetry in $(16),$ we have:
 
-$$P(|Z| \le t) = 2\Phi(t) - 1$$
+$$
+\begin{align}
+P(|Z|\le t) &= \Phi(t)-\Phi(-t) \notag \\[6pt]
+            &= 2\Phi(t)-1 \tag{19}
+\end{align}
+$$
 
-Requiring $P(|Z| \le t) = 0.95$ gives $\Phi(t) = 0.975,$ hence $t = 1.96.$ The event $-1.96 \le Z \le 1.96$ therefore has probability $0.95,$ and the endpoint $1.96$ is the quantile used in a $95\%$ confidence statement.
+Setting $2\Phi(t)-1=0.95$ in $(19)$ gives $\Phi(t)=0.975,$ and looking up this value in the table gives $t=z_{0.975}\approx 1.96.$
 
 ## Three-sigma rule
 
-In a normal distribution the probability of an interval depends only on its distance from the mean, measured in standard deviations. The 68-95-99.7 rule, also called the three-sigma rule, describes the concentration of probability near the center.
+We now consider the three-sigma rule, which follows by setting $t=1,2,3$ in $(19)$ to obtain the probabilities that a normal variable $X$ lies within one, two, or three standard deviations of its mean.
 
 ![IMG. 3](svg/normal-distribution-3.svg)
 
-+ About $68\%$ of the values lie within one standard deviation of the mean, split as $34.1\%$ on each side.
-+ About $95\%$ lie within two standard deviations, which adds a further $13.6\%$ on each side of the first band.
-+ About $99.7\%$ lie within three standard deviations, which adds a further $2.1\%$ on each side.
+In the figure, the areas under the curve can be read from the mean outward:
 
-> These percentages are the standard normal values $2\Phi(1) - 1,$ $2\Phi(2) - 1,$ and $2\Phi(3) - 1.$ Beyond three standard deviations only about $0.3\%$ of the probability remains, divided equally between the two tails.
++ The interval $[\mu-\sigma,\mu+\sigma]$ contains about $68\%$ of the probability, split by symmetry into two areas of about $34.1\%$ each.
++ Extending the interval to $\mu\pm2\sigma$ adds about $13.6\%$ on each side, bringing the total probability to about $95\%.$
++ Extending it to $\mu\pm3\sigma$ adds about $2.1\%$ more on each side, bringing the total to about $99.7\%.$
 
-## Central limit theorem
+These percentages are given by the following standard normal probabilities:
 
-Under the conditions below, the normal distribution is the limiting law of standardized sums and averages. Let $X_1, X_2, \dots, X_n$ be independent and identically distributed random variables, each with mean $E(X_i) = \mu$ and finite variance $\mathrm{Var}(X_i) = \sigma^{2} > 0.$
+$$
+\begin{align}
+P(|Z|\le 1) &= 2\Phi(1)-1 \approx 68.27\% \\[6pt]
+P(|Z|\le 2) &= 2\Phi(2)-1 \approx 95.45\% \\[6pt]
+P(|Z|\le 3) &= 2\Phi(3)-1 \approx 99.73\%
+\end{align}
+$$
 
-Consider first their sum:
+Beyond three standard deviations from the mean, about $0.3\%$ of the probability remains, split equally between the two tails. In some problems this probability is negligible.
 
-$$S_n = X_1 + X_2 + \cdots + X_n$$
-
-By linearity of the mean and independence of the terms, the sum has mean and variance:
-
-$$E(S_n) = n\mu \quad \text{and} \quad \mathrm{Var}(S_n) = n\sigma^{2}$$
-
-For large $n$ the distribution of $S_n$ is approximately $\mathcal{N}(n\mu, n\sigma^{2}),$ and the standardized sum approaches the standard normal distribution:
-
-$$\frac{S_n - n\mu}{\sigma\sqrt{n}} \xrightarrow{d} \mathcal{N}(0, 1) \quad \text{as } n \to \infty$$
-
-The same statement holds for the [sample mean](../arithmetic-mean/) $\bar{X}_n = S_n/n.$ Dividing the sum by $n$ gives:
-
-$$\bar{X}_n = \frac{1}{n} \sum_{i=1}^{n} X_i$$
-
-The sample mean has mean $E(\bar{X}_n) = \mu$ and variance $\mathrm{Var}(\bar{X}_n) = \sigma^{2}/n.$ Its standardized form has the same limit:
-
-$$\frac{\bar{X}_n - \mu}{\sigma / \sqrt{n}} \xrightarrow{d} \mathcal{N}(0, 1) \quad \text{as } n \to \infty$$
-
-Under these hypotheses, the sum and the sample mean have approximately normal distributions for large $n.$
-
-> The notation $\xrightarrow{d}$ denotes convergence in distribution. The distribution of the standardized variable approaches the standard normal distribution as $n$ increases. A common working guideline is $n > 30,$ though the required sample size depends on how far the original distribution departs from symmetry.
-
-## Example with the central limit theorem
-
-A courier depot processes $n = 200$ parcels in a shift. The parcel weights are independent, each with mean $\mu = 12$ kg and standard deviation $\sigma = 5$ kg, and the shift total is $S = X_1 + \cdots + X_{200}.$ We estimate the probability that the total exceeds $2500$ kg.
-
-The total has mean and standard deviation:
-
-$$E(S) = n\mu = 200 \times 12 = 2400 \quad \text{and} \quad \sigma\sqrt{n} = 5\sqrt{200} \approx 70.7$$
-
-By the central limit theorem $S$ is approximately $\mathcal{N}(2400, 5000).$ The standardized threshold is:
-
-$$z = \frac{2500 - 2400}{70.7} \approx 1.41$$
-
-The upper-tail probability is therefore:
-
-$$P(S > 2500) \approx P(Z > 1.41) = 1 - \Phi(1.41) = 1 - 0.9207 = 0.0793$$
-
-The shift total exceeds $2500$ kg with probability about $0.079,$ or $7.9\%.$
-
-## Related distributions and approximations
-
-The normal distribution is the limiting or approximating model for several others. A [binomial](../binomial-distribution/) variable $X \sim \mathrm{Bin}(n, p)$ is a sum of $n$ independent [Bernoulli variables](../bernoulli-distribution/), so the central limit theorem applies to it. The de Moivre-Laplace theorem states that the standardized binomial converges to the standard normal:
-
-$$\frac{X - np}{\sqrt{np(1-p)}} \xrightarrow{d} \mathcal{N}(0, 1) \quad \text{as } n \to \infty$$
-
-The approximation is usually applied when $np > 5$ and $n(1-p) > 5.$ Since the binomial is discrete and the normal continuous, replacing each integer bound $k$ by $k \pm 0.5,$ the continuity correction, sharpens the estimate of interval probabilities. The [binomial distribution](../binomial-distribution/) page develops this approximation with a worked example.
-
-The normal distribution is also the large-sample reference for two distributions built from it. The [chi-square distribution](../chi-square-distribution/) with $n$ degrees of freedom is the law of a sum of $n$ squared independent standard normal variables, with $E(X) = n$ and $\mathrm{Var}(X) = 2n$; after standardization it approaches the standard normal, so its quantiles satisfy $\chi^{2}_\alpha(n) \approx z_\alpha\sqrt{2n} + n$ for large $n.$ [Student's t distribution](../student-t-distribution/) with $n$ degrees of freedom approaches the standard normal directly as $n$ grows, so $t_\alpha(n) \approx z_\alpha$ for large $n.$
+The normal distribution can also approximate a [discrete distribution](../discrete-random-variables/). For example, a [binomial variable](../binomial-distribution/) is the sum of $n$ independent [Bernoulli variables](../bernoulli-distribution/) with the same probability of success $p.$ By the [central limit theorem](../central-limit-theorem/), if $0\lt p\lt 1$ is fixed and $n$ increases, the standardized binomial distribution converges in distribution to the standard normal.
