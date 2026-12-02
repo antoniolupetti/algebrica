@@ -41,7 +41,7 @@ D=\{\ x\in A\mid x\notin f(x)\ \}
 \tag{4}
 $$
 
-The set $D$ belongs to $\mathcal{P}(A).$ If $D=f(z)$ for some $z\in A,$ there would be two cases. If $z\in D,$ then by $(4)$ we would have $z\notin f(z),$ that is, $z\notin D,$ whereas if $z\notin D,$ then, since $D=f(z),$ we would have $z\notin f(z)$ and hence, by $(4),$ $z\in D,$ giving a contradiction in either case. Thus $D$ is not the image of any element of $A,$ so $f$ is not surjective and, since it is arbitrary, there is no bijection between $A$ and $\mathcal{P}(A).$
+The set $D$ belongs to $\mathcal{P}(A).$ If $D=f(z)$ for some $z\in A,$ there would be two cases. If $z\in D,$ then by $(4)$ we would have $z\notin f(z),$ that is, $z\notin D,$ whereas if $z\notin D,$ then by $(4)$ we would have $z\in f(z),$ that is, $z\in D,$ giving a contradiction in either case. Thus $D$ is not the image of any element of $A,$ so $f$ is not surjective and, since it is arbitrary, there is no bijection between $A$ and $\mathcal{P}(A).$
 
 For $A=\mathbb{N},$ the theorem shows that the power set of the [natural numbers](../natural-numbers/) is [uncountable](../cardinality-and-countable-sets/). Denoting the cardinality of $\mathcal{P}(A)$ by $2^{|A|}$ and recalling that $|\mathbb{N}|=\aleph_0,$ we obtain:
 

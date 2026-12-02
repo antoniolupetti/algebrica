@@ -41,7 +41,7 @@ D=\{\ x\in A\mid x\notin f(x)\ \}
 \tag{4}
 $$
 
-L'insieme $D$ appartiene a $\mathcal{P}(A).$ Se fosse $D=f(z)$ per qualche $z\in A,$ avremmo due casi. Se $z\in D,$ per la $(4)$ avremmo $z\notin f(z),$ cioè $z\notin D$ mentre se $z\notin D,$ poiché $D=f(z),$ avremmo $z\notin f(z)$ e quindi, per la $(4),$ $z\in D$ e in entrambi i casi otteniamo una contraddizione. Dunque $D$ non è immagine di alcun elemento di $A,$ perciò $f$ non è suriettiva e, poiché è arbitraria, non esiste alcuna biiezione fra $A$ e $\mathcal{P}(A).$
+L'insieme $D$ appartiene a $\mathcal{P}(A).$ Se fosse $D=f(z)$ per qualche $z\in A,$ avremmo due casi. Se $z\in D,$ per la $(4)$ avremmo $z\notin f(z),$ cioè $z\notin D$ mentre se $z\notin D,$ per la $(4)$ avremmo $z\in f(z),$ cioè $z\in D.$ In entrambi i casi otteniamo una contraddizione. Dunque $D$ non è immagine di alcun elemento di $A,$ perciò $f$ non è suriettiva e, poiché è arbitraria, non esiste alcuna biiezione fra $A$ e $\mathcal{P}(A).$
 
 Per $A=\mathbb{N},$ il teorema mostra che l'insieme delle parti dei naturali non è numerabile. Indicando con $2^{|A|}$ la cardinalità di $\mathcal{P}(A)$ e ricordando che $|\mathbb{N}|=\aleph_0,$ otteniamo:
 
