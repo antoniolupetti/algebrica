@@ -11,33 +11,33 @@ tags:
   - statistics
   - z-score
 ---
-## From the normal to the standard normal distribution
+## Standard normal table
 
-If $X$ has a [normal distribution](../normal-distribution/) $\mathcal{N}(\mu, \sigma^{2}),$ its standardized variable $Z$ is defined by:
+As we saw in the entry on the [normal distribution](../normal-distribution/), if $X$ has distribution $\mathcal{N}(\mu, \sigma^2),$ we can define a standardized variable $Z$ as follows:
 
-$$Z = \frac{X - \mu}{\sigma}$$
+$$
+\begin{align}
+Z &= \frac{X-\mu}{\sigma} \tag{1}
+\end{align}
+$$
 
-This transformation is called standardization. For each value $x$ of the [continuous random variable](../continuous-random-variables/) $X,$ the corresponding value $z$ is the difference between $x$ and the [mean](../mean-or-expected-value-of-a-random-variable/) $\mu,$ measured in [standard deviations](../variance-and-covariance-of-a-random-variable/). The variable $Z$ has the standard normal distribution $\mathcal{N}(0, 1),$ with mean $0$ and standard deviation $1.$
+For any $\mu$ and $\sigma \gt 0,$ the variable $Z$ defined by $(1)$ has the standard normal distribution $\mathcal{N}(0,1),$ with [mean](../mean-or-expected-value-of-a-random-variable/) $0$ and [standard deviation](../variance-and-covariance-of-a-random-variable/) $1.$ Standardization therefore allows us to use a single table, called the $Z$ table, to find probabilities and critical values for any normal distribution. For each value of $z,$ the table gives the cumulative probability to the left of $z,$ which is the value of the standard normal [cumulative distribution function](../continuous-random-variables/) $\Phi$ at $z:$
 
-After standardization, every normal variable has the same distribution. Thus probabilities and [critical values](../median-and-quantiles/) for any normal distribution can be calculated from $\mathcal{N}(0, 1)$ using one reference table, the Z table, instead of evaluating a separate integral for each pair $(\mu, \sigma).$
+$$\Phi(z) = P(Z \le z) \tag{2}$$
 
-## Standard Z table
-
-The standard Z table lists, for each value of $z,$ the cumulative probability to its left. This probability is the [cumulative distribution function](../continuous-random-variables/) of the standard normal variable, written $\Phi(z)$:
-
-$$\Phi(z) = P(Z \le z)$$
-
-The value $\Phi(z)$ is the area under the standard normal curve from $-\infty$ up to $z.$
+Thus $(2)$ gives the area under the standard normal curve from $-\infty$ to $z.$
 
 ![IMG. 1](svg/standard-normal-z-table-1.svg)
 
-Since the standard normal distribution is continuous, every single value has probability zero, so $P(Z = z) = 0.$ Including or excluding the endpoint $z$ therefore does not change the cumulative probability:
+As we know, the point $z$ contributes no area under the curve because a continuous distribution assigns zero probability to any single point, so we can write:
 
-$$P(Z < z) = P(Z \le z)$$
+$$P(Z = z) = 0\tag{3}$$
 
-> The [normal distribution](../normal-distribution/) page defines $\Phi$ as an [improper integral](../improper-integrals/) of the standard normal density and derives its properties. Here its values are read from the table.
+By $(3),$ the cumulative probability is the same whether we include or exclude the endpoint $z,$ so the following equality holds:
 
-The full table covers a wide range of $z$ values. The extract below shows a portion of it, with probabilities rounded to four decimal places.
+$$P(Z \lt z) = P(Z \le z) \tag{4}$$
+
+Let us look at the layout of the $Z$ table, which in its full form covers a wide range of $z$ values. Here is an excerpt:
 
 | z   | .00   | .01   | .02   | .03   | .04   | .05   | .06   | .07   | .08   | ... |
 |-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-----|
@@ -54,17 +54,7 @@ The full table covers a wide range of $z$ values. The extract below shows a port
 | 1.0 | .8413 | .8438 | .8461 | .8485 | .8508 | .8531 | .8554 | .8577 | .8599 | ... |
 | ... | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ... |
 
-> An [interactive Z table](https://ztable.io) computes cumulative probabilities for a given value of $z.$
-
-The table is read by splitting $z$ into two parts.
-
-+ The row gives the [integer](../integers/) part of $z$ and its first decimal.
-+ The column gives the second decimal.
-+ The cell at their intersection contains the cumulative probability $\Phi(z).$
-
-## Example 1
-
-For the standard normal variable $Z$ at $z = 0.16,$ the cumulative probability to its left is found in row $0.1$ and column $0.06.$ The entry at their intersection is $0.5636,$ so $\Phi(0.16) \approx 0.5636.$
+To read the table, use the integer part of $z$ and its first decimal digit to find the row, then use the second decimal digit to find the column and read the cumulative probability $\Phi(z)$ at their intersection. To see how this works, we look up the cumulative probability to the left of $z = 0.16.$ In $0.16,$ the tenths digit is $1$ and the hundredths digit is $6,$ so we use row $0.1$ and column $0.06.$ At their intersection we find $\Phi(0.16) \approx 0.5636,$ which means that the probability that $Z$ is less than or equal to $0.16$ is about $56.36\%.$
 
 | z   | .00   | .01   | .02   | .03   | .04   | .05   | .06   | .07   | .08   | ... |
 |-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-----|
@@ -72,56 +62,78 @@ For the standard normal variable $Z$ at $z = 0.16,$ the cumulative probability t
 | 0.1 | .5398 | .5438 | .5478 | .5517 | .5557 | .5596 | .5636 | .5675 | .5714 | ... |
 | ... | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ... |
 
-Thus about $56.36\%$ of values from the standard normal distribution are less than $0.16$:
+The following figure shows this probability as the [area under the curve](../definite-integrals/) to the left of $z=0.16:$
 
-$$P(Z < 0.16) \approx 0.5636$$
+$$P(Z \lt 0.16) \approx 0.5636 \tag{5}$$
 
 ![IMG. 2](svg/standard-normal-z-table-2.svg)
 
-The total area under the curve equals $1,$ so the complementary probability is:
+Since the total area under the normal curve is $1,$ we find the area to the right of $0.16$ by subtracting the area to its left, calculated in $(5),$ from the total. The probability that $Z$ exceeds $0.16$ is therefore:
 
-$$P(Z > 0.16) \approx 1 - 0.5636 = 0.4364$$
+$$
+\begin{align}
+P(Z \gt 0.16) &= 1 - \Phi(0.16) \\[6pt]
+&\approx 1 - 0.5636 = 0.4364 \tag{6}
+\end{align}
+$$
 
-The probability that $Z$ lies between $0$ and $0.16$ is the difference between the cumulative values at $0.16$ and $0$:
+To find the area between $0$ and $0.16,$ we subtract from $\Phi(0.16)$ the area to the left of $0,$ which is $0.5$ by symmetry about the vertical axis, giving:
 
-$$P(0 < Z < 0.16) = \Phi(0.16) - \Phi(0) \approx 0.5636 - 0.5 = 0.0636$$
+$$
+\begin{align}
+P(0 \lt Z \lt 0.16) &= \Phi(0.16) - \Phi(0) \\[6pt]
+&\approx 0.5636 - 0.5 = 0.0636 \tag{7}
+\end{align}
+$$
 
-By symmetry about the mean, the interval $-0.16 < Z < 0.16$ has twice this probability:
+By the same symmetry, the area between $-0.16$ and $0$ equals the area between $0$ and $0.16,$ so we double the result in $(7)$ to obtain the probability for the entire interval:
 
-$$P(-0.16 < Z < 0.16) = 2P(0 < Z < 0.16) \approx 0.1272$$
+$$
+\begin{align}
+P(-0.16 \lt Z \lt 0.16) &= 2P(0 \lt Z \lt 0.16) \\[6pt]
+&\approx 2 \cdot 0.0636 = 0.1272 \tag{8}
+\end{align}
+$$
 
 ## Combining table values
 
-A single entry gives $\Phi(z) = P(Z \le z).$ Other probabilities follow from it by complementation and difference.
+We can now extend the calculations in the preceding example to a threshold $a$ or an [interval](../intervals/) with endpoints $a \lt b.$ As in $(6),$ we find the area to the right of $a$ by subtracting the area to its left from the total area of $1:$
 
-+ The right tail is the complement of the entry, $P(Z > a) = 1 - \Phi(a).$
-+ The probability of an [interval](../intervals/) is a difference of two entries, $P(a < Z < b) = \Phi(b) - \Phi(a).$
+$$
+\begin{align}
+P(Z \gt a) &= 1-\Phi(a) \tag{9}
+\end{align}
+$$
 
-A table that lists only $z \ge 0$ can also be used for negative arguments through the symmetry of the curve about $0,$ where $\Phi(-z) = 1 - \Phi(z).$ The [normal distribution](../normal-distribution/) page derives this identity.
+To find the area between $a$ and $b,$ we proceed as in $(7)$ and subtract the area to the left of $a$ from the area to the left of $b:$
 
-For an interval with one negative endpoint, we combine both rules. For $a = -1.37$ and $b = 2.01,$ the interval probability is:
+$$
+\begin{align}
+P(a \lt Z\le b) &= \Phi(b)-\Phi(a) \tag{10}
+\end{align}
+$$
 
-$$P(-1.37 < Z \le 2.01) = \Phi(2.01) - \Phi(-1.37) = \Phi(2.01) + \Phi(1.37) - 1$$
+If the table lists only nonnegative values and an endpoint is negative, we can use symmetry to find the cumulative probability at that endpoint. For $z \gt 0,$ the area to the left of $-z$ equals the area to the right of $z,$ which by $(9)$ is $1-\Phi(z).$ For example, applying $(10)$ with $a=-1.37$ and $b=2.01$ gives:
 
-The four-decimal table entries are $\Phi(2.01) \approx 0.9778$ and $\Phi(1.37) \approx 0.9147,$ so:
+$$
+\begin{align}
+P(-1.37 \lt Z\le 2.01) &= \Phi(2.01)-\Phi(-1.37) \\[6pt]
+&= \Phi(2.01)+\Phi(1.37)-1 \\[6pt]
+&\approx 0.9778+0.9147-1 = 0.8925 \tag{11}
+\end{align}
+$$
 
-$$P(-1.37 < Z \le 2.01) \approx 0.9778 + 0.9147 - 1 = 0.8925$$
+## Example
 
-> The [normal approximation of the binomial distribution](../binomial-distribution/) uses the same subtraction of cumulative values after the discrete bounds have been adjusted and standardized.
-
-## Example 2
-
-The lifetime of a rechargeable battery is normally distributed with mean $\mu = 8.0$ hours and standard deviation $\sigma = 1.2$ hours. We find the probability that a battery lasts less than $6.5$ hours.
-
-The probability $P(X < 6.5)$ is the area under the curve to the left of $6.5.$ We standardize the value:
+As an example, suppose a battery's running time is normally distributed with mean $\mu = 8.0$ hours and standard deviation $\sigma = 1.2$ hours, and we want to find the probability that a battery lasts less than $6.5$ hours. We therefore standardize using $(1),$ which gives:
 
 $$z = \frac{x - \mu}{\sigma}$$
 
-For $x = 6.5$ hours, the standardized value is:
+For $x = 6.5$ hours, the standardized value is therefore:
 
 $$z = \frac{6.5 - 8.0}{1.2} = \frac{-1.5}{1.2} = -1.25$$
 
-The required probability is $P(Z < -1.25) = \Phi(-1.25).$
+The required probability is thus $P(Z \lt -1.25) = \Phi(-1.25).$ We now look up this value in the $Z$ table:
 
 | z     | .00   | .01   | .02   | .03   | .04   | .05   | .06   | .07   | .08   | ... |
 |--------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-----|
@@ -130,26 +142,43 @@ The required probability is $P(Z < -1.25) = \Phi(-1.25).$
 | -1.3   | .0968 | .0951 | .0934 | .0918 | .0901 | .0885 | .0869 | .0853 | .0838 | ... |
 | ...    | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ... |
 
-The entry in row $-1.2$ and column $0.05$ is $0.1056.$ The figure below shows this probability as the area under the standard normal curve to the left of $z = -1.25$:
+For $z=-1.25,$ we read the required probability at the intersection of row $-1.2$ and column $0.05:$
 
-$$P(Z < -1.25) \approx 0.1056$$
+$$
+\begin{align}
+P(X \lt 6.5) &= P(Z \lt -1.25) \approx 0.1056 \tag{12}
+\end{align}
+$$
+
+Thus, in the figure, the probability given by $(12)$ corresponds to the area under the standard normal curve to the left of $-1.25.$
 
 ![IMG. 3](svg/standard-normal-z-table-3.svg)
 
-> The same value follows from symmetry for a table that lists only $z \ge 0,$ since $\Phi(-1.25) = 1 - \Phi(1.25) \approx 1 - 0.8944 = 0.1056.$
+If the table lists only nonnegative values of $z,$ we look up $\Phi(1.25)\approx 0.8944.$ By symmetry, the area to the left of $-1.25$ equals the area to the right of $1.25,$ so we recover the value in $(12):$
 
-According to the model, about $10.56\%$ of the batteries last less than $6.5$ hours.
+$$
+\begin{align}
+\Phi(-1.25) &= 1-\Phi(1.25) \\[6pt]
+&\approx 1-0.8944 = 0.1056 \tag{13}
+\end{align}
+$$
 
-## Reading the table in reverse
+Our calculation therefore gives a probability of about $10.56\%$ that a battery lasts less than $6.5$ hours.
 
-In some problems, the cumulative probability is given and $z$ is unknown. To determine $z,$ locate the probability in the body of the table and read the corresponding value from its row and column.
+- - -
 
-Suppose that the probability to the left of $z$ is $0.85.$ Then:
+In the battery example, we started with $z$ and looked up the cumulative probability. If instead we know the probability $\alpha$ and want to find the value of $z$ for which the area to its left equals $\alpha,$ we read the table in reverse. The value we seek is the [quantile](../median-and-quantiles/) of order $\alpha$ of the standard normal distribution, defined by the following equation:
 
-$$\Phi(z) = P(Z \le z) = 0.85$$
+$$
+\begin{align}
+\Phi(z_\alpha) &= P(Z\le z_\alpha)=\alpha \tag{14}
+\end{align}
+$$
 
-The entry closest to $0.85$ is $0.8508,$ in row $1.0$ and column $0.04,$ so:
+For example, when $\alpha=0.85,$ we look through the table for the probability closest to $0.85$ and find $0.8508$ at the intersection of row $1.0$ and column $0.04,$ giving $z_{0.85}\approx 1.04.$
 
-$$z \approx 1.04$$
-
-The value with a prescribed probability $\alpha$ to its left is the [quantile](../median-and-quantiles/) $z_\alpha$ of the standard normal distribution. For example, $0.97$ lies between $\Phi(1.88) \approx 0.9699$ and $\Phi(1.89) \approx 0.9706,$ and is closer to $\Phi(1.88),$ so its quantile is approximately $1.88.$ The [normal distribution](../normal-distribution/) page lists quantiles commonly used in interval estimation.
+| z   | .00   | .01   | .02   | .03   | .04   | .05   | .06   | .07   | .08   | ... |
+|-----|-------|-------|-------|-------|-------|-------|-------|-------|-------|-----|
+| 0.9 | .8159 | .8186 | .8212 | .8238 | .8264 | .8289 | .8315 | .8340 | .8365 | ... |
+| 1.0 | .8413 | .8438 | .8461 | .8485 | .8508 | .8531 | .8554 | .8577 | .8599 | ... |
+| ... | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ...   | ... |
