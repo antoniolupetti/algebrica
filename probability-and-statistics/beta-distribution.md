@@ -15,178 +15,190 @@ tags:
   - uniform-distribution
   - variance
 ---
-## Introduction to the beta distribution
+## Definition
 
-The beta distribution is a continuous probability distribution on the open [interval](../intervals/) $(0, 1).$ It has two positive parameters $\alpha$ and $\beta,$ which determine the curvature of the density and the distribution of its mass along the interval. A beta-distributed random variable takes values only between $0$ and $1,$ so the distribution can model proportions, ratios, and probabilities. Its [probability density function](../continuous-random-variables/) is:
+The beta distribution is a continuous probability distribution on the [open interval](../intervals/) $(0, 1)$ with two positive parameters, $\alpha$ and $\beta,$ that determine the shape of its [probability density](../continuous-random-variables/) on this interval:
 
-$$f(x; \alpha, \beta) = \frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)} \quad 0 < x < 1$$
+$$f(x; \alpha, \beta) = \frac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)} \tag{1}$$
 
-The normalizing constant $B(\alpha, \beta)$ is the beta function, which has the gamma-function representation:
+The denominator $B(\alpha, \beta)$ in the density formula $(1)$ can be expressed in terms of the [gamma function](../gamma-distribution/) using the identity:
 
-$$B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)}$$
+$$B(\alpha, \beta) = \dfrac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)}$$
 
-Substitution gives the following equivalent form of the density:
+For $\alpha \gt 0$ and $\beta \gt 0,$ the beta function is defined by the following integral:
 
-$$f(x; \alpha, \beta) = \frac{\Gamma(\alpha + \beta)}{\Gamma(\alpha)\Gamma(\beta)} x^{\alpha - 1}(1 - x)^{\beta - 1}$$
+$$B(\alpha, \beta) = \int_0^1 t^{\alpha - 1}(1 - t)^{\beta - 1} \ dt \tag{2}$$
 
-Outside the interval $(0, 1),$ the density is zero. The gamma function $\Gamma(c),$ defined for every $c \in \mathbb{R}^+,$ has the [improper integral](../improper-integrals/) representation:
+By $(2),$ the denominator in $(1)$ is the integral of the numerator over $(0, 1),$ so:
 
-$$\Gamma(c) = \int_{0}^{+\infty} x^{c - 1} e^{-x} \ dx$$
+$$\int_0^1 f(x; \alpha, \beta) \ dx = 1 \tag{3}$$
 
-For every [natural number](../natural-numbers/) $n,$ the identity $\Gamma(n + 1) = n!$ relates the gamma function to the [factorial](../factorial/). The function $x \mapsto \Gamma(x + 1)$ therefore extends the factorial to positive [real numbers](../real-numbers/). The [cumulative distribution function](../continuous-random-variables/) is $F(x) = P(X \le x).$ For $0 \le x \le 1,$ it has the integral representation:
+Integrating the density in $(1)$ from $0$ to $x,$ where $0 \le x \le 1,$ gives the [cumulative distribution function](../continuous-random-variables/):
 
-$$F(x; \alpha, \beta) = \frac{1}{B(\alpha, \beta)} \int_{0}^{x} t^{\alpha - 1}(1 - t)^{\beta - 1} \ dt = I_x(\alpha, \beta)$$
+$$
+\begin{align}
+F(x; \alpha, \beta) &= P(X \le x) \notag \\[6pt]
+&= \frac{1}{B(\alpha, \beta)} \int_0^x t^{\alpha - 1}(1 - t)^{\beta - 1} \ dt \tag{4}
+\end{align}
+$$
 
-The function $I_x(\alpha, \beta)$ is the regularized incomplete beta function, the incomplete integral divided by the complete beta function $B(\alpha, \beta).$ For positive integer parameters it equals an upper tail of a [binomial distribution](../binomial-distribution/) with $\alpha + \beta - 1$ trials:
+The ratio in $(4)$ is the regularized incomplete beta function, denoted by:
 
-$$I_x(\alpha, \beta) = \sum_{j = \alpha}^{\alpha + \beta - 1} \binom{\alpha + \beta - 1}{j} x^{j}(1 - x)^{\alpha + \beta - 1 - j}$$
+$$I_x(\alpha, \beta) \tag{5}$$
 
-## The shape of the beta distribution
+Since the density is zero outside $(0, 1),$ the cumulative distribution function equals $0$ for $x \le 0$ and $1$ for $x \ge 1.$ To examine the shape of the density in $(1),$ we fix $\alpha$ and $\beta$ and write:
 
-The beta distribution has different shapes according to the values of $\alpha$ and $\beta.$ Its density can be unimodal, U-shaped, or [monotonic](../increasing-and-decreasing-functions/). When both parameters are greater than $1$ or both are less than $1,$ the density has the interior [critical point](../maximum-minimum-and-inflection-points/):
+$$f(x) = f(x; \alpha, \beta)$$
 
-$$x_0 = \frac{\alpha - 1}{\alpha + \beta - 2}$$
+Since $B(\alpha, \beta)$ is constant with respect to $x,$ we can multiply both sides of $(1)$ by $B(\alpha, \beta)$ and [differentiate the product](../differentiation-rules/) on the right to obtain:
 
-The nature of this point depends on the parameters.
+$$
+\begin{align}
+B(\alpha, \beta) f'(x)
+&= (\alpha - 1)x^{\alpha - 2}(1 - x)^{\beta - 1} \notag \\[6pt]
+&\quad - (\beta - 1)x^{\alpha - 1}(1 - x)^{\beta - 2} \notag \\[6pt]
+&= x^{\alpha - 2}(1 - x)^{\beta - 2}
+\big[(\alpha - 1)(1 - x) - (\beta - 1)x\big] \tag{6}
+\end{align}
+$$
 
-+ If $\alpha > 1$ and $\beta > 1,$ the point $x_0$ is a maximum, and the distribution is unimodal with its mode there.
-+ If $0 < \alpha < 1$ and $0 < \beta < 1,$ the point $x_0$ is a minimum, and the density is U-shaped.
-+ If one parameter is greater than or equal to $1$ and the other is less than or equal to $1,$ with $(\alpha, \beta) \neq (1, 1),$ the density is monotonic.
+It follows from $(6)$ that $f'(x)$ has the same sign as the expression in square brackets. When the parameters are both greater than $1$ or both less than $1,$ this expression changes sign at its only zero:
+
+$$x_0 = \frac{\alpha - 1}{\alpha + \beta - 2} \tag{7}$$
+
++ If $\alpha \gt 1$ and $\beta \gt 1,$ the density reaches its [maximum](../maximum-minimum-and-inflection-points/) at the point $x_0$ given by $(7),$ which is therefore its unique mode.
++ If $0 \lt \alpha \lt 1$ and $0 \lt \beta \lt 1,$ the density has a minimum at $x_0$ and its graph is U-shaped.
++ If one parameter is greater than or equal to $1$ and the other is less than or equal to $1,$ with $(\alpha, \beta) \neq (1, 1),$ the density is [monotonic](../increasing-and-decreasing-functions/).
 + If $\alpha = \beta = 1,$ the density is constant.
 
-Exchanging the two parameters reflects the density about the midpoint of the interval. If $X \sim \mathrm{Beta}(\alpha, \beta),$ then $1 - X \sim \mathrm{Beta}(\beta, \alpha).$ When $\alpha = \beta,$ this reflection leaves the density unchanged, so it is [symmetric](../even-and-odd-functions/) about the vertical line $x = \tfrac{1}{2}.$
+Since $B(\alpha, \beta) = B(\beta, \alpha),$ interchanging the parameters in $(1)$ is equivalent to replacing $x$ with $1-x,$ as the following identity shows:
 
-- - -
+$$f(x; \beta, \alpha) = f(1-x; \alpha, \beta) \tag{8}$$
 
-The figure shows the symmetric case $0 < \alpha = \beta < 1.$ The density is U-shaped and tends to infinity near the endpoints of the interval $(0, 1).$ It has a minimum at $x = x_0,$ which is its lowest value on the [domain](../determining-the-domain-of-a-function/).
+The two graphs are therefore [reflections](../transformations-of-functions/) of each other across the line $x = 1/2,$ which is an axis of symmetry of the density when $\alpha = \beta.$ In probabilistic terms, $(8)$ implies that if $X \sim \mathrm{Beta}(\alpha, \beta),$ then $1-X \sim \mathrm{Beta}(\beta, \alpha).$ The figure below shows the case $0 \lt \alpha = \beta \lt 1,$ in which the density reaches its global minimum at the midpoint $x_0 = 1/2,$ as follows from $(7).$ By $(8),$ the two arms of the U are symmetric, and the density tends to $+\infty$ both as $x \to 0^+$ and as $x \to 1^-.$
 
 ![IMG. 1](svg/beta-distribution-1.svg)
 
-When $\alpha = \beta > 1,$ the beta distribution is symmetric about the vertical line $x = \tfrac{1}{2}$ and has its single mode there. As the common parameter increases, the density becomes more concentrated around $x = \tfrac{1}{2},$ and the normal distribution gives a closer approximation.
+For $\alpha = \beta \gt 1,$ the derivative in $(6)$ changes from positive to negative at the same midpoint $x_0 = 1/2,$ which in this case is the unique mode.
 
 ![IMG. 2](svg/beta-distribution-2.svg)
 
-For large values of $\alpha$ and $\beta,$ the approximating [normal distribution](../normal-distribution/) has the following mean and variance:
+When $\alpha$ and $\beta$ are both large, the beta distribution can be approximated by a [normal distribution](../normal-distribution/) with the same mean and variance:
 
-$$\mu = \frac{\alpha}{\alpha + \beta} \qquad \sigma^2 = \frac{\alpha \beta}{(\alpha + \beta)^2 (\alpha + \beta + 1)}$$
+$$
+\begin{align}
+\mu &= \frac{\alpha}{\alpha + \beta} \notag \\[6pt]
+\sigma^2 &= \frac{\alpha\beta}{(\alpha + \beta)^2(\alpha + \beta + 1)} \tag{9}
+\end{align}
+$$
 
-In the symmetric case $\alpha = \beta = k,$ these parameters are:
+For the symmetric case shown in the figure, setting $\alpha = \beta = k$ in $(9)$ gives:
 
-$$\mu = \tfrac{1}{2} \qquad \sigma^2 = \frac{1}{4(2k + 1)} \approx \frac{1}{8k}$$
+$$\mathrm{Beta}(k,k) \approx \mathcal{N}\!\left(\frac{1}{2}, \frac{1}{4(2k + 1)}\right) \tag{10}$$
 
-Thus, as $k \to \infty,$ the distributional approximation is:
-
-$$\mathrm{Beta}(k, k) \approx \mathcal{N}\!\left(\tfrac{1}{2}, \frac{1}{4(2k + 1)}\right)$$
-
-- - -
-
-For $X \sim \mathrm{Beta}(\alpha, \beta),$ the probability density function, mean, variance, and [standard deviation](../variance-and-covariance-of-a-random-variable/) are:
-
-[class="table-1"]
-
-|  |
-| :--- |
-| $f(x; \alpha, \beta) = \dfrac{x^{\alpha - 1}(1 - x)^{\beta - 1}}{B(\alpha, \beta)}, \quad 0 < x < 1$ |
-| $\mu = E(X) = \dfrac{\alpha}{\alpha + \beta}$ |
-| $\sigma^{2} = \mathrm{Var}(X) = \dfrac{\alpha \beta}{(\alpha + \beta)^{2}(\alpha + \beta + 1)}$ |
-| $\sigma = \sqrt{\dfrac{\alpha \beta}{(\alpha + \beta)^{2}(\alpha + \beta + 1)}}$ |
-
-[/class]
+The mean equals the mode $x_0 = 1/2,$ while the variance decreases like $1/(8k).$ As $k$ increases, the distribution therefore becomes more concentrated around the midpoint.
 
 ## Mean of the beta distribution
 
-A beta-distributed random variable has a [mean](../introduction-to-the-mean/), or [expected value](../mean-or-expected-value-of-a-random-variable/), determined by the shape parameters $\alpha$ and $\beta.$ By definition, its mean is:
+The [mean](../mean-or-expected-value-of-a-random-variable/) of a beta-distributed random variable depends on the parameters $\alpha$ and $\beta$ and is given by the following integral:
 
-$$\mu = E(X) = \int_{0}^{1} x f(x; \alpha, \beta) \ dx$$
+$$\mu = E(X) = \int_{0}^{1} x f(x; \alpha, \beta) \ dx = \frac{\alpha}{\alpha + \beta} \tag{11}$$
 
-Substituting the probability density function gives:
+To prove $(11),$ we first substitute the expression for the probability density into the integral:
 
 $$E(X) = \int_{0}^{1} x \frac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{B(\alpha, \beta)} \ dx$$
 
-Combining the powers of $x$ gives:
+Taking the constant outside the integral and adding the exponents of $x$ gives:
 
 $$E(X) = \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha} (1 - x)^{\beta - 1} \ dx$$
 
-The integral on the right-hand side is the beta function $B(\alpha + 1, \beta),$ hence:
+The integral on the right is the beta function $B(\alpha + 1, \beta),$ so the mean can be written as:
 
-$$E(X) = \frac{B(\alpha + 1, \beta)}{B(\alpha, \beta)}$$
+$$E(X) = \frac{B(\alpha + 1, \beta)}{B(\alpha, \beta)} \tag{12}$$
 
-The beta function has the gamma-function representation:
+To evaluate the ratio in $(12),$ we express the beta function in terms of the gamma function:
 
 $$B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)}$$
 
-Since the gamma function has the recurrence $\Gamma(c + 1) = c\Gamma(c),$ the ratio simplifies to:
+When we substitute these expressions for the two beta function values in $(12),$ the common factor $\Gamma(\beta)$ cancels. Applying the identity $\Gamma(c+1)=c\Gamma(c)$ to the two remaining ratios, with $c=\alpha$ and $c=\alpha+\beta,$ respectively, gives the value in $(11):$
 
-$$E(X) = \frac{\alpha}{\alpha + \beta}$$
-
-> The mean depends only on the two shape parameters. It exceeds $\tfrac{1}{2}$ when $\alpha > \beta$ and falls below $\tfrac{1}{2}$ when $\alpha < \beta.$
-
-- - -
-
-For each integer $k \geq 1,$ the same integral with $x^k$ in place of $x$ gives the corresponding moment of the distribution:
-
-$$E(X^k) = \frac{B(\alpha + k, \beta)}{B(\alpha, \beta)} = \prod_{r = 0}^{k - 1} \frac{\alpha + r}{\alpha + \beta + r}$$
-
-The mean is the case $k = 1,$ and the second moment $E(X^2),$ used in the next section for the variance, is the case $k = 2.$
+$$
+\begin{align}
+E(X) &= \frac{\Gamma(\alpha+1)\Gamma(\beta)}{\Gamma(\alpha+\beta+1)}
+         \cdot \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\Gamma(\beta)} \notag \\[6pt]
+&= \frac{\Gamma(\alpha+1)}{\Gamma(\alpha)}
+   \cdot \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha+\beta+1)} \notag \\[6pt]
+&= \frac{\alpha\Gamma(\alpha)}{\Gamma(\alpha)}
+   \cdot \frac{\Gamma(\alpha+\beta)}{(\alpha+\beta)\Gamma(\alpha+\beta)} \notag \\[6pt]
+&= \frac{\alpha}{\alpha+\beta}
+\end{align}
+$$
 
 ## Variance of the beta distribution
 
-The [variance](../variance-and-covariance-of-a-random-variable/) of the beta distribution is the expected squared deviation from the mean. Equivalently, it has the second-moment formula:
+We now derive the [variance](../variance-and-covariance-of-a-random-variable/) of the beta distribution. Recall the following expression for the variance of a continuous distribution:
 
-$$\sigma^2 = \mathrm{Var}(X) = E(X^2) - [E(X)]^2$$
+$$\sigma^2 = \mathrm{Var}(X) = E(X^2) - [E(X)]^2 \tag{13}$$
 
-The second moment has the integral representation:
+We first calculate $E(X^2)$ by integrating $x^2$ times the density in $(1):$
 
 $$
 \begin{align}
 E(X^2) &= \int_{0}^{1} x^2 f(x; \alpha, \beta) \ dx \\[6pt]
-&= \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha + 1} (1 - x)^{\beta - 1} \ dx \\[16pt]
-&= \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)}
+&= \frac{1}{B(\alpha, \beta)} \int_{0}^{1} x^{\alpha + 1} (1 - x)^{\beta - 1} \ dx \\[18pt]
+&= \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)} \tag{14}
 \end{align}
 $$
 
-Substituting this expression and the mean into the definition gives:
+As in the calculation of the mean, we express the ratio in $(14)$ in terms of the gamma function. Applying the recurrence twice gives $\Gamma(c+2)=(c+1)\Gamma(c+1)=(c+1)c\Gamma(c).$ After canceling the common factor $\Gamma(\beta),$ we use this identity with $c=\alpha$ and $c=\alpha+\beta:$
 
-$$\sigma^2 = \frac{B(\alpha + 2, \beta)}{B(\alpha, \beta)} - \left(\frac{\alpha}{\alpha + \beta}\right)^2$$
+$$
+\begin{align}
+E(X^2) &= \frac{\Gamma(\alpha+2)\Gamma(\beta)}{\Gamma(\alpha+\beta+2)}
+          \cdot \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\Gamma(\beta)} \notag \\[18pt]
+&= \frac{\Gamma(\alpha+2)}{\Gamma(\alpha)}
+   \cdot \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha+\beta+2)} \notag \\[12pt]
+&= \frac{(\alpha+1)\alpha\Gamma(\alpha)}{\Gamma(\alpha)}
+   \cdot \frac{\Gamma(\alpha+\beta)}{(\alpha+\beta+1)(\alpha+\beta)\Gamma(\alpha+\beta)} \notag \\[12pt]
+&= \frac{\alpha(\alpha+1)}{(\alpha+\beta)(\alpha+\beta+1)} \tag{15}
+\end{align}
+$$
 
-The beta-gamma identity is:
+Next, we calculate $[E(X)]^2$ by squaring the mean obtained in $(11):$
 
-$$B(\alpha, \beta) = \frac{\Gamma(\alpha)\Gamma(\beta)}{\Gamma(\alpha + \beta)}$$
+$$[E(X)]^2 = \left(\frac{\alpha}{\alpha+\beta}\right)^2 = \frac{\alpha^2}{(\alpha+\beta)^2} \tag{16}$$
 
-Together with the recurrence $\Gamma(c + 1) = c\Gamma(c),$ this identity simplifies the variance to:
+Substituting $(15)$ and $(16)$ into $(13)$ and bringing the two fractions to a common denominator gives:
 
-$$\sigma^2 = \frac{\alpha \beta}{(\alpha + \beta)^2 (\alpha + \beta + 1)}$$
-
-> If the ratio $\alpha/(\alpha + \beta)$ is fixed, increasing the concentration $\alpha + \beta$ decreases the variance and concentrates the distribution around its mean.
+$$
+\begin{align}
+\sigma^2 &= \frac{\alpha(\alpha+1)}{(\alpha+\beta)(\alpha+\beta+1)}
+             - \frac{\alpha^2}{(\alpha+\beta)^2} \notag \\[12pt]
+&= \frac{\alpha\big[(\alpha+1)(\alpha+\beta)-\alpha(\alpha+\beta+1)\big]}
+        {(\alpha+\beta)^2(\alpha+\beta+1)} \notag \\[6pt]
+&= \frac{\alpha\beta}{(\alpha+\beta)^2(\alpha+\beta+1)} \tag{17}
+\end{align}
+$$
 
 ## Special cases and related distributions
 
-Particular values of the shape parameters reduce the beta distribution to other named distributions on the interval $(0, 1).$
+The following special cases show how, as $\alpha$ and $\beta$ vary, probability can be spread uniformly over $(0,1)$ or concentrated near one or both endpoints. Consider the case $\alpha=\beta=1$ in $(1),$ where both exponents are zero and $B(1,1)=1.$ This gives the [uniform distribution](../uniform-distribution/) on $(0,1),$ for which $(11)$ and $(17)$ give:
 
-The [uniform distribution](../uniform-distribution/) is the case $\alpha = \beta = 1.$ Its probability density function is constant on the interval $(0, 1).$ More generally, the continuous uniform distribution on an interval $(a, b)$ has the density:
+$$f(x;1,1)=1 \qquad \mu=\frac{1}{2} \qquad \sigma^2=\frac{1}{12} \tag{18}$$
+
+The uniform density on $(a,b),$ equal to $1/(b-a)$ on the interval and zero elsewhere, thus reduces to $(18)$ when $a=0$ and $b=1.$ If both parameters decrease to $1/2,$ the mean stays at $1/2$ and the variance increases to $1/8.$ Since $B(1/2,1/2)=\pi,$ equation $(1)$ gives the density of the arcsine distribution:
+
+$$f\left(x;\tfrac{1}{2},\tfrac{1}{2}\right)=\frac{1}{\pi\sqrt{x(1-x)}} \tag{19}$$
+
+The denominator in $(19)$ reaches its maximum at the midpoint and tends to zero at both endpoints. The density therefore has a minimum at $x=1/2$ and increases without bound toward both endpoints, as in the first figure. The parameters $\alpha=2$ and $\beta=1$ give an example of a monotonic density, since $B(2,1)=1/2$ and the density increases linearly. If we interchange the parameters, $(8)$ gives the decreasing triangular density on the same interval:
 
 $$
-f(x) =
-\begin{cases}
-\dfrac{1}{b - a} & a < x < b \\[6pt]
-0 & \mathrm{otherwise}
-\end{cases}
+\begin{align}
+f(x;2,1) &= 2x \notag \\[6pt]
+f(x;1,2) &= f(1-x;2,1)=2(1-x) \tag{20}
+\end{align}
 $$
 
-For $a = 0$ and $b = 1,$ this reduces to $f(x) = 1,$ which is exactly the $\mathrm{Beta}(1, 1)$ density, constant across $(0, 1).$
+If $U$ and $V$ are independent [gamma random variables](../gamma-distribution/) with respective shape parameters $\alpha$ and $\beta$ and the same scale parameter, then the ratio of $U$ to the sum $U+V$ has a beta distribution:
 
-For $\alpha = \beta = \tfrac{1}{2},$ the beta distribution is the arcsine distribution. Its density is:
-
-$$f\!\left(x; \tfrac{1}{2}, \tfrac{1}{2}\right) = \frac{1}{\pi \sqrt{x(1 - x)}}$$
-
-This density diverges at both endpoints and has its minimum at $x = \tfrac{1}{2},$ as in the U-shaped case described above. The values $\alpha = 2$ and $\beta = 1$ give a triangular density that increases linearly on the interval:
-
-$$f(x; 2, 1) = 2x$$
-
-After exchanging the parameters, $\alpha = 1$ and $\beta = 2$ give the reflected density $f(x; 1, 2) = 2(1 - x).$ The identity $1 - X \sim \mathrm{Beta}(\beta, \alpha)$ maps one case to the other.
-
-The beta distribution also arises from the gamma distribution. If $U$ and $V$ are independent gamma variables with shape parameters $\alpha$ and $\beta$ and the same scale, their normalized ratio is beta-distributed:
-
-$$\frac{U}{U + V} \sim \mathrm{Beta}(\alpha, \beta)$$
-
-The change of variables from $(U, V)$ to $(U/(U + V), U + V)$ gives this distributional identity and the relation between the beta and gamma functions.
+$$\frac{U}{U+V}\sim\mathrm{Beta}(\alpha,\beta) \tag{21}$$
