@@ -156,6 +156,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 
 ## Foundations and general references
 
++ [Advanced Problems in Mathematics: Preparing for University](https://books.openbookpublishers.com/10.11647/obp.0181.pdf), Stephen Siklos
 + [Algebra, Topology, Differential Calculus, and Optimization Theory for Computer Science and Machine Learning](https://www.cis.upenn.edu/~jean/math-deep.pdf), Jean Gallier, Jocelyn Quaintance
 + [The Architecture of Mathematics](https://www.jstor.org/stable/2305937), Nicholas Bourbaki
 + [Book of Proof](https://richardhammack.github.io/BookOfProof/Main.pdf), Richard Hammack
