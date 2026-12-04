@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="294" viewBox="0 0 318 294" role="img" aria-label="y = x³">
+  <g fill="none" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 145.5 H304.5 M297.5 141.5 L304.5 145.5 L297.5 149.5"/>
+    <path d="M158.5 283.5 V8.5 M154.5 15.5 L158.5 8.5 L162.5 15.5"/>
+    <path d="M50.5 142.5 v6 M104.5 142.5 v6 M212.5 142.5 v6 M266.5 142.5 v6"/>
+    <path d="M155.5 17.5 h6 M155.5 81.5 h6 M155.5 209.5 h6 M155.5 273.5 h6"/>
+  </g>
+  <path d="M50.5 273.5 C86.5 145.5 122.5 145.5 158.5 145.5 S230.5 145.5 266.5 17.5" fill="none" stroke="#312f2f" stroke-width="2" stroke-linecap="round"/>
+  <g font-size="12" fill="#636060">
+    <g text-anchor="middle">
+      <text x="50.5" y="162">−2</text>
+      <text x="104.5" y="162">−1</text>
+      <text x="212.5" y="162">1</text>
+      <text x="266.5" y="162">2</text>
+    </g>
+    <g text-anchor="end">
+      <text x="150" y="21.5">8</text>
+      <text x="150" y="85.5">4</text>
+      <text x="150" y="162">0</text>
+      <text x="150" y="213.5">−4</text>
+      <text x="150" y="277.5">−8</text>
+    </g>
+    <text x="301" y="164">x</text>
+    <text x="170" y="15">y</text>
+  </g>
+  <text x="270" y="39" font-size="13" fill="#312f2f">y = x³</text>
+</svg>
