@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="212px" height="265px" viewBox="0 0 212 265" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 31</title>
+    <defs>
+        <polygon id="path-1" points="0 156 117 0 182 156"></polygon>
+    </defs>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <line x1="95.5" y1="48.5" x2="95.5" y2="116.5" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <g transform="translate(16.000000, 88.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g fill-rule="nonzero"></g>
+                <g mask="url(#mask-2)" stroke="#E2DFDD" stroke-linecap="square">
+                    <g transform="translate(-193.000000, -14.000000)">
+                        <line x1="-45.2771286" y1="111.722871" x2="268.722871" y2="111.722871" transform="translate(111.722871, 111.722871) rotate(-45.000000) translate(-111.722871, -111.722871) "></line>
+                        <line x1="-35.0542571" y1="111.722871" x2="278.945743" y2="111.722871" transform="translate(121.945743, 111.722871) rotate(-45.000000) translate(-121.945743, -111.722871) "></line>
+                        <line x1="-25.0542571" y1="111.722871" x2="288.945743" y2="111.722871" transform="translate(131.945743, 111.722871) rotate(-45.000000) translate(-131.945743, -111.722871) "></line>
+                        <line x1="-15.0542571" y1="111.722871" x2="298.945743" y2="111.722871" transform="translate(141.945743, 111.722871) rotate(-45.000000) translate(-141.945743, -111.722871) "></line>
+                        <line x1="-5.05425715" y1="111.722871" x2="308.945743" y2="111.722871" transform="translate(151.945743, 111.722871) rotate(-45.000000) translate(-151.945743, -111.722871) "></line>
+                        <line x1="4.94574285" y1="111.722871" x2="318.945743" y2="111.722871" transform="translate(161.945743, 111.722871) rotate(-45.000000) translate(-161.945743, -111.722871) "></line>
+                        <line x1="14.9457429" y1="111.722871" x2="328.945743" y2="111.722871" transform="translate(171.945743, 111.722871) rotate(-45.000000) translate(-171.945743, -111.722871) "></line>
+                        <line x1="24.9457429" y1="111.722871" x2="338.945743" y2="111.722871" transform="translate(181.945743, 111.722871) rotate(-45.000000) translate(-181.945743, -111.722871) "></line>
+                        <line x1="34.7228714" y1="111.722871" x2="348.722871" y2="111.722871" transform="translate(191.722871, 111.722871) rotate(-45.000000) translate(-191.722871, -111.722871) "></line>
+                        <line x1="44.9457429" y1="111.722871" x2="358.945743" y2="111.722871" transform="translate(201.945743, 111.722871) rotate(-45.000000) translate(-201.945743, -111.722871) "></line>
+                        <line x1="54.9457429" y1="111.722871" x2="368.945743" y2="111.722871" transform="translate(211.945743, 111.722871) rotate(-45.000000) translate(-211.945743, -111.722871) "></line>
+                        <line x1="64.9457429" y1="111.722871" x2="378.945743" y2="111.722871" transform="translate(221.945743, 111.722871) rotate(-45.000000) translate(-221.945743, -111.722871) "></line>
+                        <line x1="74.9457429" y1="111.722871" x2="388.945743" y2="111.722871" transform="translate(231.945743, 111.722871) rotate(-45.000000) translate(-231.945743, -111.722871) "></line>
+                        <line x1="84.9457429" y1="111.722871" x2="398.945743" y2="111.722871" transform="translate(241.945743, 111.722871) rotate(-45.000000) translate(-241.945743, -111.722871) "></line>
+                        <line x1="94.9457429" y1="111.722871" x2="408.945743" y2="111.722871" transform="translate(251.945743, 111.722871) rotate(-45.000000) translate(-251.945743, -111.722871) "></line>
+                        <line x1="104.945743" y1="111.722871" x2="418.945743" y2="111.722871" transform="translate(261.945743, 111.722871) rotate(-45.000000) translate(-261.945743, -111.722871) "></line>
+                        <line x1="-45.2771286" y1="111.722871" x2="268.722871" y2="111.722871" transform="translate(111.722871, 111.722871) rotate(-45.000000) translate(-111.722871, -111.722871) "></line>
+                        <line x1="-35.0542571" y1="111.722871" x2="278.945743" y2="111.722871" transform="translate(121.945743, 111.722871) rotate(-45.000000) translate(-121.945743, -111.722871) "></line>
+                        <line x1="-25.0542571" y1="111.722871" x2="288.945743" y2="111.722871" transform="translate(131.945743, 111.722871) rotate(-45.000000) translate(-131.945743, -111.722871) "></line>
+                        <line x1="-15.0542571" y1="111.722871" x2="298.945743" y2="111.722871" transform="translate(141.945743, 111.722871) rotate(-45.000000) translate(-141.945743, -111.722871) "></line>
+                        <line x1="-5.05425715" y1="111.722871" x2="308.945743" y2="111.722871" transform="translate(151.945743, 111.722871) rotate(-45.000000) translate(-151.945743, -111.722871) "></line>
+                        <line x1="4.94574285" y1="111.722871" x2="318.945743" y2="111.722871" transform="translate(161.945743, 111.722871) rotate(-45.000000) translate(-161.945743, -111.722871) "></line>
+                        <line x1="14.9457429" y1="111.722871" x2="328.945743" y2="111.722871" transform="translate(171.945743, 111.722871) rotate(-45.000000) translate(-171.945743, -111.722871) "></line>
+                        <line x1="24.9457429" y1="111.722871" x2="338.945743" y2="111.722871" transform="translate(181.945743, 111.722871) rotate(-45.000000) translate(-181.945743, -111.722871) "></line>
+                        <line x1="34.7228714" y1="111.722871" x2="348.722871" y2="111.722871" transform="translate(191.722871, 111.722871) rotate(-45.000000) translate(-191.722871, -111.722871) "></line>
+                        <line x1="44.9457429" y1="111.722871" x2="358.945743" y2="111.722871" transform="translate(201.945743, 111.722871) rotate(-45.000000) translate(-201.945743, -111.722871) "></line>
+                        <line x1="54.9457429" y1="111.722871" x2="368.945743" y2="111.722871" transform="translate(211.945743, 111.722871) rotate(-45.000000) translate(-211.945743, -111.722871) "></line>
+                        <line x1="64.9457429" y1="111.722871" x2="378.945743" y2="111.722871" transform="translate(221.945743, 111.722871) rotate(-45.000000) translate(-221.945743, -111.722871) "></line>
+                        <line x1="74.9457429" y1="111.722871" x2="388.945743" y2="111.722871" transform="translate(231.945743, 111.722871) rotate(-45.000000) translate(-231.945743, -111.722871) "></line>
+                        <line x1="84.9457429" y1="111.722871" x2="398.945743" y2="111.722871" transform="translate(241.945743, 111.722871) rotate(-45.000000) translate(-241.945743, -111.722871) "></line>
+                        <line x1="94.9457429" y1="111.722871" x2="408.945743" y2="111.722871" transform="translate(251.945743, 111.722871) rotate(-45.000000) translate(-251.945743, -111.722871) "></line>
+                        <line x1="104.945743" y1="111.722871" x2="418.945743" y2="111.722871" transform="translate(261.945743, 111.722871) rotate(-45.000000) translate(-261.945743, -111.722871) "></line>
+                        <line x1="114.722871" y1="111.722871" x2="428.722871" y2="111.722871" transform="translate(271.722871, 111.722871) rotate(-45.000000) translate(-271.722871, -111.722871) "></line>
+                        <line x1="124.945743" y1="111.722871" x2="438.945743" y2="111.722871" transform="translate(281.945743, 111.722871) rotate(-45.000000) translate(-281.945743, -111.722871) "></line>
+                        <line x1="134.945743" y1="111.722871" x2="448.945743" y2="111.722871" transform="translate(291.945743, 111.722871) rotate(-45.000000) translate(-291.945743, -111.722871) "></line>
+                        <line x1="144.945743" y1="111.722871" x2="458.945743" y2="111.722871" transform="translate(301.945743, 111.722871) rotate(-45.000000) translate(-301.945743, -111.722871) "></line>
+                        <line x1="154.945743" y1="111.722871" x2="468.945743" y2="111.722871" transform="translate(311.945743, 111.722871) rotate(-45.000000) translate(-311.945743, -111.722871) "></line>
+                        <line x1="164.945743" y1="111.722871" x2="478.945743" y2="111.722871" transform="translate(321.945743, 111.722871) rotate(-45.000000) translate(-321.945743, -111.722871) "></line>
+                        <line x1="174.945743" y1="111.722871" x2="488.945743" y2="111.722871" transform="translate(331.945743, 111.722871) rotate(-45.000000) translate(-331.945743, -111.722871) "></line>
+                        <line x1="184.945743" y1="111.722871" x2="498.945743" y2="111.722871" transform="translate(341.945743, 111.722871) rotate(-45.000000) translate(-341.945743, -111.722871) "></line>
+                        <line x1="194.722871" y1="111.722871" x2="508.722871" y2="111.722871" transform="translate(351.722871, 111.722871) rotate(-45.000000) translate(-351.722871, -111.722871) "></line>
+                        <line x1="204.945743" y1="111.722871" x2="518.945743" y2="111.722871" transform="translate(361.945743, 111.722871) rotate(-45.000000) translate(-361.945743, -111.722871) "></line>
+                        <line x1="214.945743" y1="111.722871" x2="528.945743" y2="111.722871" transform="translate(371.945743, 111.722871) rotate(-45.000000) translate(-371.945743, -111.722871) "></line>
+                        <line x1="224.945743" y1="111.722871" x2="538.945743" y2="111.722871" transform="translate(381.945743, 111.722871) rotate(-45.000000) translate(-381.945743, -111.722871) "></line>
+                        <line x1="234.945743" y1="111.722871" x2="548.945743" y2="111.722871" transform="translate(391.945743, 111.722871) rotate(-45.000000) translate(-391.945743, -111.722871) "></line>
+                        <line x1="244.945743" y1="111.722871" x2="558.945743" y2="111.722871" transform="translate(401.945743, 111.722871) rotate(-45.000000) translate(-401.945743, -111.722871) "></line>
+                        <line x1="254.945743" y1="111.722871" x2="568.945743" y2="111.722871" transform="translate(411.945743, 111.722871) rotate(-45.000000) translate(-411.945743, -111.722871) "></line>
+                        <line x1="264.945743" y1="111.722871" x2="578.945743" y2="111.722871" transform="translate(421.945743, 111.722871) rotate(-45.000000) translate(-421.945743, -111.722871) "></line>
+                        <line x1="114.722871" y1="111.722871" x2="428.722871" y2="111.722871" transform="translate(271.722871, 111.722871) rotate(-45.000000) translate(-271.722871, -111.722871) "></line>
+                        <line x1="124.945743" y1="111.722871" x2="438.945743" y2="111.722871" transform="translate(281.945743, 111.722871) rotate(-45.000000) translate(-281.945743, -111.722871) "></line>
+                        <line x1="134.945743" y1="111.722871" x2="448.945743" y2="111.722871" transform="translate(291.945743, 111.722871) rotate(-45.000000) translate(-291.945743, -111.722871) "></line>
+                        <line x1="144.945743" y1="111.722871" x2="458.945743" y2="111.722871" transform="translate(301.945743, 111.722871) rotate(-45.000000) translate(-301.945743, -111.722871) "></line>
+                        <line x1="154.945743" y1="111.722871" x2="468.945743" y2="111.722871" transform="translate(311.945743, 111.722871) rotate(-45.000000) translate(-311.945743, -111.722871) "></line>
+                        <line x1="164.945743" y1="111.722871" x2="478.945743" y2="111.722871" transform="translate(321.945743, 111.722871) rotate(-45.000000) translate(-321.945743, -111.722871) "></line>
+                        <line x1="174.945743" y1="111.722871" x2="488.945743" y2="111.722871" transform="translate(331.945743, 111.722871) rotate(-45.000000) translate(-331.945743, -111.722871) "></line>
+                        <line x1="184.945743" y1="111.722871" x2="498.945743" y2="111.722871" transform="translate(341.945743, 111.722871) rotate(-45.000000) translate(-341.945743, -111.722871) "></line>
+                        <line x1="194.722871" y1="111.722871" x2="508.722871" y2="111.722871" transform="translate(351.722871, 111.722871) rotate(-45.000000) translate(-351.722871, -111.722871) "></line>
+                        <line x1="204.945743" y1="111.722871" x2="518.945743" y2="111.722871" transform="translate(361.945743, 111.722871) rotate(-45.000000) translate(-361.945743, -111.722871) "></line>
+                        <line x1="214.945743" y1="111.722871" x2="528.945743" y2="111.722871" transform="translate(371.945743, 111.722871) rotate(-45.000000) translate(-371.945743, -111.722871) "></line>
+                        <line x1="224.945743" y1="111.722871" x2="538.945743" y2="111.722871" transform="translate(381.945743, 111.722871) rotate(-45.000000) translate(-381.945743, -111.722871) "></line>
+                        <line x1="234.945743" y1="111.722871" x2="548.945743" y2="111.722871" transform="translate(391.945743, 111.722871) rotate(-45.000000) translate(-391.945743, -111.722871) "></line>
+                        <line x1="244.945743" y1="111.722871" x2="558.945743" y2="111.722871" transform="translate(401.945743, 111.722871) rotate(-45.000000) translate(-401.945743, -111.722871) "></line>
+                        <line x1="254.945743" y1="111.722871" x2="568.945743" y2="111.722871" transform="translate(411.945743, 111.722871) rotate(-45.000000) translate(-411.945743, -111.722871) "></line>
+                        <line x1="264.945743" y1="111.722871" x2="578.945743" y2="111.722871" transform="translate(421.945743, 111.722871) rotate(-45.000000) translate(-421.945743, -111.722871) "></line>
+                        <line x1="274.945743" y1="111.722871" x2="588.945743" y2="111.722871" transform="translate(431.945743, 111.722871) rotate(-45.000000) translate(-431.945743, -111.722871) "></line>
+                        <line x1="284.945743" y1="111.722871" x2="598.945743" y2="111.722871" transform="translate(441.945743, 111.722871) rotate(-45.000000) translate(-441.945743, -111.722871) "></line>
+                        <line x1="294.945743" y1="111.722871" x2="608.945743" y2="111.722871" transform="translate(451.945743, 111.722871) rotate(-45.000000) translate(-451.945743, -111.722871) "></line>
+                        <line x1="304.722871" y1="111.722871" x2="618.722871" y2="111.722871" transform="translate(461.722871, 111.722871) rotate(-45.000000) translate(-461.722871, -111.722871) "></line>
+                        <line x1="314.945743" y1="111.722871" x2="628.945743" y2="111.722871" transform="translate(471.945743, 111.722871) rotate(-45.000000) translate(-471.945743, -111.722871) "></line>
+                        <line x1="324.945743" y1="111.722871" x2="638.945743" y2="111.722871" transform="translate(481.945743, 111.722871) rotate(-45.000000) translate(-481.945743, -111.722871) "></line>
+                        <line x1="334.945743" y1="111.722871" x2="648.945743" y2="111.722871" transform="translate(491.945743, 111.722871) rotate(-45.000000) translate(-491.945743, -111.722871) "></line>
+                        <line x1="274.945743" y1="111.722871" x2="588.945743" y2="111.722871" transform="translate(431.945743, 111.722871) rotate(-45.000000) translate(-431.945743, -111.722871) "></line>
+                        <line x1="284.945743" y1="111.722871" x2="598.945743" y2="111.722871" transform="translate(441.945743, 111.722871) rotate(-45.000000) translate(-441.945743, -111.722871) "></line>
+                        <line x1="294.945743" y1="111.722871" x2="608.945743" y2="111.722871" transform="translate(451.945743, 111.722871) rotate(-45.000000) translate(-451.945743, -111.722871) "></line>
+                        <line x1="304.722871" y1="111.722871" x2="618.722871" y2="111.722871" transform="translate(461.722871, 111.722871) rotate(-45.000000) translate(-461.722871, -111.722871) "></line>
+                        <line x1="314.945743" y1="111.722871" x2="628.945743" y2="111.722871" transform="translate(471.945743, 111.722871) rotate(-45.000000) translate(-471.945743, -111.722871) "></line>
+                        <line x1="324.945743" y1="111.722871" x2="638.945743" y2="111.722871" transform="translate(481.945743, 111.722871) rotate(-45.000000) translate(-481.945743, -111.722871) "></line>
+                        <line x1="334.945743" y1="111.722871" x2="648.945743" y2="111.722871" transform="translate(491.945743, 111.722871) rotate(-45.000000) translate(-491.945743, -111.722871) "></line>
+                    </g>
+                </g>
+            </g>
+            <polygon stroke="#312F2F" fill-rule="nonzero" points="16 244 133 88 198 244"></polygon>
+            <circle fill="#E9E3E2" cx="120" cy="192" r="52"></circle>
+            <polyline stroke="#636060" points="16 244 120 192 133 88"></polyline>
+            <line x1="120" y1="192" x2="198" y2="244" stroke="#636060"></line>
+            <line x1="120.5" y1="192" x2="78.5" y2="160.8" stroke="#636060" stroke-dasharray="4"></line>
+            <line x1="120.5" y1="192" x2="168.5" y2="172" stroke="#636060" stroke-dasharray="4"></line>
+            <line x1="120.5" y1="192" x2="120.5" y2="244" stroke="#636060" stroke-dasharray="4"></line>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="16" cy="244" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="133" cy="88" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="198" cy="244" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="120" cy="192" r="2.5"></circle>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="2" y="258">A</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="130" y="78">B</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="203" y="258">C</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="122" y="186">I</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="174" y="162">a</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="104" y="262">b</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="59" y="166">c</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="98" y="171">r</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="141" y="175">r</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="126" y="222">r</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="0" y="10">Each dashed radius is an altitude of one</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="0" y="23">of the three smaller triangles. Their areas</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="0" y="36">add up to A = (a + b + c)r/2 = sr.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

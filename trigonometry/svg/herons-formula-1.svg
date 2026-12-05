@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="243px" height="250px" viewBox="0 0 243 250" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 31</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(0.000000, 0.500000)">
+            <polygon stroke="#312F2F" fill="#E9E3E2" fill-rule="nonzero" stroke-linecap="round" stroke-linejoin="round" points="16 224.5 116 89.5 216 224.5"></polygon>
+            <path d="M116.5,89.5 L116.5,150.5 M116.5,167.5 L116.5,224.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <path d="M191,224.5 C191,216.578713 194.753866,209.126067 201.119,204.411" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="16" cy="224.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="116" cy="89.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="216" cy="224.5" r="2.5"></circle>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="0" y="240.5">A</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="112" y="78.5">B</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="223" y="240.5">C</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="174" y="153.5">a</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="113" y="246.5">b</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="50" y="153.5">c</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="180" y="212.5">γ</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="113" y="162.5">h</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="32.5" y="10">Heron's formula gives the area from the</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="32.5" y="23">three side lengths a, b and c alone, without</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="32.5" y="36">requiring the height h shown here.</tspan>
+            </text>
+            <line x1="82.5" y1="54" x2="82.5" y2="113" stroke="#BEB8B7" stroke-linecap="round"></line>
+        </g>
+    </g>
+</svg>
