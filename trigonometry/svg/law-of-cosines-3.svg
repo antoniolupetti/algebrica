@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="420px" height="340px" viewBox="0 0 420 340" version="1.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+    <title id="title">Dimostrazione cartesiana del teorema del coseno</title>
+    <desc id="desc">Triangolo ABC con A nell'origine, C di coordinate (b, 0) e B di coordinate (c cos α, c sin α). I lati BC, CA e AB hanno lunghezze a, b e c. La circonferenza ha centro A e raggio c.</desc>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle cx="165.5" cy="175.5" r="135" stroke="#BEB8B7"/>
+        <g stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.5,175.5 L394.5,175.5 M387.5,171.5 L394.5,175.5 L387.5,179.5"/>
+            <path d="M165.5,324.5 L165.5,15.5 M161.5,22.5 L165.5,15.5 L169.5,22.5"/>
+            <path d="M190.5,175.5 A25,25 0 0 0 180.5,155.5"/>
+        </g>
+        <path d="M165.5,175.5 L246.5,67.5 L320.5,175.5 Z" stroke="#312f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#312f2f">
+            <circle cx="165.5" cy="175.5" r="2.5"/>
+            <circle cx="246.5" cy="67.5" r="2.5"/>
+            <circle cx="320.5" cy="175.5" r="2.5"/>
+        </g>
+        <g font-size="12" font-weight="normal" fill="#312f2f">
+            <text x="110.5" y="195.5">A = (0, 0)</text>
+            <text x="237.5" y="48.5">B = (c cos(α), c sin(α))</text>
+            <text x="307.5" y="195.5">C = (b, 0)</text>
+            <text x="293.5" y="119.5">a</text>
+            <text x="242.5" y="195.5">b</text>
+            <text x="193.5" y="112.5">c</text>
+            <text x="194.5" y="164.5">α</text>
+        </g>
+        <g font-size="12" font-weight="normal" fill="#BEB8B7">
+            <text x="392.5" y="195.5">x</text>
+            <text x="148.5" y="23.5">y</text>
+        </g>
+    </g>
+</svg>

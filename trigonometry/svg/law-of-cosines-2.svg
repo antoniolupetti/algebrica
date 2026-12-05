@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="297px" height="232px" viewBox="0 0 297 232" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 30</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <line x1="79.5" y1="154.5" x2="79.5" y2="197.5" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <path d="M46,145 C46,135.557281 41.5541753,126.665631 34,121" stroke="#BEB8B7" stroke-linecap="round" stroke-dasharray="4"></path>
+            <path d="M279.157272,140.527171 L279.239554,140.564212 L287.239554,145.064212 C287.551061,145.239435 287.57702,145.665161 287.317431,145.882134 L287.239554,145.935788 L279.239554,150.435788 C278.998875,150.57117 278.694018,150.48581 278.558636,150.245131 C278.438297,150.031194 278.492371,149.766548 278.674909,149.615296 L278.749293,149.564212 L285.086,146 L15.5055762,146 C15.2294338,146 15.0055762,145.776142 15.0055762,145.5 C15.0055762,145.25454 15.1824514,145.050392 15.4157006,145.008056 L15.5055762,145 L285.086,145 L278.749293,141.435788 C278.535356,141.315448 278.444141,141.061202 278.521595,140.837152 L278.558636,140.754869 C278.678975,140.540933 278.933222,140.449717 279.157272,140.527171 Z" fill="#312F2F" fill-rule="nonzero"></path>
+            <line x1="106" y1="25" x2="286" y2="145" stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round" points="277 144 286 145 282 137"></polyline>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="16" cy="145" r="2.5"></circle>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="0" y="164">C</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="102" y="11">B</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="288" y="164">A</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="48" y="130">γ</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="34" y="79">u</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="47" y="79">(a)</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="132" y="164">v</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="145" y="164">(b)</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="198" y="78">v</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="211" y="78">−</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="226" y="78">u</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="240" y="78">(c)</tspan>
+            </text>
+            <path d="M33,67 L42,67 M39,65 L42,67 L39,69" stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M131,152 L140,152 M137,150 L140,152 L137,154" stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round"></path>
+            <line x1="197" y1="66" x2="206" y2="66" stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round" points="203 64 206 66 203 68"></polyline>
+            <line x1="225" y1="66" x2="234" y2="66" stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round" points="231 64 234 66 231 68"></polyline>
+            <g transform="translate(41.000000, 204.000000)" fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <text>
+                    <tspan x="0" y="10">The path C </tspan>
+                    <tspan x="57.4760742" y="10">→</tspan>
+                    <tspan x="68.4760742" y="10"> B </tspan>
+                    <tspan x="81.925293" y="10">→</tspan>
+                    <tspan x="92.925293" y="10"> A gives the same</tspan>
+                </text>
+                <text>
+                    <tspan x="0" y="24">displacement as the direct path C </tspan>
+                    <tspan x="166.310547" y="24">→</tspan>
+                    <tspan x="177.310547" y="24"> A.</tspan>
+                </text>
+            </g>
+            <path d="M106.300034,25.0840893 L106.295709,25.1653682 L105.095709,34.2653682 C105.059607,34.5391405 104.808404,34.7318104 104.534632,34.6957086 C104.291279,34.6636181 104.112006,34.4615714 104.100528,34.2247892 L104.104291,34.1346318 L105.054,26.927 L101.438228,31.7490289 L15.9,145.8 C15.7343146,146.020914 15.4209139,146.065685 15.2,145.9 C15.0036321,145.752724 14.9464384,145.488735 15.0525192,145.276734 L15.1,145.2 L100.638228,31.1490289 L104.256,26.326 L97.6015518,29.2575772 C97.3769182,29.3565229 97.1187918,29.2769479 96.9860242,29.0805546 L96.9424228,29.0015518 C96.8434771,28.7769182 96.9230521,28.5187918 97.1194454,28.3860242 L97.1984482,28.3424228 L105.598448,24.6424228 C105.929778,24.4964798 106.290942,24.7391784 106.300034,25.0840893 Z" fill="#312F2F" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>
