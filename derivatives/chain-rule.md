@@ -8,182 +8,244 @@ tags:
   - derivatives
   - differentiation-rules
 ---
-## Introduction
+## Definition
 
-Let $g$ be differentiable at $x$, and let $f$ be differentiable at $z = g(x)$. Then the composite function $y = f(g(x))$ is differentiable at $x$, and its [derivative](../derivatives/) is the product of the derivative of $f$ evaluated at $g(x)$ and the derivative of $g$ at $x$:
+The chain rule is a fundamental rule of differential calculus that gives the [derivative](../derivatives/) of a [composite function](../composite-functions/) in terms of the derivatives of its component functions. Consider a composite function of the form:
 
-$$D[f(g(x))] = f'(g(x)) \cdot g'(x)$$
+$$y = f(g(x)) \tag{1}$$
 
-This result is known as the chain rule. It states that to differentiate a composite function, one multiplies the derivative of the outer function, evaluated at the inner function, by the derivative of the inner function.
-
-In Leibniz notation, if $y = f(u)$ and $u = g(x)$, the chain rule takes the form:
-
-$$\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$$
-
-## Proof
-
-Fix the point $x$ and write $z = g(x)$. Differentiating the composition directly from the [limit](../limits/) is delicate, because the natural manipulation of the difference quotient divides by $g(x+h) - g(x)$, a quantity that can vanish for values of $h$ arbitrarily close to $0$. To sidestep this, we record the derivative of $f$ at $z$ in an auxiliary function that involves no division. Define $\varphi$ on the domain of $f$ by:
+If $g$ is differentiable at $x$ and $f$ is differentiable at $g(x),$ then the composite function is differentiable at $x,$ and its derivative is given by:
 
 $$
-\varphi(w) =
+\begin{align}
+D[f(g(x))] &= f'(g(x)) \cdot g'(x) \tag{2}
+\end{align}
+$$
+
+Equation $(2)$ can also be expressed in Leibniz notation by introducing the variable $u = g(x)$ and rewriting $(2)$ as follows:
+
+$$
+\begin{align}
+\frac{dy}{dx} &= \frac{dy}{du} \cdot \frac{du}{dx} \tag{3}
+\end{align}
+$$
+
+To prove $(2),$ fix $x$ and let $z = g(x).$ For $h \neq 0,$ the [difference quotient](../difference-quotient/) of the composite function is:
+
+$$
+\frac{f(g(x+h))-f(g(x))}{h} \tag{4}
+$$
+
+Let $w=g(x+h).$ Since $z=g(x),$ the numerator in $(4)$ is $f(w)-f(z).$ When $w \neq z,$ we can multiply and divide by $w-z$ to write $(4)$ as the product of the difference quotients of $f$ and $g$:
+
+$$
+\frac{f(w)-f(z)}{h}
+= \frac{f(w)-f(z)}{w-z} \cdot \frac{w-z}{h}
+$$
+
+Even when $h \neq 0,$ we may have $w=z,$ in which case the denominator $w-z$ vanishes. We therefore define a function $\varphi$ that equals the difference quotient of $f$ for $w \neq z$ and takes the value $f'(z)$ at $w=z,$ since this is the limit of the quotient as $w \to z$:
+
+$$
+\begin{align}
+\varphi(w) &=
 \begin{cases}
-\dfrac{f(w) - f(z)}{w - z} & w \neq z \\[8pt]
+\dfrac{f(w)-f(z)}{w-z} & w \neq z \\[6pt]
 f'(z) & w = z
-\end{cases}
-$$
-
-Since $f$ is differentiable at $z$, the difference quotient tends to $f'(z)$ as $w \to z$, which is the value assigned to $\varphi$ at $z$. The auxiliary function is therefore [continuous](../continuous-functions/) at $z$:
-
-$$\lim_{w \to z} \varphi(w) = f'(z) = \varphi(z)$$
-
-Directly from its definition, $\varphi$ satisfies the identity:
-
-$$f(w) - f(z) = \varphi(w)(w - z)$$
-
-For $w \neq z$ this is the definition of $\varphi$ multiplied by $w - z$, and for $w = z$ both sides vanish, so the identity holds for every $w$ without exception.
-
-Evaluating the identity at $w = g(x+h)$, for which $w - z = g(x+h) - g(x)$, and dividing by $h \neq 0$, the difference quotient of the composite function splits into a product:
-
-$$\frac{f(g(x+h)) - f(g(x))}{h} = \varphi(g(x+h)) \cdot \frac{g(x+h) - g(x)}{h}$$
-
-Now let $h \to 0$. The inner function $g$ is differentiable at $x$, hence continuous there, so $g(x+h) \to g(x) = z$. Since $\varphi$ is continuous at $z$, the composition gives $\varphi(g(x+h)) \to \varphi(z) = f'(z)$. The second factor is the difference quotient of $g$ at $x$, which tends to $g'(x)$. Therefore:
-
-$$
-\begin{align}
-D[f(g(x))] &= \lim_{h \to 0} \left( \varphi(g(x+h)) \cdot \frac{g(x+h) - g(x)}{h} \right) \\[6pt]
-&= f'(z) \cdot g'(x) \\[6pt]
-&= f'(g(x)) \cdot g'(x)
+\end{cases} \tag{5}
 \end{align}
 $$
 
-> The identity $f(w) - f(z) = \varphi(w)(w - z)$ is the step the naive computation cannot supply. It multiplies by $w - z$ instead of dividing, so it stays valid at the values of $h$ where $g(x+h) = g(x)$, which is exactly where dividing by $g(x+h) - g(x)$ would break down.
+The auxiliary function defined in this way is [continuous](../continuous-functions/) at $z,$ so:
 
-## A first example
+$$\lim_{w \to z} \varphi(w) = f'(z) = \varphi(z) \tag{6}$$
 
-Let us compute the derivative of the following composite function:
-
-$$y = f(g(x)) = \sin(3x^2 + 2x)$$
-
-In this case, we have:
-
-+ The inner function $g(x) = 3x^2 + 2x$
-+ The outer function $f(t) = \sin(t)$, where $t = g(x) = 3x^2 + 2x$
-
-The derivative of the outer function $f(t) = \sin(t)$ is:
-
-$$f'(t) = \cos(t)$$
-
-Substituting $t = g(x)$, we obtain:
-
-$$f'(g(x)) = \cos(3x^2 + 2x)$$
-
-The derivative of the inner function $g(x) = 3x^2 + 2x$ is:
-
-$$g'(x) = 6x + 2$$
-
-Applying the chain rule, we multiply the two derivatives:
-
-$$D[f(g(x))] = f'(g(x)) \cdot g'(x) = (6x + 2)\cos(3x^2 + 2x)$$
-
-We conclude that the derivative of $y = \sin(3x^2 + 2x)$ is $(6x + 2)\cos(3x^2 + 2x)$.
-
-## The chain rule in Leibniz notation
-
-In Leibniz notation the computation proceeds by an explicit change of variable. Consider the function:
-
-$$y = \ln(x^2 + 1)$$
-
-Setting $u = x^2 + 1$, the function decomposes as $y = \ln(u)$ with $u = x^2 + 1$. The two derivatives are:
-
-$$\frac{dy}{du} = \frac{1}{u}, \qquad \frac{du}{dx} = 2x$$
-
-By the chain rule, the derivative of $y$ with respect to $x$ is the product of the two:
-
-$$\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx} = \frac{1}{u} \cdot 2x$$
-
-Since the result must be expressed in terms of the original variable, we substitute $u = x^2 + 1$ back into the expression:
-
-$$\frac{dy}{dx} = \frac{2x}{x^2 + 1}$$
-
-> The substitution of $u = g(x)$ at the end of the computation corresponds, in the prime notation, to evaluating $f'$ at $g(x)$ rather than at $x$. Omitting this step is among the most frequent errors in applying the rule.
-
-## Special cases
-
-When the outer function is a [power function](../power-function/), an exponential, or a logarithm, the chain rule produces formulas that recur constantly in computations. For a differentiable function $f$:
+For $w \neq z,$ multiplying both sides of the first equality in $(5)$ by $w-z$ gives:
 
 $$
 \begin{align}
-D[f(x)^a] &= a[f(x)]^{a-1}f'(x) \\[14pt]
-D\left[e^{f(x)}\right] &= e^{f(x)}f'(x) \\[6pt]
-D[\ln f(x)] &= \frac{f'(x)}{f(x)}
+f(w)-f(z) &= \varphi(w)(w-z) \tag{7}
 \end{align}
 $$
 
-The first formula holds for any real exponent $a$, and the third requires $f(x) > 0$. Each follows from the chain rule with outer function $t^a$, $e^t$ and $\ln(t)$ respectively.
+Equation $(7)$ also holds when $w=z,$ since both sides vanish. We can therefore set $w=g(x+h)$ in $(7)$ and divide by $h \neq 0$ to obtain:
 
-For example, in order to differentiate $y = (x^3 + 2)^{50}$, there is no need to expand the power. Applying the first formula with $f(x) = x^3 + 2$ and $a = 50$, we obtain:
+$$\frac{f(g(x+h)) - f(g(x))}{h} = \varphi(g(x+h)) \cdot \frac{g(x+h) - g(x)}{h} \tag{8}$$
 
-$$D[(x^3 + 2)^{50}] = 50(x^3 + 2)^{49} \cdot 3x^2 = 150x^2(x^3 + 2)^{49}$$
+To find the [limit](../limits/) of the product in $(8),$ observe that $g$ is continuous at $x$ because it is differentiable there, so $g(x+h) \to z$ as $h \to 0$ and, by $(6),$ the first factor tends to $f'(z).$ The second factor tends to $g'(x)$ because it is the difference quotient of $g$ at $x.$ Thus we obtain:
 
-The power formula also applies to [irrational functions](../irrational-functions/) expressed through roots, since $\sqrt{f(x)} = f(x)^{1/2}$. To differentiate $y = \sqrt{x^2 + 1}$, we apply the formula with $f(x) = x^2 + 1$ and $a = \frac{1}{2}$:
+$$
+\begin{align}
+D[f(g(x))] &= \lim_{h \to 0} \left(\varphi(g(x+h)) \cdot \frac{g(x+h)-g(x)}{h}\right) \notag\\[6pt]
+&= f'(z) \cdot g'(x) \notag\\[6pt]
+&= f'(g(x)) \cdot g'(x) \tag{9}
+\end{align}
+$$
 
-$$D\left[\sqrt{x^2 + 1}\right] = \frac{1}{2}(x^2 + 1)^{-1/2} \cdot 2x = \frac{x}{\sqrt{x^2 + 1}}$$
-
-We conclude that the derivative of $y = \sqrt{x^2 + 1}$ is $\dfrac{x}{\sqrt{x^2 + 1}}$.
-
-> The power formula applies only when the exponent is constant. A related technique handles [composite power functions](../derivative-of-composite-power-functions/), that is, functions of the type $f(x)^{g(x)}$, where both the base and the exponent depend on $x$.
-
-## Combining with the product rule
-
-In most computations the chain rule operates together with the product or quotient rule rather than alone. The basic [differentiation rules](../differentiation-rules/) handle the algebraic structure of an expression, while the chain rule handles the nesting of one function inside another. Consider the function:
-
-$$y = x^2 e^{\sin(x)}$$
-
-The function is a product of $x^2$ and $e^{\sin(x)}$, so the differentiation begins with the product rule:
-
-$$D\left[x^2 e^{\sin(x)}\right] = 2xe^{\sin(x)} + x^2 D\left[e^{\sin(x)}\right]$$
-
-The remaining factor $e^{\sin(x)}$ is a composite function with outer function $e^t$ and inner function $\sin(x)$, so the chain rule gives:
-
-$$D\left[e^{\sin(x)}\right] = e^{\sin(x)}\cos(x)$$
-
-Substituting this result into the previous expression and collecting the common factor $xe^{\sin(x)}$, we obtain:
-
-$$D\left[x^2 e^{\sin(x)}\right] = 2xe^{\sin(x)} + x^2 e^{\sin(x)}\cos(x) = xe^{\sin(x)}(2 + x\cos(x))$$
-
-We conclude that the derivative of $y = x^2 e^{\sin(x)}$ is $xe^{\sin(x)}(2 + x\cos(x))$.
-
-## Extension to multiple compositions
-
-The chain rule can be extended to compositions involving three or more functions. For example, given $y = f(g(h(x)))$, the derivative is:
-
-$$D[f(g(h(x)))] = f'(g(h(x))) \cdot g'(h(x)) \cdot h'(x)$$
-
-Each factor is the derivative of a function in the composition, evaluated at the composition of all subsequent functions. This pattern generalises to any finite number of nested functions. For $y = f_1(f_2(\cdots f_n(x)\cdots))$, the derivative is given by the product:
-
-$$f_1'(f_2(\cdots f_n(x)\cdots)) \cdot f_2'(f_3(\cdots f_n(x)\cdots)) \cdots f_{n-1}'(f_n(x)) \cdot f_n'(x)$$
-
-In practical applications, differentiation proceeds from the outermost function inward, with each derivative computed in sequence and the results multiplied together.
+Substituting $z=g(x)$ in the last equality of $(9)$ completes the proof of $(2).$
 
 - - -
 
-As an example, consider $y = \sin(e^{3x})$. The composition involves three functions:
+As an example, we apply $(2)$ to find the derivative of the following composite function:
+
+$$y = \sin(3x^2 + 2x)$$
+
+The argument of the [sine function](../sine-function/) is the inner function $g(x)=3x^2+2x,$ whose derivative is $g'(x)=6x+2,$ while the outer function $f(t)=\sin(t)$ has derivative $f'(t)=\cos(t).$ This gives:
 
 $$
 \begin{align}
-h(x) &= 3x \\[6pt]
-g(t) &= e^t \\[6pt]
-f(s) &= \sin(s)
+y' &= f'(g(x)) \cdot g'(x) \\[6pt]
+   &= (6x+2)\cos(3x^2+2x)
 \end{align}
 $$
 
-Applying the chain rule from the outside inward we obtain:
+- - -
+
+We now apply $(2)$ in its Leibniz form $(3)$ to the following function:
+
+$$y = \ln(x^2+1)$$
+
+Writing $u=x^2+1$ for the argument of the [logarithm](../logarithmic-function/) gives $y=\ln(u),$ and the derivatives in $(3)$ become:
 
 $$
 \begin{align}
-D[\sin(e^{3x})] &= \cos(e^{3x}) \cdot e^{3x} \cdot 3 \\[6pt]
-&= 3e^{3x}\cos(e^{3x})
+\frac{dy}{du} &= \frac{1}{u} \\[6pt]
+\frac{du}{dx} &= 2x
 \end{align}
 $$
 
-We conclude that the derivative of $y = \sin(e^{3x})$ is $3e^{3x}\cos(e^{3x})$.
+Multiplying the two derivatives and substituting the expression for $u$ in terms of $x$ gives:
+
+$$
+\begin{align}
+\frac{dy}{dx} &= \frac{dy}{du}\cdot\frac{du}{dx} \\[6pt]
+&= \frac{1}{u}\cdot 2x \\[6pt]
+&= \frac{2x}{x^2+1}
+\end{align}
+$$
+## Special cases
+
+We now consider some special cases in which the calculation simplifies: when $g$ is differentiable at $x,$ equation $(2)$ gives the following formulas for the outer functions $t^a,$ $e^t$ and $\ln(t)$:
+
+$$
+\begin{align}
+D\left[(g(x))^a\right] &= a(g(x))^{a-1}g'(x) \tag{10}\\[12pt]
+D\left[e^{g(x)}\right] &= e^{g(x)}g'(x) \tag{11}\\[6pt]
+D\left[\ln(g(x))\right] &= \frac{g'(x)}{g(x)} \tag{12}
+\end{align}
+$$
+
+In $(10),$ the exponent $a$ is constant and the [power function](../power-function/) $t \mapsto t^a$ must be differentiable at $t=g(x).$ Equation $(12)$ requires $g(x)\gt 0.$
+
+Consider, for example, the following function:
+
+$$y=(x^3+2)^{50}$$
+
+To differentiate it without expanding the power, we apply $(10)$ with $g(x)=x^3+2$ and $a=50$:
+
+$$
+\begin{align}
+D\left[(x^3+2)^{50}\right] &= 50(x^3+2)^{49}\cdot 3x^2 \notag\\[6pt]
+&= 150x^2(x^3+2)^{49} \tag{13}
+\end{align}
+$$
+
+The square root is also a power, with exponent $a=1/2,$ and since $x^2+1\gt 0$ for every real $x,$ we can apply $(10)$ throughout $\mathbb{R}$ to obtain:
+
+$$
+\begin{align}
+D\left[\sqrt{x^2+1}\right] &= \frac{1}{2}(x^2+1)^{-1/2}\cdot 2x \notag\\[6pt]
+&= \frac{x}{\sqrt{x^2+1}} \tag{14}
+\end{align}
+$$
+
+We now apply $(11)$ to the following function:
+
+$$y=e^{x^3+2}$$
+
+The exponent is the inner function $g(x)=x^3+2,$ whose derivative is $g'(x)=3x^2.$ The outer [exponential function](../exponential-function/) $e^t$ is its own derivative, so $(11)$ gives:
+
+$$
+\begin{align}
+y' &= e^{g(x)}g'(x) \notag\\[6pt]
+   &= 3x^2 e^{x^3+2} \tag{15}
+\end{align}
+$$
+
+Finally, consider the following function:
+
+$$y=\ln(x^3+2)$$
+
+The logarithm is defined for $x^3+2\gt 0,$ that is, for $x\gt -\sqrt[3]{2}.$ Applying $(12)$ on this interval gives:
+
+$$
+\begin{align}
+y' &= \frac{g'(x)}{g(x)} \notag\\[6pt]
+   &= \frac{3x^2}{x^3+2} \tag{16}
+\end{align}
+$$
+
+- - -
+
+Equation $(2)$ also applies when the inner function is itself a composite function. To see how this works, consider a function of the form:
+
+$$y=f(g(h(x))) \tag{17}$$
+
+We differentiate $y$ by applying $(2)$ first to the outer function $f$ and then to the composition $g(h(x)),$ which gives:
+
+$$
+\begin{align}
+y' &= f'(g(h(x))) \cdot D[g(h(x))] \notag\\[6pt]
+   &= f'(g(h(x))) \cdot g'(h(x)) \cdot h'(x) \tag{18}
+\end{align}
+$$
+
+In $(18),$ each derivative is evaluated at the argument of the corresponding function. Repeating this procedure for a composition of $n$ functions, each differentiable at its respective argument, gives:
+
+$$
+\begin{align}
+D[f_1(f_2(\cdots f_n(x)\cdots))]
+&= f_1'(f_2(\cdots f_n(x)\cdots)) \notag\\[6pt]
+&\quad {}\cdot f_2'(f_3(\cdots f_n(x)\cdots)) \cdots f_n'(x) \tag{19}
+\end{align}
+$$
+
+For example, in $y=\sin(e^{3x}),$ the argument of the sine is $e^{3x}$ and the exponent is $3x.$ Setting $f(s)=\sin(s),$ $g(t)=e^t$ and $h(x)=3x$ in $(18)$ gives:
+
+$$
+\begin{align}
+y' &= \cos(e^{3x}) \cdot e^{3x} \cdot 3 \notag\\[6pt]
+   &= 3e^{3x}\cos(e^{3x}) \tag{20}
+\end{align}
+$$
+
+- - -
+
+Finally, we use the [product rule](../differentiation-rules/) and the chain rule together to differentiate a function of the form:
+
+$$y=x^2 e^{\sin(x)}$$
+
+We first apply the product rule to the two factors $x^2$ and $e^{\sin(x)}.$ We then use the chain rule to find the derivative of $e^{\sin(x)}$ that appears in $(21)$:
+
+$$
+\begin{align}
+y' &= 2x e^{\sin(x)} + x^2 D\left[e^{\sin(x)}\right] \tag{21}
+\end{align}
+$$
+
+To find the derivative of the second factor, we use $(11)$ with $g(x)=\sin(x),$ and since $g'(x)=\cos(x),$ we obtain:
+
+$$
+\begin{align}
+D\left[e^{\sin(x)}\right] &= e^{\sin(x)}\cos(x) \tag{22}
+\end{align}
+$$
+
+Substituting $(22)$ into $(21)$ and factoring out $xe^{\sin(x)}$ gives:
+
+$$
+\begin{align}
+y' &= 2xe^{\sin(x)} + x^2 e^{\sin(x)}\cos(x) \notag\\[6pt]
+   &= xe^{\sin(x)}(2+x\cos(x)) \tag{23}
+\end{align}
+$$
+
