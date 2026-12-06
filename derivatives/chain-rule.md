@@ -43,7 +43,7 @@ $$
 = \frac{f(w)-f(z)}{w-z} \cdot \frac{w-z}{h}
 $$
 
-Even when $h \neq 0,$ we may have $w=z,$ in which case the denominator $w-z$ vanishes. We therefore define a function $\varphi$ that equals the difference quotient of $f$ for $w \neq z$ and takes the value $f'(z)$ at $w=z,$ since this is the limit of the quotient as $w \to z$:
+Even when $h \neq 0,$ we may have $w=z,$ in which case the denominator $w-z$ vanishes. We therefore define a function $\varphi$ that equals the difference quotient of $f$ for $w \neq z$ and takes the value $f'(z)$ at $w=z,$ since this is the limit of the quotient as $w \to z:$
 
 $$
 \begin{align}
@@ -100,7 +100,7 @@ $$
 
 - - -
 
-We now apply $(2)$ in its Leibniz form $(3)$ to the following function:
+We now apply the chain rule in Leibniz notation $(3)$ to the following function:
 
 $$y = \ln(x^2+1)$$
 
