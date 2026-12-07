@@ -80,6 +80,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Analysis of Functions of a Single Variable](https://spot.colorado.edu/~baggett/book.pdf), Lawrence W. Baggett
 + [The AP Calculus Problem Book](https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf), Chuck Garner
 + [APEX Calculus](https://www.apexcalculus.com/downloads), Gregory Hartman
++ [Basic Analysis II: Introduction to Real Analysis, Volume II](https://www.jirka.org/ra/realanal2.pdf), Jiří Lebl
 + [Basic Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/b2-realanal-inside.pdf), Anthony W. Knapp
 + [Calculus](https://ia800204.us.archive.org/28/items/CalculusSpivak/Calculus%20-%20Spivak_text.pdf), Michael Spivak
 + [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf), Gilbert Strang
@@ -200,7 +201,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Computing Neural Network Gradients](https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf), Kevin Clark
 + [CS229 Lecture Notes on Machine Learning (Stanford)](https://cs229.stanford.edu/main_notes.pdf), Andrew Ng, Tengyu Ma
 + [Dive into Deep Learning](https://arxiv.org/pdf/2106.11342), Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola
-+ [Foundations of Large Language Models](https://arxiv.org/abs/2501.09223), Tong Xiao, Jingbo Zhu
++ [Foundations of Large Language Models](https://arxiv.org/pdf/2501.09223), Tong Xiao, Jingbo Zhu
 + [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/), Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar
 + [Information Theory, Inference, and Learning Algorithms](https://www.inference.org.uk/itprnn/book.pdf), David J. C. MacKay
 + [An Introduction to Flow Matching and Diffusion Models](https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf), Peter Holderrieth, Ezra Erives
