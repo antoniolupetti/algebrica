@@ -400,3 +400,5 @@ $$
 &= \frac{\pi}{3} + \frac{\sqrt{3}}{2}
 \end{align}
 $$
+
+> For further practice, see [Integration by Substitution: Practice Problems](../integration-by-substitution-practice-problems/), a collection of many integrals with step-by-step solutions.
