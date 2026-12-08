@@ -9,203 +9,132 @@ tags:
   - trigonometry
   - unit-circle
 ---
-## Definition
 
-Sine and cosine are the two primary trigonometric functions. Given an [oriented angle](../angles-and-angular-measure/) $\theta$, represented on the [unit circle](../unit-circle/) by a point $P$, the sine and cosine of $\theta$ are defined respectively as the $y$-coordinate and the $x$-coordinate of $P$. The unit circle is the [circle](../circumference/) of radius $1$ centered at the origin, described by the [equation](../equations/):
+## Definition and construction
 
-$$
-x^2+y^2=1
-$$
+Consider a [directed angle](../angles-and-angular-measure/) $\theta$ with vertex at the origin $O$ and initial side along the positive horizontal axis. Its terminal side meets the [unit circle](../unit-circle/) at the point $P,$ and the circle has equation:
 
-An oriented angle is positive when described by a counterclockwise rotation and negative when described by a clockwise rotation. All angles differing by an integer multiple of $2\pi$ identify the same point on the unit circle, and are therefore represented as $\theta+2k\pi$ with $k \in \mathbb{Z}$.
+$$x^2+y^2=1 \tag{1}$$
 
-- - -
-
-**Definition 1.** Consider an oriented angle $\theta$ and the point $P$ on the [unit circle](../unit-circle/) associated with $\theta$. The sine of $\theta$ is defined as the $y$-coordinate of $P$. It coincides with the ratio between the leg $\overline{OQ}$ and the hypotenuse $\overline{OP}$ of the right triangle inscribed in the unit circle, and since $\overline{OP} = 1$, one obtains:
+The sine of $\theta$ is the vertical coordinate of $P.$ In the first quadrant, as shown in the figure, this coordinate is the length of the segment $\overline{OQ},$ where $Q$ is the projection of $P$ onto the vertical axis. Since the radius $\overline{OP}$ has unit length, we have:
 
 $$
-\sin(\theta) = \frac{\overline{OQ}}{\overline{OP}} = \frac{\overline{OQ}}{1} = y_P
+\sin(\theta) = \frac{\overline{OQ}}{\overline{OP}} = \frac{\overline{OQ}}{1} = y_P \tag{2}
 $$
 
 ![IMG. 1](svg/sine-and-cosine-1.svg)
 
-**Definition 2.** Similarly, the cosine of $\theta$ is defined as the $x$-coordinate of $P$. It coincides with the ratio between the leg $\overline{OR}$ and the hypotenuse $\overline{OP}$, so that:
+Similarly, the cosine of $\theta$ is the horizontal coordinate of $P.$ In the first quadrant, it equals the length of the segment $\overline{OR},$ where $R$ is the projection of $P$ onto the horizontal axis. Thus:
 
 $$
-\cos(\theta) = \frac{\overline{OR}}{\overline{OP}} = \frac{\overline{OR}}{1} = x_P
+\cos(\theta) = \frac{\overline{OR}}{\overline{OP}} = \frac{\overline{OR}}{1} = x_P \tag{3}
 $$
 
 ![IMG. 2](svg/sine-and-cosine-2.svg)
 
-> The sine and cosine of an angle are therefore nothing more than the projections of the point $P$ onto the coordinate axes: sine onto the $y$-axis and cosine onto the $x$-axis.
+Equations $(2)$ and $(3)$ identify the sine and cosine of $\theta$ with the vertical and horizontal coordinates of $P,$ respectively, but we still need to specify which value of $\theta$ corresponds to each point on the upper semicircle. When the angle is measured in radians, this value is the length of the arc from $(1,0)$ to $P$ along the semicircle. Since we have yet to define arc length, we can obtain the same measure from the area of the corresponding sector, which we can calculate using a [definite integral](../definite-integrals/). When $P$ reaches $(-1,0),$ the angle is a straight angle and the sector covers the entire upper half of the disk. Solving $(1)$ for $y$ gives:
 
-## Definition via the area of a circular sector
+$$y=\sqrt{1-x^2} \tag{4}$$
 
-The geometric description above introduces sine and cosine as coordinates of a point on the unit circle, but it relies on the intuitive notion of arc length, which has not been defined independently of the trigonometric functions themselves. A rigorous treatment based on integral calculus avoids this logical dependency by measuring an oriented angle through the area of the corresponding circular sector, a quantity that can be computed directly through a [definite integral](../definite-integrals/).
-
-The construction begins with an analytic definition of $\pi$ as twice the area enclosed by the upper half of the unit circle:
+The integral of the function in $(4)$ from $-1$ to $1$ is therefore the area of the upper half of the disk. We now define $\pi$ as twice this area:
 
 $$
-\pi := 2\int_{-1}^{1}\sqrt{1-x^2} \ dx
+\pi := 2\int_{-1}^{1}\sqrt{1-x^2} \ dx \tag{5}
 $$
 
-In this formulation $\pi$ is identified as a real number determined by a definite integral, without any reference to the length of a curve.
-
-- - -
-
-**Definition 3.** For $-1 \leq x \leq 1$, let $A(x)$ denote the area of the circular sector bounded by the horizontal axis, by the half-line joining the origin to the point $(x, \sqrt{1-x^2})$, and by the arc of the unit circle connecting this point to $(1, 0)$. The area $A(x)$ decomposes as the sum of the area of a right triangle and the area of a region lying under the upper half of the circle:
+When the rotating radius reaches an arbitrary point $P=(x,\sqrt{1-x^2})$ on the upper semicircle, we can determine the area $A(x)$ of the sector swept out from $(1,0).$ For a given point $P,$ its horizontal coordinate $x$ is the lower limit of integration. If $t$ denotes the horizontal coordinate as it varies from $x$ to $1,$ then by $(4)$ the height of the semicircle at $t$ is $\sqrt{1-t^2}.$ Integrating this height from $x$ to $1$ gives the area between the semicircle and the horizontal axis over this interval. To obtain the area of the sector, we add the area of the triangle with vertices $O,$ $P,$ and $(x,0),$ taking it with the sign of $x,$ to obtain:
 
 $$
-A(x) = \frac{x\sqrt{1-x^2}}{2} + \int_x^1 \sqrt{1-t^2} \ dt
+A(x) = \int_x^1 \sqrt{1-t^2} \ dt + \frac{x\sqrt{1-x^2}}{2} \tag{6}
 $$
 
 ![IMG. 3](svg/sine-and-cosine-5.svg)
 
-The function $A$ is [continuous](../continuous-functions/) on $[-1, 1]$ and decreases monotonically from $A(-1) = \pi/2$ to $A(1) = 0$. For $-1 < x < 1$, the [Fundamental Theorem of Calculus](../fundamental-theorem-of-calculus/) yields the derivative:
-
-$$
-A'(x) = -\frac{1}{2\sqrt{1-x^2}}
-$$
-
-The negative sign confirms that $A$ is strictly decreasing on the interior of its domain.
-
-- - -
-
-The cosine and sine functions on the interval $[0, \pi]$ are now defined as the coordinates of the unique point on the unit circle that bounds a sector of area $\theta/2$. For $0 \leq \theta \leq \pi$, the cosine of $\theta$ is the unique value in $[-1, 1]$ satisfying:
-
-$$
-A(\cos\theta) = \frac{\theta}{2}
-$$
-
-The sine of $\theta$ is then defined by:
-
-$$
-\sin\theta = \sqrt{1 - \cos^2\theta}
-$$
-
-Existence and uniqueness of $\cos\theta$ are guaranteed by the continuity of $A$ on $[-1, 1]$, combined with the [intermediate value theorem](../intermediate-value-theorem/) applied to the values it attains between $0$ and $\pi/2$. The [fundamental trigonometric identity](../pythagorean-identity/) $\sin^2\theta + \cos^2\theta = 1$ holds by construction.
-
-- - -
-
-The extension of $\sin$ and $\cos$ from $[0, \pi]$ to the entire real line proceeds in two stages. For $\pi \leq \theta \leq 2\pi$, the values are obtained by reflection:
+To see how $A(x)$ varies as $x$ increases, we [differentiate](../derivatives/) $(6)$ on the interval $-1 \lt x \lt 1$ to obtain:
 
 $$
 \begin{align}
-\sin\theta &= -\sin(2\pi - \theta) \\[6pt]
-\cos\theta &= \cos(2\pi - \theta)
+A'(x) &= -\sqrt{1-x^2} + \frac{1-2x^2}{2\sqrt{1-x^2}} \notag \\[6pt]
+      &= -\frac{1}{2\sqrt{1-x^2}} \tag{7}
 \end{align}
 $$
 
-For an arbitrary real number $\theta$, write $\theta = 2k\pi + \theta'$ with $k \in \mathbb{Z}$ and $\theta' \in [0, 2\pi]$, and set:
+Equation $(7)$ shows that $A'(x)\lt 0$ for $-1\lt x\lt 1,$ and since $A$ is [continuous](../continuous-functions/) at the endpoints as well, it decreases strictly on the entire interval $[-1,1],$ from $A(-1)=\pi/2$ to $A(1)=0.$ This range of horizontal coordinates covers the entire upper semicircle, while angles between $\pi$ and $2\pi$ correspond to points on the lower semicircle obtained by reflection across the horizontal axis.
+
+In the unit disk, the radian measure of a central angle is twice the area of its sector. Given $\theta\in[0,\pi],$ we seek the point $P$ on the upper semicircle that determines a sector of area $\theta/2.$ By the [intermediate value theorem](../intermediate-value-theorem/), $A$ takes this value, and the strict monotonicity established in $(7)$ ensures that it does so at exactly one horizontal coordinate $x,$ the cosine of $\theta:$
 
 $$
-\begin{align}
-\sin\theta &= \sin\theta' \\[6pt]
-\cos\theta &= \cos\theta'
-\end{align}
+\cos\theta := A^{-1}\left(\frac{\theta}{2}\right) \tag{8}
 $$
 
-This procedure produces functions defined on all of $\mathbb{R}$ and periodic of period $2\pi$, in full agreement with the geometric description given earlier.
+Similarly, the sine of $\theta$ is the vertical coordinate of $P,$ and since this coordinate is nonnegative on the upper semicircle, equation $(1)$ gives:
 
-> Within this analytic framework the [derivatives](../derivatives/) $\sin'(\theta) = \cos\theta$ and $\cos'(\theta) = -\sin\theta$ are not postulated, but obtained as theorems. They follow by recognizing $\cos$ as the inverse of the function $B(x) = 2A(x)$ and applying the differentiation rule for [inverse functions](../inverse-functions/).
+$$
+\sin\theta = \sqrt{1-\cos^2\theta} \tag{9}
+$$
 
-## Fundamental trigonometric identity
+From $(9)$ we obtain the [fundamental trigonometric identity](../pythagorean-identity/), which expresses the [Pythagorean theorem](../pythagorean-theorem/) on the unit circle and can be written as follows:
 
-The values of sine and cosine satisfy a property known as the [fundamental trigonometric identity](../pythagorean-identity/):
+$$\sin^2\theta + \cos^2\theta = 1 \tag{10}$$
 
-$$ \sin^2\theta + \cos^2\theta = 1 $$
+Adding an integer number of full turns brings $P$ back to the same point on the unit circle, so its coordinates repeat with period $2\pi$:
 
-Geometrically, this identity represents the [Pythagorean theorem](../pythagorean-theorem/) applied to the triangle $OPR$ inscribed in the unit circle, where $\overline{PR}$ and $\overline{OR}$ correspond to the legs, and $\overline{OP}$ is the hypotenuse of unit length.
+$$
+\begin{aligned}
+\sin(\theta+2\pi k) &= \sin\theta \quad k\in\mathbb{Z} \\[6pt]
+\cos(\theta+2\pi k) &= \cos\theta \quad k\in\mathbb{Z}
+\end{aligned} \tag{11}
+$$
+
+Thus, to calculate the sine and cosine of any angle $\theta,$ it suffices to consider the unique angle $\theta'\in[0,2\pi)$ that differs from $\theta$ by an [integer](../integers/) multiple of $2\pi.$ If $0\leq\theta'\leq\pi,$ definitions $(8)$ and $(9)$ apply, whereas if $\pi\lt\theta'\lt 2\pi,$ the point corresponding to $\theta'$ is the reflection across the horizontal axis of the point corresponding to $2\pi-\theta'.$ This reflection preserves the horizontal coordinate and reverses the sign of the vertical coordinate, so:
+
+$$
+\begin{aligned}
+\sin\theta' &= -\sin(2\pi - \theta') \\[6pt]
+\cos\theta' &= \cos(2\pi - \theta')
+\end{aligned} \tag{12}
+$$
 
 ## Trigonometric identities
 
-The most frequently encountered identities involving sine and cosine fall into two families: the double-angle formulas, which express $\sin(2x)$ and $\cos(2x)$ in terms of $\sin x$ and $\cos x$, and the addition formulas, which decompose $\sin(x+y)$ and $\cos(x+y)$ into products of the two functions evaluated separately at $x$ and at $y$.
+Several basic [identities](../trigonometric-identities/) relate the sine and cosine of an angle and underlie many of the trigonometric manipulations used in solving problems. Among the most common are the double-angle and angle addition formulas:
 
 $$
-\begin{align}
+\begin{aligned}
 &\sin(2x) = 2\sin(x)\cos(x) \\[6pt]
 &\cos(2x) = \cos^{2}(x) - \sin^{2}(x) \\[6pt]
 &\cos(2x) = 1 - 2\sin^{2}(x) \\[6pt]
 &\cos(2x) = 2\cos^{2}(x) - 1 \\[6pt]
 &\sin(x+y) = \sin(x)\cos(y) + \cos(x)\sin(y) \\[6pt]
 &\cos(x+y) = \cos(x)\cos(y) - \sin(x)\sin(y)
-\end{align}
+\end{aligned} \tag{13}
 $$
 
-> These identities capture the essential relationships between sine and cosine. They follow directly from the geometry of the unit circle and form the foundation of many trigonometric transformations. For a broader overview, refer to the full collection of [trigonometric identities](../trigonometric-identities/).
-
-- - -
-
-For example, starting from the addition formulas for sine and cosine, we want to prove that $\cos(3x) = 4\cos^3(x) - 3\cos(x)$ and obtain an analogous expression for $\sin(3x)$ in terms of $\sin(x)$ alone.
-
-Writing $3x = 2x + x$ and applying the addition formula for the cosine, we obtain:
-
-$$
-\cos(3x) = \cos(2x)\cos(x) - \sin(2x)\sin(x)
-$$
-
-To reach a formula in $\cos(x)$ alone, we replace the double-angle terms with $\cos(2x) = 2\cos^2(x) - 1$ and $\sin(2x) = 2\sin(x)\cos(x)$, and then expand the products:
-
-$$
-\cos(3x) = 2\cos^3(x) - \cos(x) - 2\sin^2(x)\cos(x)
-$$
-
-The residual $\sin^2(x)$ is removed through the [Pythagorean identity](../pythagorean-identity) $\sin^2(x) = 1 - \cos^2(x)$, and collecting like terms yields:
-
-$$
-\cos(3x) = 4\cos^3(x) - 3\cos(x)
-$$
-
-The same strategy applies to $\sin(3x)$. The addition formula for the sine gives:
-
-$$
-\sin(3x) = \sin(2x)\cos(x) + \cos(2x)\sin(x)
-$$
-
-This time the appropriate variant of the double-angle identity is $\cos(2x) = 1 - 2\sin^2(x)$, which already involves $\sin^2(x)$. Substituting it together with $\sin(2x) = 2\sin(x)\cos(x)$ and expanding produces:
-
-$$
-\sin(3x) = 2\sin(x)\cos^2(x) + \sin(x) - 2\sin^3(x)
-$$
-
-Using $\cos^2(x) = 1 - \sin^2(x)$ to eliminate the last residual cosine and simplifying, we arrive at the analogous identity:
-
-$$
-\sin(3x) = 3\sin(x) - 4\sin^3(x)
-$$
-
-## Periodicity
-
-Sine and cosine take values between $-1$ and $1$ because the lengths of segments $\overline{OR}$ and $\overline{PR}$ cannot exceed the radius, which is equal to 1.
-
-If an [integer](../integers/) multiple of a full revolution is added to an angle $\theta$, the sine and cosine values remain unchanged because the point $P$ returns to the same position on the unit circle. From this property, it follows that sine and cosine are periodic [functions](../functions/) with a period of $2 \pi$:
+Writing $3x=2x+x,$ we can combine the angle addition and double-angle formulas to derive the triple-angle formulas. For example, to express $\cos(3x)$ in terms of $\cos(x)$ alone, we use the fourth identity in $(13)$ and replace $\sin^2(x)$ with $1-\cos^2(x)$ using the Pythagorean identity, which gives:
 
 $$
 \begin{align}
-\sin\theta &= \sin(\theta + 2\pi k) \quad k \in \mathbb{Z} \\[6pt]
-\cos\theta &= \cos(\theta + 2\pi k) \quad k \in \mathbb{Z}
+\cos(3x) &= \cos(2x)\cos(x)-\sin(2x)\sin(x) \notag \\[6pt]
+         &= (2\cos^2(x)-1)\cos(x)-2\sin^2(x)\cos(x) \notag \\[6pt]
+         &= \cos(x)\bigl[2\cos^2(x)-1-2(1-\cos^2(x))\bigr] \notag \\[6pt]
+         &= 4\cos^3(x)-3\cos(x) \tag{14}
 \end{align}
 $$
 
-This means that the functions repeat their values every $2 \pi$, reflecting the cyclic nature of circular motion.
-
-## Tangent and cotangent
-
-The ratio of the sine to the cosine of an angle $\theta$ is equal to the [tangent](../tangent-and-cotangent/) of that angle:
+The same procedure applies to the sine, this time using the third identity in $(13)$ to obtain:
 
 $$
-\tan(\theta) = \frac{\sin(\theta)}{\cos(\theta)}
+\begin{align}
+\sin(3x) &= \sin(2x)\cos(x)+\cos(2x)\sin(x) \notag \\[6pt]
+         &= 2\sin(x)\cos^2(x)+(1-2\sin^2(x))\sin(x) \notag \\[6pt]
+         &= \sin(x)\bigl[2(1-\sin^2(x))+1-2\sin^2(x)\bigr] \notag \\[6pt]
+         &= 3\sin(x)-4\sin^3(x) \tag{15}
+\end{align}
 $$
 
-The ratio of the cosine to the sine of an angle $\theta$ is equal to the [cotangent](../tangent-and-cotangent/) of that angle:
+## Special values
 
-$$
-\cot(\theta) = \frac{\cos(\theta)}{\sin(\theta)}
-$$
-
-## Common values
-
-The following tables collect the values of sine at the most frequently encountered angles, expressed in radians.
+The following tables give the sine values for commonly used angles, expressed in radians:
 
 $$
 \begin{align}
@@ -221,7 +150,7 @@ x &= \pi/2   &\quad& \sin(\pi/2) = 1
 \end{align}
 $$
 
-The following tables collect the values of cosine at the most frequently encountered angles, expressed in radians.
+The corresponding cosine values are:
 
 $$
 \begin{align}
@@ -237,81 +166,94 @@ x &= \pi/2   &\quad& \cos(\pi/2) = 0
 \end{align}
 $$
 
-## Sine and cosine function
+## Sine and cosine functions
 
-The [sine function](../sine-function/) $f(x) = \sin(x)$ assigns to each angle $x$, expressed in radians, its corresponding sine value. Its graph is a periodic wave with a period of $2 \pi$ and an amplitude of 1, oscillating between -1 and 1. The function $f(x) = \sin x$ has all real numbers in its [domain](../determining-the-domain-of-a-function/), but its range is $-1 \leq \sin(x) \leq 1$.
+So far, we have described the sine and cosine of an angle in terms of the coordinates of the point $P$ on the unit circle. We can therefore define sine and cosine as [functions](../functions/). In particular, to graph the sine function, we plot $x$ on the horizontal axis and the vertical coordinate of $P$ on the vertical axis, obtaining the sine wave $y=\sin(x),$ with amplitude $1$ and period $2\pi.$
 
 ![IMG. 4](svg/sine-and-cosine-3.svg)
 
-+ Domain: $x \in \mathbb{R}$
+Some properties of the function are:
+
++ [Domain](../determining-the-domain-of-a-function/): $x \in \mathbb{R}$
 + Range: $y \in \mathbb{R} : -1 \leq y \leq 1$
 + Periodicity: periodic in $x$ with period $2 \pi$
 + Parity: [odd](../even-and-odd-functions/), $\sin(-x) = -\sin(x)$
 
-- - -
-
-The [cosine function](../cosine-function/) $f(x) = \cos(x)$ assigns to each angle $x$, expressed in radians, its corresponding cosine value. Its graph is a periodic wave with a period of $2 \pi$ and an amplitude of 1, oscillating between -1 and 1. The function $f(x) = \cos x$ has all real numbers in its domain, but its range is $-1 \leq \cos(x) \leq 1$.
+By the same reasoning, we can define the cosine function $f(x) = \cos(x),$ which assigns to each angle $x,$ measured in radians, its cosine. Its graph is a periodic wave with period $2 \pi$ and amplitude 1, oscillating between -1 and 1.
 
 ![IMG. 5](svg/sine-and-cosine-4.svg)
+
+The main properties of the cosine function are:
 
 + Domain: $x \in \mathbb{R}$
 + Range: $y \in \mathbb{R} : -1 \leq y \leq 1$
 + Periodicity: periodic in $x$ with period $2\pi$
 + Parity: [even](../even-and-odd-functions/), $\cos(-x) = \cos(x)$
 
-> A detailed treatment of the [sine function](../sine-function/) and the [cosine function](../cosine-function/), including notable values, limits, derivatives, and integrals, is provided in their respective entries.
+> The individual entries on the [sine function](../sine-function/) and the [cosine function](../cosine-function/) give a detailed treatment of each, including special values, [limits](../limits/), [derivatives](../derivatives/), and [integrals](../indefinite-integrals/).
 
-## Sine and cosine in the hyperbolic setting
+## Further remarks
 
-In the circular case, the sine and cosine of an angle $\theta$ are obtained from the [unit circle](../unit-circle/) of radius $1$, where the point on the circumference provides the coordinates $(\cos\theta, \sin\theta)$. A closely related construction exists in the hyperbolic context, where the reference curve is the equilateral [hyperbola](../hyperbola/)
+Sine and cosine allow us to express a [complex number](../complex-numbers/) in [trigonometric form](../complex-numbers-trigonometric-form/) starting from its algebraic form, which we recall here:
 
-$$
-x^{2} - y^{2} = 1
-$$
+$$z=a+bi \tag{16}$$
 
-Here, instead of an angle determined by a circular sector, one considers a hyperbolic sector whose area identifies a parameter $x$. The point on the hyperbola associated with this area has coordinates:
+For $z\ne 0,$ let $r=\sqrt{a^2+b^2}$ be the modulus of $z$ and $\theta$ one of its arguments, that is, a directed angle from the positive real axis to the ray from the origin through $z.$ The real and imaginary parts are $a=r\cos\theta$ and $b=r\sin\theta,$ respectively. Substituting into $(16)$ gives:
 
-$$
-\begin{align}
-\cosh(x) &= \frac{e^{x} + e^{-x}}{2} \\[6pt]
-\sinh(x) &= \frac{e^{x} - e^{-x}}{2}
-\end{align}
-$$
+$$z=r(\cos\theta+i\sin\theta) \tag{17}$$
 
-These expressions mirror the circular definitions but arise from a different geometric framework. Just as $\cos\theta$ and $\sin\theta$ describe how a point moves around the unit circle, the [hyperbolic sine and cosine](../hyperbolic-sine-and-cosine/) ($\sinh(x), \cosh(x)$) describe how a point evolves along the hyperbola as the hyperbolic sector grows.
+For $z=0,$ the modulus is zero and the argument is undefined.
 
-## Trigonometric structure of complex numbers
 
-Sine and cosine are also the building blocks of the [trigonometric form of a complex number](../complex-numbers-trigonometric-form/). Any complex number $z = a + bi$ can be written as:
+- - -
 
-$$z = r(\cos\theta + i\sin\theta)$$
-
-where $r = \sqrt{a^2 + b^2}$ is the modulus and $\theta = \arctan(b/a)$ is the argument. In this representation, sine and cosine no longer describe a point on a circle, but the direction and magnitude of a [complex number](../complex-numbers-introduction/) in the plane.
-
-## Applications in integration
-
-The identities and properties of sine and cosine are not limited to trigonometry. They become essential tools in [integrals](../indefinite-integrals/), particularly in the technique known as [trigonometric substitution](../trigonometric-substitution-for-integrals/), where expressions of the form:
+Sine and cosine are essential in integration, particularly in the technique known as [trigonometric substitution](../trigonometric-substitution-for-integrals/), in which expressions of the following forms are simplified by substituting a suitable trigonometric function for $x$:
 
 $$
-\begin{align}
+\begin{aligned}
 \sqrt{a^2 - x^2} \\[6pt]
 \sqrt{x^2 + a^2} \\[6pt]
 \sqrt{x^2 - a^2}
+\end{aligned} \tag{18}
+$$
+
+Consider, for example, the following integral:
+
+$$
+I=\int \frac{1}{\sqrt{4-x^2}} \ dx \tag{19}
+$$
+
+The integrand is defined for $-2\lt x\lt 2,$ and for these values we make the following substitution, choosing $-\pi/2\lt\theta\lt\pi/2$ so that $\cos\theta$ is positive:
+
+$$
+\begin{align}
+x &= 2\sin\theta \notag \\[6pt]
+dx &= 2\cos\theta \ d\theta \notag \\[6pt]
+\sqrt{4-x^2} &= 2\sqrt{1-\sin^2\theta}=2\cos\theta \tag{20}
 \end{align}
 $$
 
-are simplified by replacing the variable $x$ with a suitable trigonometric function. The approach works precisely because the Pythagorean identities of sine and cosine turn the expression under the square root into a perfect square, eliminating the radical entirely.
+Substituting the differential and the radical from $(20)$ into $(19)$ gives:
 
-## Orthogonality of sine and cosine
+$$
+\begin{align}
+I &= \int \frac{2\cos\theta}{2\cos\theta} \ d\theta \\[6pt]
+  &= \theta+C
+\end{align}
+$$
 
-Beyond their geometric meaning on the unit circle, sine and cosine possess a deeper analytical property that emerges when they are considered over an entire period. When integrated across a full symmetric interval, trigonometric functions with different frequencies behave independently from one another. This phenomenon is known as orthogonality. More precisely, for any integers $n$ and $m$, the following relations hold on the interval $[-\pi, \pi]$:
+The substitution gives $\theta=\arcsin(x/2),$ so $I=\arcsin(x/2)+C.$
+
+- - -
+
+Integration also gives a way to describe the orthogonality of sine and cosine. For positive integers $n$ and $m,$ the following relations hold on the interval $[-\pi,\pi]:$
 
 $$
 \begin{aligned}
 \int_{-\pi}^{\pi} \sin(nx)\cos(mx) \ dx &= 0 \\[6pt]
 \int_{-\pi}^{\pi} \cos(nx)\cos(mx) \ dx &=
 \begin{cases}
-\pi & n = m \neq 0 \\
+\pi & n = m \\
 0 & n \ne m
 \end{cases} \\[6pt]
 \int_{-\pi}^{\pi} \sin(nx)\sin(mx) \ dx &=
@@ -319,16 +261,11 @@ $$
 \pi & n = m \\
 0 & n \ne m
 \end{cases}
-\end{aligned}
+\end{aligned} \tag{21}
 $$
 
-These identities express the fact that trigonometric waves with distinct frequencies do not overlap when averaged through integration over $[-\pi,\pi]$. In other words, the contribution of one frequency disappears when tested against a different one across a complete period. This situation is analogous to perpendicular [vectors](../vectors/) in Euclidean geometry. There, two vectors are orthogonal if their dot product is zero. For continuous functions on $[-\pi,\pi],$ the corresponding [inner product](../inner-product-spaces/) is:
+Two functions are orthogonal when their [inner product](../inner-product-spaces/) is zero. The integrals in $(21)$ are examples of the inner product of continuous real-valued functions on $[-\pi,\pi],$ defined by:
 
+$$ \tag{22}
+\langle f,g\rangle=\int_{-\pi}^{\pi} f(x)g(x) \ dx
 $$
-\langle f, g \rangle =
-\int_{-\pi}^{\pi} f(x)g(x) \ dx
-$$
-
-When this integral is zero, the functions are orthogonal in this function space.
-
-> This property reveals that sine and cosine form a structurally independent system of oscillations. Because of this orthogonality, it becomes possible to isolate individual harmonic components inside a periodic function, an idea developed systematically in the theory of [Fourier Series](../fourier-series/).

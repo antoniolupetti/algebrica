@@ -37,8 +37,8 @@
                 <tspan x="229" y="70">Q</tspan>
             </text>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="28.386" y="88.3620148">The sine of an angle is its </tspan>
-                <tspan x="9.763" y="101.362015">projection onto the y-axis on </tspan>
+                <tspan x="28.386" y="88.3620148">The sine of θ is the </tspan>
+                <tspan x="9.763" y="101.362015">y-coordinate of P on </tspan>
                 <tspan x="84.53" y="114.362015">the unit circle.</tspan>
             </text>
             <line x1="170.5" y1="99.5" x2="215.5" y2="99.5" stroke="#BEB8B7" stroke-linecap="round"></line>

@@ -34,11 +34,11 @@
                 <tspan x="272" y="49">P</tspan>
             </text>
             <text font-size="12" font-weight="normal" fill="#312f2f">
-                <tspan x="226" y="70">Q</tspan>
+                <tspan x="272" y="132">R</tspan>
             </text>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="16.077" y="87.3620148">The cosine of an angle is its </tspan>
-                <tspan x="9.235" y="100.362015">projection onto the x-axis on </tspan>
+                <tspan x="16.077" y="87.3620148">The cosine of θ is the </tspan>
+                <tspan x="9.235" y="100.362015">x-coordinate of P on </tspan>
                 <tspan x="84.53" y="113.362015">the unit circle.</tspan>
             </text>
             <line x1="165.5" y1="97.5" x2="210.5" y2="97.5" stroke="#BEB8B7" stroke-linecap="round"></line>
