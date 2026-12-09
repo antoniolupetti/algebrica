@@ -90,6 +90,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [CLP-4 Vector Calculus](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc_text.pdf), Joel Feldman, Andrew Rechnitzer, Elyse Yeager
 + [Differential Calculus: From Practice to Theory](https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/), Eugene Boman, Robert Rogers
 + [Elementary Calculus: An Infinitesimal Approach](https://people.math.wisc.edu/~hkeisler/calc.html), H. Jerome Keisler
++ [Elementary Real Analysis](https://classicalrealanalysis.info/com/documents/TBB-AllChapters-Portrait.pdf), Brian S. Thomson, Judith B. Bruckner, Andrew M. Bruckner
 + [Honors Calculus](https://academicweb.nd.edu/~andyp/teaching/2020FallMath10850/ClarkNotes.pdf), Pete L. Clark
 + [Integral Calculus: Mathematics 103](https://www.math.ucdavis.edu/~tjlewis/teaching/MAT17material/books/book_LEK/M103Fulltext.pdf), Leah Edelstein-Keshet
 + [Introduction to Analysis](https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro_analysis.html), John K. Hunter
