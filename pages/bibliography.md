@@ -102,6 +102,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Measure, Integration & Real Analysis](https://measure.axler.net/MIRA.pdf), Sheldon Axler
 + [Methods of Real Analysis](https://openlibrary.org/books/OL5205094M/Methods_of_real_analysis), Richard R. Goldberg
 + [Real Analysis for Graduate Students](https://draft-r-bass-scholar.media.uconn.edu/wp-content/uploads/sites/3926/2024/12/real-analysis-for-graduate-students_version-50_accessible.pdf), Richard F. Bass
++ [Theory of Functions of a Real Variable](https://people.math.harvard.edu/~shlomo/docs/Real_Variables.pdf), Shlomo Sternberg
 + [Univariate Real Analysis](https://arxiv.org/pdf/2508.19405), Martin Klazar
 
 ## Complex analysis
