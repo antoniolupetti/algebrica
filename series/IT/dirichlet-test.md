@@ -10,7 +10,7 @@ tags:
   - summation-by-parts
 ---
 
-## Enunciato del criterio di Dirichlet
+## Enunciato
 
 Il criterio di Dirichlet consente di stabilire la convergenza di una serie della seguente forma:
 
