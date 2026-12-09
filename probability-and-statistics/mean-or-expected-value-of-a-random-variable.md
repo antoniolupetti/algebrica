@@ -10,94 +10,56 @@ tags:
   - statistics
 ---
 
-## The expected value of a random variable
+## Mean and expected value of a random variable
 
-The [mean](../introduction-to-the-mean/) is a statistical measure of the central tendency of a dataset, as is the [median](../median-and-quantiles/). It reduces an entire distribution to a single quantity, the point around which the values balance.
+The expected value of a random variable is the [mean](../introduction-to-the-mean/) of its probability distribution. For example, let $X$ be the outcome of a roll of a six-sided die for which each outcome has probability $1/6.$ In this case, the expected value is the [arithmetic mean](../arithmetic-mean/):
 
-Among the main types of means are the [arithmetic mean](../arithmetic-mean/), the [geometric mean](../geometric-mean/), and the [harmonic mean](../harmonic-mean/), all used to summarize a finite set of numerical values. These measures describe the central tendency of observed data, and the same concept extends to [discrete random variables](../discrete-random-variables/) and [continuous random variables](../continuous-random-variables/).
+$$E(X) = \frac{1+2+3+4+5+6}{6} = 3.5 \tag{1}$$
 
-Given a random variable $X$ on a probability space $(\Omega, \mathcal{F}, P),$ its mean, also called the expected value or mathematical expectation, is defined when $\int_{\Omega}|X(\omega)| \ dP(\omega) < +\infty.$ Its general expression is:
+The value $3.5$ takes all six possible outcomes of the roll into account. The sample mean uses only the observed outcomes, so if three rolls give $2,$ $4,$ and $6,$ their mean is:
 
-$$\mu = E(X) = \int_{\Omega} X(\omega) \ dP(\omega)$$
+$$(2+4+6)/3=4$$
 
-The expected value is the balance point of the distribution, but it need not be a possible value of $X$ or a point near which the outcomes concentrate. Its interpretation as a long-term average follows from the law of large numbers. If $X_1, X_2, \ldots$ are independent repetitions with the same distribution as $X,$ then:
+Formally, consider a random variable $X$ defined on a [probability space](../probability/) in which $\Omega$ is the set of possible outcomes, $\omega$ denotes a single outcome, and $P$ is the measure that assigns each event its probability. If $X$ is integrable, that is, if $E(|X|) \lt +\infty,$ its expected value is finite and is given by:
 
-$$\frac{X_1 + X_2 + \cdots + X_n}{n} \longrightarrow E(X) \quad \text{almost surely}$$
+$$\mu = E(X) = \int_{\Omega} X(\omega) \ dP(\omega) \tag{2}$$
 
-When $E[(X - E(X))^2]$ is finite, the dispersion of the outcomes around the expected value is measured by the [variance](../variance/).
+The strong law of large numbers describes the relationship between the sample mean and the expected value. For our purposes, it suffices to know that if $X$ is integrable and $X_1,X_2,\ldots$ are independent random variables with the same distribution as $X,$ their mean converges with probability one to the expected value:
 
-- - -
+$$\lim_{n\to\infty}\frac{X_1+\cdots+X_n}{n}=E(X) \tag{3}$$
 
-For [discrete random variables](../discrete-random-variables/), the mean is defined as:
+For a [discrete random variable](../discrete-random-variables/), definition $(2)$ applies just as it did to the die in $(1)$: we multiply each possible value $x$ of $X$ by its probability $f(x)=P(X=x)$ and add the products:
 
-$$\mu = E(X) = \sum_x x f(x)$$
+$$\mu = E(X) = \sum_x x f(x) \tag{4}$$
 
-In this expression $x$ ranges over the possible values of $X,$ and $f(x)$ is the probability mass function, which assigns to each value its probability.
+When $X$ has a [probability density](../continuous-random-variables/) $f,$ the sum in $(4)$ becomes the [integral](../improper-integrals/) of $xf(x),$ and the mean is given by:
 
-- - -
+$$\mu = E(X) = \int_{-\infty}^{+\infty} x f(x) \ dx \tag{5}$$
 
-For continuous random variables, the mean is defined as:
+To examine some properties of the mean, suppose that $X$ and $Y$ are integrable random variables defined on the same probability space. By monotonicity, if $X \ge Y,$ then:
 
-$$\mu = E(X) = \int_{-\infty}^{+\infty} x f(x) \ dx$$
+$$E(X) \ge E(Y) \tag{6}$$
 
-Here $f(x)$ is the probability density function of $X,$ and the [improper integral](../improper-integrals/) sums the contributions of all possible values of $x$ across the entire [real line](../real-numbers/).
+If we multiply a random variable $X$ by a real constant $c,$ the expected value of the resulting variable is given by:
 
-> In both cases the mean is determined by the probability distribution itself. Instead of being calculated from a limited set of data points, it reflects the balance of all possible outcomes of $X,$ each contributing in proportion to its probability or density. The mean is finite precisely when $E(|X|) < +\infty.$ In the discrete case this condition is $\sum_x |x|f(x) < +\infty,$ while in the continuous case it is $\int_{-\infty}^{+\infty} |x|f(x) \ dx < +\infty.$ If the condition fails, $X$ has no finite mean.
+$$E(cX) = cE(X) \tag{7}$$
 
-## Properties of the expected value of a random variable
+Finally, the expected value of the sum of two random variables equals the sum of their expected values:
 
-The expected value has several properties that follow from its definition. Suppose throughout this section that $X$ and $Y$ are integrable random variables. The monotonicity property states that if $X \ge Y$ almost surely, which means that the inequality fails only on an event of probability zero, then the same relation holds for their expected values:
+$$E(X + Y) = E(X) + E(Y) \tag{8}$$
 
-$$E(X) \ge E(Y)$$
+This identity also holds when $X$ and $Y$ are dependent. Combining additivity, homogeneity, and the identity $E(c) = c,$ we obtain $E(aX + b) = aE(X) + b$ for any real constants $a$ and $b.$
 
-Expectation preserves order, and the mean of a larger quantity cannot be smaller than the mean of a smaller one.
+## Examples
 
-- - -
-
-Homogeneity with respect to constants describes the effect of a constant multiplier. When a random variable $X$ is multiplied by a real constant $c,$ the expected value scales by the same factor:
-
-$$E(cX) = cE(X)$$
-
-Multiplying all possible values of $X$ by the same constant rescales its distribution and, when $c < 0,$ reverses the order of its values. A constant $c,$ viewed as a random variable that takes a single value, has expected value $E(c) = c.$
-
-- - -
-
-The additivity property states that the expected value of the sum of two random variables equals the sum of their individual expectations:
-
-$$E(X + Y) = E(X) + E(Y)$$
-
-The identity holds whether or not $X$ and $Y$ are independent. Combined with homogeneity and $E(c) = c,$ it gives $E(aX + b) = aE(X) + b$ for all real constants $a$ and $b.$
-
-## Expectation for jointly distributed variables
-
-The definition of the mean extends to a measurable function $g(X, Y)$ of two jointly distributed random variables $X$ and $Y.$ The formulas below give a finite expected value when $E(|g(X, Y)|) < +\infty.$
-
-If the pair $(X, Y)$ is discrete, the expected value is:
-
-$$\mu_{g(X,Y)} = E[g(X,Y)] = \sum_x \sum_y g(x, y) f_{X,Y}(x, y)$$
-
-If the pair $(X, Y)$ has a joint probability density, the expression becomes:
-
-$$\mu_{g(X,Y)} = E[g(X,Y)] = \int_{-\infty}^{+\infty} \int_{-\infty}^{+\infty} g(x, y) f_{X,Y}(x, y) \ dy \ dx$$
-
-In the discrete formula $f_{X,Y}$ is the joint probability mass function, while in the continuous formula it is the joint probability density function. In both forms the mean is the weighted average of $g(X, Y)$ with respect to the joint distribution of $X$ and $Y.$
-
-## Example 1
-
-Consider two products selected independently from a production process in which each product has probability $0.1$ of being defective. The discrete random variable $X$ counts the defective products among the two selected items.
-
-The possible values of $X$ are $0,$ $1,$ and $2,$ corresponding to the number of defective items in the sample. The resulting probability distribution is:
+To calculate the mean in a discrete example, we select two parts at random from a manufacturing process in which each part has a probability of $0.1$ of being defective. Assume that whether one part is defective is independent of whether the other is defective. If $X$ is the [number of defective parts](../binomial-distribution/) among the two selected, what is its expected value? The possible values of $X$ are $0,$ $1,$ and $2,$ so we can write its probability distribution in the following table:
 
 | $x$ | $0$ | $1$ | $2$ |
 |:--:|:--:|:--:|:--:|
 | $f(x)$ | $0.9^2$ | $2 \cdot 0.1 \cdot 0.9$ | $0.1^2$ |
 | $f(x)$ | $0.81$ | $0.18$ | $0.01$ |
 
-The mean follows from the formula for discrete random variables:
-
-$$\mu = E(X) = \sum_x x f(x)$$
-
-Substituting the values of the distribution, we obtain:
+To calculate the mean, we substitute the probabilities from the table into $(4)$:
 
 $$
 \begin{align}
@@ -107,52 +69,80 @@ $$
 \end{align}
 $$
 
-The expected number of defective items in the two-product sample is therefore $0.2.$ Across many independent samples, the total number of defective items approaches $0.2$ times the number of samples, which is one defective item per five samples on average.
+In a sample of two parts, the expected number of defective parts is $0.2.$
 
-## Example 2
+- - -
 
-The second example involves the continuous case, in which the random variable takes infinitely many values within an [interval](../intervals/). We study the lifetime, measured in hours, of a light bulb, assuming that longer lifetimes are more likely than shorter ones. The random variable $X$ is the lifetime of the bulb, and its [probability density function](../continuous-random-variables/) is:
+For a continuous example, we calculate the mean lifetime of a light bulb whose lifetime ranges from $0$ to $25$ hours. Let $X$ denote its lifetime in hours and suppose it has the following probability density:
 
 $$
 f(x) =
 \begin{cases}
 \dfrac{2x}{25^2} & 0 \le x \le 25 \\[6pt]
-0 & \text{otherwise}
+0 & \text{elsewhere}
 \end{cases}
 $$
 
-This function is non-negative and its integral over the real line equals $1,$ since:
+To calculate the mean lifetime, we apply $(5)$ to the density. Since $f(x)$ is zero outside the [interval](../intervals/) $[0,25],$ it suffices to integrate between the endpoints:
 
-$$\int_0^{25} \frac{2x}{25^2} \ dx = \left[\frac{x^2}{25^2}\right]_0^{25} = 1$$
+$$
+\begin{align}
+E(X) &= \int_0^{25} x \cdot \frac{2x}{25^2} \ dx \\[6pt]
+     &= \frac{2}{25^2} \int_0^{25} x^2 \ dx \\[6pt]
+     &= \frac{2}{25^2} \left[\frac{x^3}{3}\right]_0^{25} \\[6pt]
+     &= \frac{50}{3} \tag{9}
+\end{align}
+$$
 
-The expected value is the theoretical average lifetime of the bulb. For a continuous random variable, it is defined as:
+Equation $(9)$ gives a mean lifetime of approximately $16.67$ hours.
 
-$$\mu = E(X) = \int_{-\infty}^{+\infty} x f(x) \ dx$$
+## Expected value of a function of two random variables
 
-Since the density is zero outside the interval $[0, 25],$ the integral reduces to:
+Formulas $(4)$ and $(5)$ also extend to a quantity that depends on two random variables and has the form:
 
-$$\mu = \int_0^{25} x \cdot \frac{2x}{25^2} \ dx$$
+$$Z=g(X,Y)$$
 
-This expression is the weighted average of all possible lifetimes, each value $x$ weighted by its density $f(x).$
+Suppose that $g$ is measurable and that $E(|Z|) \lt +\infty.$ To calculate $E(Z),$ we use the joint distribution of $X$ and $Y.$ In the discrete case, each value $g(x,y)$ is weighted by the probability $f_{X,Y}(x,y)=P(X=x,Y=y)$ of the corresponding pair. The expected value is therefore:
+
+$$E(Z) = \sum_x \sum_y g(x,y) f_{X,Y}(x,y) \tag{10}$$
+
+If the pair $(X,Y)$ has a joint density $f_{X,Y},$ the sum in $(10)$ becomes a double integral:
+
+$$
+\begin{align}
+E(Z) &= \iint_{\mathbb{R}^2} g(x,y) f_{X,Y}(x,y) \ dy \ dx \\[6pt]
+     &= \int_{-\infty}^{+\infty} \left(\int_{-\infty}^{+\infty} g(x,y) f_{X,Y}(x,y) \ dy\right) \ dx \tag{11}
+\end{align}
+$$
+
+Consider, for example, a bag containing three tokens numbered $1$ to $3.$ We draw a token at random, return it to the bag, and draw again. If $X$ and $Y$ are the two numbers drawn, what is the average [distance](../absolute-value/) between them, where the distance is $Z=|X-Y|?$ The nine possible [ordered pairs](../cartesian-product/) are equally likely, so each has probability $1/9.$ The table gives the value of $|x-y|$ for each pair:
+
+| $x$ | $y=1$ | $y=2$ | $y=3$ |
+|:--:|:--:|:--:|:--:|
+| $1$ | $0$ | $1$ | $2$ |
+| $2$ | $1$ | $0$ | $1$ |
+| $3$ | $2$ | $1$ | $0$ |
+
+Reading the entries in the table, we find that the distance is $0$ in three cases, $1$ in four cases, and $2$ in the remaining two. Applying $(10)$ gives:
+
+$$E(Z)=0\cdot\frac{3}{9}+1\cdot\frac{4}{9}+2\cdot\frac{2}{9}=\frac{8}{9} \tag{12}$$
+
+Equation $(12)$ shows that the two numbers drawn are, on average, just under $1$ unit apart.
 
 - - -
 
-Factoring the constant out of the integral, we obtain:
+Consider a rectangle with base $X$ and height $Y,$ both measured in meters. The two measurements are independent and [uniformly distributed](../uniform-distribution/), the base from $1$ to $2$ meters and the height from $1$ to $3$ meters. What is the expected value of the area $Z=XY?$ A uniform density is constant on its interval, and the area under its graph must equal $1.$ For the base, the interval has length $2-1=1,$ so the density is $1,$ while for the height, the interval has length $3-1=2,$ so the density is $1/2.$ Since $X$ and $Y$ are independent, the joint density for pairs satisfying $1\le x\le 2$ and $1\le y\le 3$ is given by:
 
-$$\mu = \frac{2}{25^2} \int_0^{25} x^2 \ dx$$
+$$f_{X,Y}(x,y)=1\cdot(1/2)=1/2$$
 
-The remaining integral can be computed with the [fundamental theorem of calculus](../fundamental-theorem-of-calculus/):
+The joint density is zero outside these intervals. Applying $(11)$ gives:
 
-$$\int_0^{25} x^2 \ dx = \frac{25^3}{3} = \frac{15625}{3}$$
+$$
+\begin{align}
+E(Z) &= \int_1^2 \left(\int_1^3 \frac{xy}{2} \ dy\right) \ dx \\[6pt]
+     &= \int_1^2 \frac{x}{2}\left[\frac{y^2}{2}\right]_1^3 \ dx \\[6pt]
+     &= \int_1^2 2x \ dx = \left[x^2\right]_1^2 = 3 \tag{13}
+\end{align}
+$$
 
-In fact, integrating $x^2$ gives the [antiderivative](../indefinite-integrals/) $\tfrac{1}{3}x^3,$ and evaluating it between $0$ and $25$ yields the value of the [definite integral](../definite-integrals/):
-
-$$\frac{1}{3} \cdot 25^3 - \frac{1}{3} \cdot 0^3 = \frac{25^3}{3}$$
-
-- - -
-
-Substituting this result, we obtain:
-
-$$\mu = \frac{2}{625} \cdot \frac{15625}{3} = \frac{50}{3}$$
-
-The mean lifetime of the light bulb is therefore $\mu = \frac{50}{3} \approx 16.67$ hours.
+The mean area of the rectangle is therefore $3$ square meters.
