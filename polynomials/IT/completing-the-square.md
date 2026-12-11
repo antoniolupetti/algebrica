@@ -33,7 +33,7 @@ $$
 p(x) = a\left(x^2 + \frac{b}{a}x\right) + c
 $$
 
-Il passaggio decisivo consiste nell'aggiungere e sottrarre $\left(\dfrac{b}{2a}\right)^{2}$ all'interno delle parentesi. Questa quantità è scelta in modo che i tre termini contenenti $x$ formino un [trinomio](../trinomials/) quadrato perfetto, uno dei [prodotti notevoli](../notable-products/) più comuni:
+Il passaggio decisivo consiste nell'aggiungere e sottrarre $\left(\dfrac{b}{2a}\right)^{2}$ all'interno delle parentesi. Questa quantità è scelta in modo che i primi tre termini tra parentesi formino un [trinomio](../trinomials/) quadrato perfetto, uno dei [prodotti notevoli](../notable-products/) più comuni:
 
 $$
 p(x) = a\left(x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^{2} - \left(\frac{b}{2a}\right)^{2}\right) + c

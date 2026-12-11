@@ -33,7 +33,7 @@ $$
 p(x) = a\left(x^2 + \frac{b}{a}x\right) + c
 $$
 
-The crucial step is to add and subtract $\left(\dfrac{b}{2a}\right)^{2}$ inside the parentheses, a quantity chosen so that the three terms involving $x$ form a perfect square [trinomial](../trinomials/), one of the standard [notable products](../notable-products/):
+The crucial step is to add and subtract $\left(\dfrac{b}{2a}\right)^{2}$ inside the parentheses, a quantity chosen so that the first three terms inside the parentheses form a perfect square [trinomial](../trinomials/), one of the standard [notable products](../notable-products/):
 
 $$
 p(x) = a\left(x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^{2} - \left(\frac{b}{2a}\right)^{2}\right) + c
