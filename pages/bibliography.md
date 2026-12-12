@@ -55,6 +55,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 
 ## Geometry
 
++ [Algebraic Geometry](https://archive.org/details/algebraicgeometr0052hart), Robin Hartshorne
 + [Analytic Geometry](https://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf), Lewis Parker Siceloff, George Wentworth, David Eugene Smith
 + [Beginning in Algebraic Geometry](https://link.springer.com/content/pdf/10.1007/978-3-031-88819-9.pdf), Emily Clader, Dustin Ross
 + [College Trigonometry](https://www.stitz-zeager.com/szct07042013.pdf), Carl Stitz, Jeff Zeager
@@ -77,6 +78,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Active Calculus: Single Variable](https://activecalculus.org/single2e/frontmatter.html), Matthew Boelkins, David Austin, Christina Safranski, Steven Schlicker
 + [Advanced Calculus](https://people.math.harvard.edu/~shlomo/docs/Advanced_Calculus.pdf), Lynn H. Loomis, Shlomo Sternberg
 + [Advanced Calculus](https://sites.math.washington.edu/~folland/AdvCalc24.pdf), Gerald B. Folland
++ [Advanced Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/a2-1-realanal-clickable.pdf), Anthony W. Knapp
 + [Analysis of Functions of a Single Variable](https://spot.colorado.edu/~baggett/book.pdf), Lawrence W. Baggett
 + [The AP Calculus Problem Book](https://www.foresthillshs.org/ourpages/auto/2011/9/17/35386410/APCalcProbBook.pdf), Chuck Garner
 + [APEX Calculus](https://www.apexcalculus.com/downloads), Gregory Hartman
@@ -132,6 +134,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Probability and Statistics: The Science of Uncertainty](https://utstat.utoronto.ca/mikevans/jeffrosenthal/book.pdf), Michael J. Evans, Jeffrey S. Rosenthal
 + [Probability for Computer Scientists](https://chrispiech.github.io/probabilityForComputerScientists/en/ProbabilityForComputerScientists.pdf), Chris Piech
 + [Probability on Trees and Networks](https://rdlyons.pages.iu.edu/prbtree/book_online.pdf), Russell Lyons, Yuval Peres
++ [Probability Theory: STAT310/MATH230](https://adembo.su.domains/stat-310b/lnotes.pdf), Amir Dembo
 
 ## Optimization
 
