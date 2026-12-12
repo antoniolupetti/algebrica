@@ -10,157 +10,194 @@ tags:
   - vertex-form
 ---
 
-## Introduction
+## Definition of the method
 
-Completing the square is a technique used to rewrite a quadratic [polynomial](../polynomials/) in a form that reveals its structural properties. Consider a polynomial of the form:
+Completing the square is a technique for rewriting a [quadratic polynomial](../polynomials/) in a form in which the variable appears only in the square of a [binomial](../binomials/). To see what this means, consider a quadratic polynomial in standard form, with $a \neq 0:$
 
-$$
-p(x) = ax^2 + bx + c, \quad a \neq 0
-$$
-
-The objective is to determine real constants $h$ and $k$, which depend on $a$, $b$, and $c$, so that $p(x)$ assumes the vertex form
-
-$$
-p(x) = a(x + h)^2 + k
+$$ \tag{1}
+p(x) = ax^2 + bx + c
 $$
 
-The pair $(-h, k)$ specifies the vertex of the corresponding [parabola](../parabola/). The value $k$ represents the minimum of $p$ when $a > 0$ and the maximum when $a < 0$. Setting $p(x)$ equal to zero yields the equation $a(x+h)^2 = -k$, from which the [roots](../roots-of-a-polynomial/) can be obtained by taking square roots of both sides.
-
-- - -
-To derive explicit expressions for $h$ and $k$, the process begins by factoring $a$ from the quadratic and linear terms:
+Our aim is to find two real constants $h$ and $k,$ determined by the coefficients in $(1),$ such that $p(x)$ can be written in the following form:
 
 $$
+p(x) = a(x + h)^2 + k \tag{2}
+$$
+
+To find these two constants from the coefficients in $(1),$ we begin by rewriting the expression as follows:
+
+$$ \tag{3}
 p(x) = a\left(x^2 + \frac{b}{a}x\right) + c
 $$
 
-The crucial step is to add and subtract $\left(\dfrac{b}{2a}\right)^{2}$ inside the parentheses, a quantity chosen so that the first three terms inside the parentheses form a perfect square [trinomial](../trinomials/), one of the standard [notable products](../notable-products/):
+We first seek the value of $h$ for which the expansion of $(x+h)^2$ has the same quadratic and linear terms as the expression in parentheses in $(3).$ Expanding the square gives:
 
-$$
-p(x) = a\left(x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^{2} - \left(\frac{b}{2a}\right)^{2}\right) + c
-$$
-
-Recognising the perfect square trinomial allows it to be rewritten in compact form:
-
-$$
-p(x) = a\left[\left(x + \frac{b}{2a}\right)^{2} - \frac{b^2}{4a^2}\right] + c
+$$ \tag{4}
+(x+h)^2 = x^2 + 2hx + h^2
 $$
 
-Distributing $a$ and combining the constant terms yields:
+We want the addition of $h^2$ to the expression in parentheses in $(3)$ to give the square in $(4):$
 
 $$
-p(x) = a\left(x + \frac{b}{2a}\right)^{2} - \frac{b^2}{4a} + c
+x^2 + \frac{b}{a}x + h^2 = (x+h)^2
 $$
 
-which is the vertex form with:
+To find $h,$ we substitute the expansion from $(4)$ on the right and subtract $x^2+h^2$ from both sides:
 
 $$
-h = \frac{b}{2a} \qquad k = c - \frac{b^2}{4a}
+\begin{align}
+x^2 + \frac{b}{a}x + h^2 &= x^2 + 2hx + h^2 \\[6pt]
+\frac{b}{a}x &= 2hx
+\end{align}
 $$
 
+The two sides must be equal for every $x,$ so the coefficient of $x$ must be the same on both sides, giving:
 
-## Geometric interpretation
+$$ \tag{5}
+\begin{align}
+2h &= \frac{b}{a} \\[6pt]
+h &= \frac{b}{2a}
+\end{align}
+$$
 
-The algebraic identity underlying the method of completing the square allows for a direct geometric interpretation. Consider the following expression:
+To complete the square, we add and subtract $h^2$ to obtain:
+
+$$ \tag{6}
+\begin{align}
+p(x) &= a\left(x^2 + \frac{b}{a}x + h^2 - h^2\right) + c \\[6pt]
+     &= a\left[x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^2 - \left(\frac{b}{2a}\right)^2\right] + c
+\end{align}
+$$
+
+The first three terms inside the brackets in $(6)$ form the [square of a binomial](../notable-products/):
 
 $$
+x^2+\frac{b}{a}x+\left(\frac{b}{2a}\right)^2
+= \left(x+\frac{b}{2a}\right)^2 \tag{7}
+$$
+
+Substituting $(7)$ into $(6)$ gives:
+
+$$
+\begin{align}
+p(x) &= a\left[\left(x+\frac{b}{2a}\right)^2-\frac{b^2}{4a^2}\right]+c \\[6pt]
+     &= a\left(x+\frac{b}{2a}\right)^2+c-\frac{b^2}{4a}
+\end{align}
+$$
+
+Comparing the last expression with $a(x+h)^2+k$ in $(2)$ gives the values of the two constants:
+
+$$\tag{8}
+\begin{align}
+h &= \frac{b}{2a} \\[6pt]
+k &= c-\frac{b^2}{4a}
+\end{align}
+$$
+
+With the values of $h$ and $k$ from $(8),$ we have rewritten the polynomial in $(1)$ in the form $(2)$ and thus completed the square. To illustrate the geometric interpretation of the method, consider the following polynomial, written in the form $(1):$
+
+$$ \tag{9}
 x^2 + 6x + 9
 $$
 
-Each term represents the area of a specific geometric region: $x^2$ corresponds to a square with side length $x$; $6x$ represents the combined area of two rectangles, each measuring $x \times 3$; and $9$ denotes the area of a square with side length $3$. When these three regions are arranged around a common vertex, they tile a larger square with side length $x + 3$, thereby confirming the identity:
-
-$$
-x^2 + 6x + 9 = (x + 3)^2
-$$
+Each term in $(9)$ is the area of a region within a single square. In the figure, $x^2$ is the area of the square of side $x,$ $6x$ is the combined area of the two rectangles (one at the bottom and one on the right), each measuring $x \times 3,$ and $9$ is the area of the remaining square at the bottom, which has side length $3.$
 
 ![IMG. 1](svg/completing-the-square-1.svg)
 
-This geometric reasoning applies precisely when the constant term equals the square of half the linear coefficient, as in a polynomial with a repeated root. Setting the expression equal to zero yields the equation $(x+3)^2 = 0$, whose unique solution is $x = -3$. In the general case, completing the square provides the necessary correction algebraically, even when the resulting configuration does not correspond to a concrete geometric realisation over the positive real numbers.
 
-> When the coefficients are small integers and the polynomial factors readily, this geometric approach is often more straightforward than using the [quadratic formula](../quadratic-formula/). Its effectiveness decreases when the leading coefficient or the linear term contains fractions or irrational numbers, as the arithmetic becomes more complex and the quadratic formula is generally preferable.
+Together these regions form a larger square of side $x + 3,$ which explains the following identity, with the area of the square written on the right as its side length times itself:
 
-
-## Example 1
-
-An application of the method can be demonstrated using the following quadratic equation:
-
-$$
-3x^2 - 4x - 1 = 0
+$$ \tag{10}
+x^2 + 6x + 9 = (x + 3)^2
 $$
 
-The constant term is moved to the right-hand side, and both sides are divided by $3$:
+In the figure, $x$ represents a positive length. Expanding the square shows that $(10)$ holds for every [real](../real-numbers/) value of $x.$ We can therefore use it to solve the equation $x^2+6x+9=0:$
 
 $$
-x^2 - \frac{4}{3}x = \frac{1}{3}
+\begin{align}
+(x+3)^2 &= 0 \\[6pt]
+x+3 &= 0 \\[6pt]
+x &= -3 \tag{11}
+\end{align}
 $$
+- - -
 
-The value added to both sides is the square of half the coefficient of $x$, specifically:
-
-$$
-\left(\frac{1}{2} \cdot \frac{4}{3}\right)^{2} = \left(\frac{2}{3}\right)^{2} = \frac{4}{9}
-$$
-
-$$
-x^2 - \frac{4}{3}x + \frac{4}{9} = \frac{1}{3} + \frac{4}{9}
-$$
-
-At this stage, the left-hand side forms a perfect square trinomial:
+To find the vertex of the [parabola](../parabola/) defined by the quadratic polynomial in $(1),$ observe from $(2)$ that $p$ reaches its minimum or maximum (depending on whether the graph opens upward or downward, as determined by the sign of $a$) when the square $(x+h)^2$ is zero. This happens when $x=-h,$ and substituting this value into $(2)$ gives $p(-h)=k.$ The vertex therefore has coordinates $(-h,k).$ We can also use $(2)$ to find where the parabola meets the $x$-axis and hence determine the [roots of the polynomial](../roots-of-a-polynomial/) by setting $p(x)=0$ to obtain:
 
 $$
-\left(x - \frac{2}{3}\right)^{2} = \frac{3}{9} + \frac{4}{9} = \frac{7}{9}
+\begin{align}
+a(x+h)^2+k &= 0 \\[6pt]
+(x+h)^2 &= -\frac{k}{a} \tag{12}
+\end{align}
 $$
 
-Taking the square root of both sides yields
+Equation $(12)$ has real solutions only if $-k/a\ge 0,$ in which case the $x$-coordinates of the points of intersection are given by:
 
-$$
-x - \frac{2}{3} = \pm\frac{\sqrt{7}}{3}
-$$
+$$x=-h\pm\sqrt{-k/a} \tag{13}$$
 
-The equation has two real roots:
-
-$$
-x = \frac{2 \pm \sqrt{7}}{3}
-$$
-
-> When the coefficients are not small integers, completing the square is typically more laborious than directly applying the [quadratic formula](../quadratic-formula/). The latter method is generally preferable in such cases.
-
+We have thus expressed the vertex and any real roots in terms of $h$ and $k.$
 
 ## Derivation of the quadratic formula
 
-A principal application of completing the square is that it produces the [quadratic formula](../quadratic-formula/) as a direct consequence, rather than as an independent result. The derivation begins with the general quadratic equation:
+To derive the [quadratic formula](../quadratic-formula/), we set $p(x)=0$ in $(1),$ divide both sides by $a,$ and move the constant term to the right-hand side:
 
-$$
-ax^2 + bx + c = 0 \quad a \neq 0.
-$$
-
-Dividing both sides by $a$ and transposing the constant term to the right-hand side:
-
-$$
+$$ \tag{14}
 x^2 + \frac{b}{a}x = -\frac{c}{a}
 $$
 
 Adding $\left(\dfrac{b}{2a}\right)^{2}$ to both sides completes the square on the left:
 
-$$
+$$\tag{15}
 x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^{2} = \left(\frac{b}{2a}\right)^{2} - \frac{c}{a}
 $$
 
-This yields:
+In $(15)$ we write the left-hand side as a square and bring the terms on the right to the common denominator $4a^2.$ Multiplying both sides by $4a^2$ then gives:
 
-$$
-\left(x + \frac{b}{2a}\right)^{2} = \frac{b^2 - 4ac}{4a^2}
-$$
-
-Taking the square root of both sides and solving for $x$ we obtain:
-
-$$
-x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$ \tag{16}
+\begin{align}
+\left(x+\frac{b}{2a}\right)^2 &= \frac{b^2-4ac}{4a^2} \\[6pt]
+(2ax+b)^2 &= b^2-4ac
+\end{align}
 $$
 
-> This derivation shows that the quadratic formula is a direct consequence of completing the square applied to the general [quadratic equation](../quadratic-equations/).
+Solving $(16)$ for $x$ gives the roots:
 
-- - -
-The expression $b^2 - 4ac$, which appears under the square root in the quadratic formula, is called the discriminant of the equation. Its sign determines the nature of the roots:
+$$
+\begin{align}
+2ax+b &= \pm\sqrt{b^2-4ac} \\[6pt]
+x &= \frac{-b\pm\sqrt{b^2-4ac}}{2a}
+\end{align}
+$$
 
-+ When $b^2 - 4ac > 0$ the equation has two distinct real roots.
-+ When $b^2 - 4ac = 0$ it has a single repeated real root.
-+ When $b^2 - 4ac < 0$ there are no real roots, since the square root of a negative number is not defined in $\mathbb{R}$.
+To see the method in practice, consider the following [quadratic equation](../quadratic-equations/):
+
+$$ \tag{17}
+3x^2 - 4x - 1 = 0
+$$
+
+To complete the square in $(17),$ we move the constant term to the right and divide by $3$ so that the coefficient of $x^2$ is $1:$
+
+$$
+\begin{align}
+3x^2-4x &= 1 \\[6pt]
+x^2-\frac{4}{3}x &= \frac{1}{3}
+\end{align}
+$$
+
+The coefficient of $x$ is now $-4/3,$ and half of it is $-2/3.$ To obtain the square of $x-2/3,$ we therefore add $(-2/3)^2$ to both sides, giving:
+
+$$
+\begin{align}
+x^2-\frac{4}{3}x+\frac{4}{9} &= \frac{1}{3}+\frac{4}{9} \\[6pt]
+\left(x-\frac{2}{3}\right)^2 &= \frac{7}{9} \tag{18}
+\end{align}
+$$
+
+Since the right-hand side of $(18)$ is positive, taking the square root and accounting for both signs gives the two real solutions of $(17):$
+
+$$
+\begin{align}
+x-\frac{2}{3} &= \pm\frac{\sqrt{7}}{3} \\[6pt]
+x_{1,2} &= \frac{2\pm\sqrt{7}}{3}
+\end{align}
+$$
