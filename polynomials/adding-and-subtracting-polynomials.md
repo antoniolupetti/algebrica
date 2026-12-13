@@ -10,277 +10,243 @@ tags:
   - subtraction-of-polynomials
 ---
 
-## Definition and basic properties
+## Definition
 
-Let $R$ be a commutative [ring](../rings/) and $R[x]$ the ring of polynomials in one indeterminate over $R$. Consider two [polynomials](../polynomials/) $P(x)$ and $Q(x)$, each written as a sum of [monomials](../monomials/), where any missing coefficients are understood to be zero:
-
-$$
-P(x) = \sum_{k=0}^{n} a_k x^k
-$$
-
-$$
-Q(x) = \sum_{k=0}^{m} b_k x^k
-$$
-
-Addition is performed by summing the coefficients of terms of equal degree:
-
-$$
-P(x) + Q(x) = \sum_{k=0}^{\max(n,m)} (a_k + b_k) x^k
-$$
-
-This operation is the Cauchy sum of the coefficient sequences of $P$ and $Q$, which ensures that polynomial addition is well-defined and independent of the representation chosen for each polynomial. The result is again a polynomial, and $R[x]$ forms an abelian group under addition.
-
-> An abelian group is a set equipped with a binary operation that is commutative, associative, admits a neutral element, and assigns an inverse to every element. The pair $(R[x], +)$ satisfies all four conditions, with the zero polynomial as neutral element and $-P(x)$ as the inverse of $P(x)$.
-
-Subtraction is defined analogously, with each coefficient $b_k$ replaced by $-b_k$:
-
-$$
-P(x) - Q(x) = \sum_{k=0}^{\max(n,m)} (a_k - b_k) x^k
-$$
-
-The degree of the result depends on whether the leading terms cancel. Denoting $\deg P = n$ and $\deg Q = m$, the general bound is:
-
-$$
-\deg\bigl(P(x) \pm Q(x)\bigr) \leq \max\\{n, m\\}
-$$
-
-If $n \neq m$, the leading term of the polynomial of higher degree has no counterpart to cancel against, and the degree of the result is exactly $\max\\{n, m\\}$. When $n = m$, the degree may decrease: under addition, the leading term cancels whenever $a_n + b_n = 0$; under subtraction, whenever $a_n = b_n$. If every term cancels, the result is the zero polynomial, to which the convention $\deg 0 = -\infty$ is assigned, in keeping with the definition of the [degree of a polynomial](../polynomials/).
-
-
-## Addition and subtraction term by term
-
-The summation form introduced above admits a concrete computational counterpart, in which the two polynomials are written in standard form and the coefficients of terms of equal degree are combined directly. This is the procedure used in practice whenever a sum or difference must be evaluated by hand.
-
-Given two polynomials $P(x)$ and $Q(x)$, the sum is obtained in three steps: arrange both polynomials in decreasing order of degree, align the terms of equal degree, and add the corresponding coefficients. Missing terms are treated as having coefficient zero, so that every degree from $0$ up to $\max\\{\deg P, \deg Q\\}$ is represented. Consider the following polynomials:
-
-$$ P(x) = 4x^3 + 2x - 7 $$
-
-$$ Q(x) = x^3 - 5x^2 + 3 $$
-
-The polynomial $P(x)$ contains no degree-2 term and $Q(x)$ contains no degree-1 term. The aligned form makes the missing coefficients explicit:
+Consider two [polynomials](../polynomials/) $P(x)$ and $Q(x)$ of the following form:
 
 $$
 \begin{align}
-P(x) &= 4x^3 + 0x^2 + 2x - 7 \\[6pt]
-Q(x) &= x^3 - 5x^2 + 0x + 3
+P(x) &= \sum_{k=0}^{n} a_k x^k \notag \\[6pt]
+Q(x) &= \sum_{k=0}^{m} b_k x^k \tag{1}
 \end{align}
 $$
 
-The sum is then computed by adding the coefficients column by column:
+Set $a_k=0$ for $k \gt n$ and $b_k=0$ for $k \gt m.$ We obtain the sum and difference of the polynomials in $(1)$ by adding and subtracting, respectively, the coefficients of terms of the same degree:
+
+$$ \tag{2}
+P(x) \pm Q(x) = \sum_{k=0}^{\max(n,m)} (a_k \pm b_k) x^k
+$$
+
+If $\deg P=n$ and $\deg Q=m,$ no [power](../powers/) of $x$ in $(2)$ has an exponent greater than $\max\{n,m\}.$ It follows that:
+
+$$ \tag{3}
+\deg\bigl(P(x) \pm Q(x)\bigr) \leq \max\{n,m\}
+$$
+
+If all the coefficients vanish, the result is the [zero polynomial](../polynomials/), for which we set $\deg 0=-\infty.$
+
+To apply $(2),$ it is convenient to write the polynomials one below the other, aligning terms of the same degree. In the following example, we write out the zero coefficients of $x^2$ in $P(x)$ and of $x$ in $Q(x)$:
+
+$$
+\begin{align}
+P(x) &= 4x^3 &&+ 0x^2 &&+ 2x &&- 7 \notag \\[6pt]
+Q(x) &= x^3 &&- 5x^2 &&+ 0x &&+ 3 \tag{4}
+\end{align}
+$$
+
+Adding the coefficients in each column of $(4)$ gives:
 
 $$
 \begin{align}
 P(x) + Q(x)
-  &= (4+1)x^3 + (0-5)x^2 + (2+0)x + (-7+3) \\[6pt]
-  &= 5x^3 - 5x^2 + 2x - 4
+  &= (4+1)x^3 + (0-5)x^2 + (2+0)x + (-7+3) \notag \\[6pt]
+  &= 5x^3 - 5x^2 + 2x - 4 \tag{5}
 \end{align}
 $$
 
-Subtraction follows the same procedure, with the coefficients of $Q(x)$ replaced by their opposites before the column-wise combination. Equivalently, one may write $P(x) - Q(x) = P(x) + (-Q(x))$ and apply the addition rule. The difference of the two polynomials above is:
+To find the difference, we add the negative of each coefficient of $Q(x)$ to the corresponding coefficient of $P(x)$:
 
 $$
 \begin{align}
 P(x) - Q(x)
-  &= (4-1)x^3 + (0+5)x^2 + (2-0)x + (-7-3) \\[6pt]
-  &= 3x^3 + 5x^2 + 2x - 10
+  &= (4-1)x^3 + (0+5)x^2 + (2-0)x + (-7-3) \notag \\[6pt]
+  &= 3x^3 + 5x^2 + 2x - 10 \tag{6}
 \end{align}
 $$
 
-> The columnar layout is not a separate definition but a notational convenience. It corresponds exactly to the summation form $\sum (a_k \pm b_k) x^k$, with the convention that any coefficient absent from the standard form of a polynomial is taken to be zero.
+The coefficients of $x^3$ in $(5)$ and $(6)$ are $5$ and $3,$ respectively. The sum and the difference therefore both have degree $3,$ so equality holds in $(3).$
 
+## Algebraic properties
 
-## Properties of polynomial addition and subtraction
-
-Polynomial addition inherits its structural properties directly from the addition of the underlying ring $R$. Since the sum is defined coefficient by coefficient, every property that holds for $+$ in $R$ transfers to $+$ in $R[x]$. The four properties below characterize $(R[x], +)$ as an abelian [group](../groups/). The first property is commutativity. For every pair of polynomials $P(x)$ and $Q(x):$
-
-$$
-P(x) + Q(x) = Q(x) + P(x)
-$$
-
-The second property is associativity. For every triple $P(x)$, $Q(x)$, $R(x)$:
-
-$$
-\bigl(P(x) + Q(x)\bigr) + R(x) = P(x) + \bigl(Q(x) + R(x)\bigr)
-$$
-
-The third property is the existence of a neutral element. The zero polynomial, denoted $0$, satisfies:
-
-$$
-P(x) + 0 = P(x)
-$$
-
-The fourth property is the existence of an additive inverse. For every polynomial $P(x) = \sum_{k=0}^{n} a_k x^k$, the polynomial obtained by negating each coefficient,
-
-$$
--P(x) = \sum_{k=0}^{n} (-a_k) x^k
-$$
-
-satisfies $P(x) + \bigl(-P(x)\bigr) = 0$. Subtraction is then defined as addition of the additive inverse:
-
-$$
-P(x) - Q(x) = P(x) + \bigl(-Q(x)\bigr)
-$$
-
-This definition makes subtraction a derived operation rather than a primitive one. As a consequence, subtraction is neither commutative nor associative: in general $P(x) - Q(x) \neq Q(x) - P(x)$, and $\bigl(P(x) - Q(x)\bigr) - R(x) \neq P(x) - \bigl(Q(x) - R(x)\bigr)$.
-
-A further property concerns the interaction with multiplication. [Polynomial multiplication](../multiplying-polynomials/) distributes over addition, both on the left and on the right:
+Let $R$ be a [ring](../rings/) and let $R[x]$ be the ring of polynomials in the variable $x$ with coefficients in $R.$ Since we add the coefficients of like powers of $x$ in $(2),$ addition in $R[x]$ inherits the commutative law $(7)$ and the associative law $(8)$ from $R.$ Thus, for all $P,Q,S \in R[x],$ we have:
 
 $$
 \begin{align}
-P(x) \cdot \bigl(Q(x) + R(x)\bigr) &= P(x)\,Q(x) + P(x)\,R(x) \\[6pt]
-\bigl(P(x) + Q(x)\bigr) \cdot R(x) &= P(x)\,R(x) + Q(x)\,R(x)
+P+Q &= Q+P \tag{7} \\[6pt]
+(P+Q)+S &= P+(Q+S) \tag{8}
 \end{align}
 $$
 
-Together with the abelian group structure of $(R[x], +)$, distributivity is what makes $R[x]$ a ring. When $R$ is commutative, $R[x]$ is also commutative, and the two distributive laws coincide.
-
-
-## Polynomials in several indeterminates
-
-The construction extends naturally to polynomials in more than one indeterminate. Let $R$ be a commutative ring and $R[x_1, \dots, x_n]$ the ring of polynomials in $n$ indeterminates over $R$. A polynomial in this ring is a finite sum of monomials of the form:
-
-$$
-a_{\alpha} x_1^{\alpha_1} x_2^{\alpha_2} \cdots x_n^{\alpha_n}
-$$
-
-The exponent vector $\alpha = (\alpha_1, \dots, \alpha_n)$ is a multi-index of non-negative integers, and $a_{\alpha} \in R$ is the coefficient associated with that multi-index. Using multi-index notation, a polynomial $P(x_1, \dots, x_n)$ is written compactly as:
-
-$$
-P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha} x^{\alpha}
-$$
-
-The sum runs over a finite set of multi-indices, and $x^{\alpha}$ denotes the monomial $x_1^{\alpha_1} \cdots x_n^{\alpha_n}$.
-
-Addition is defined by combining the coefficients of monomials with the same multi-index. Given two polynomials,
-
-$$
-P(x_1, \dots, x_n) = \sum_{\alpha} a_{\alpha} x^{\alpha}
-$$
-
-$$
-Q(x_1, \dots, x_n) = \sum_{\alpha} b_{\alpha} x^{\alpha},
-$$
-
-their sum is:
-
-$$
-P + Q = \sum_{\alpha} (a_{\alpha} + b_{\alpha}) x^{\alpha}
-$$
-
-Subtraction is defined analogously, with each coefficient $b_{\alpha}$ replaced by $-b_{\alpha}$. The procedure is identical to the univariate case: only the indexing changes, with multi-indices replacing single integer exponents.
-
-> Two monomials are combined only when they have identical exponents in every indeterminate. The monomials $x_1^2 x_2$ and $x_1 x_2^2$ correspond to distinct multi-indices, $(2,1)$ and $(1,2)$, and are therefore not combined.
-
-Consider the following polynomials in two indeterminates:
-
-$$ P(x, y) = 3x^2 y + 2xy - y^2 + 4 $$
-
-$$ Q(x, y) = x^2 y - xy + 5y^2 - 1 $$
-
-Their sum is computed by combining the coefficients of monomials of equal multi-index:
+The zero polynomial is the additive identity, and we obtain the additive inverse of $P$ by changing the sign of each coefficient. Indeed, for the polynomial $P$ in $(1),$ we have:
 
 $$
 \begin{align}
-P(x, y) + Q(x, y)
-  &= (3+1) x^2 y + (2-1) xy + (-1+5) y^2 + (4-1) \\[6pt]
-  &= 4x^2 y + xy + 4y^2 + 3
+P+0 &= P \tag{9} \\[6pt]
+P+(-P) &= \sum_{k=0}^{n} \bigl(a_k+(-a_k)\bigr)x^k = 0 \tag{10}
 \end{align}
 $$
 
-The structural properties carry over without modification: $(R[x_1, \dots, x_n], +)$ is an abelian group, with the zero polynomial as neutral element and $-P$ as the additive inverse of $P$. The multivariate setting introduces no new algebraic phenomena for addition and subtraction; the only conceptual shift is the indexing of coefficients by multi-indices rather than by a single integer.
+By properties $(7)$ through $(10),$ the set $R[x]$ is an [abelian group](../groups/) under addition. Subtraction is defined as addition of the additive inverse:
 
+$$
+P-Q = P+(-Q) \tag{11}
+$$
 
-## Example 1
-
-Consider the following polynomials of degree 2:
-
-$$ P(x) = x^2 + 3x - 1 $$
-
-$$ Q(x) = 2x^2 - x + 5 $$
-
-Their sum is computed by adding the coefficients of terms of equal degree:
+In general, subtraction is neither commutative nor associative. For example, applying $(11)$ in the ring $\mathbb{Z}[x]$ of polynomials in $x$ with [integer](../integers/) coefficients gives:
 
 $$
 \begin{align}
-P(x) + Q(x)
-  &= (x^2 + 3x - 1) + (2x^2 - x + 5) \\[6pt]
-  &= (1+2)x^2 + (3-1)x + (-1+5) \\[6pt]
-  &= 3x^2 + 2x + 4
+2x-x &= x \neq -x = x-2x \tag{12} \\[6pt]
+(x-1)-1 &= x-2 \neq x = x-(1-1) \tag{13}
 \end{align}
 $$
 
-The leading coefficients satisfy $1 + 2 = 3 \neq 0$, so the degree-2 term is preserved. The sum is the polynomial $3x^2 + 2x + 4$, of degree 2.
+The inequalities $(12)$ and $(13)$ hold because $1 \neq -1$ in $\mathbb{Z}.$ If, on the other hand, every element of $R$ is its own additive inverse, then $-Q=Q$ and $(11)$ implies that $P-Q=P+Q.$ In this case, subtraction is also commutative and associative.
 
-
-## Example 2
-
-Consider the following polynomials of degree 2:
-
-$$ P(x) = 2x^2 + 3x - 1 $$
-
-$$ Q(x) = 2x^2 - x + 5 $$
-
-Their difference is computed by subtracting the coefficients of terms of equal degree:
+Finally, [multiplication](../multiplying-polynomials/) distributes over addition on both the left and the right:
 
 $$
 \begin{align}
-P(x) - Q(x)
-  &= (2x^2 + 3x - 1) - (2x^2 - x + 5) \\[6pt]
-  &= (2-2)x^2 + (3+1)x + (-1-5) \\[6pt]
-  &= 4x - 6
+P(Q+S) &= PQ+PS \tag{14} \\[6pt]
+(P+Q)S &= PS+QS \tag{15}
 \end{align}
 $$
 
-The two polynomials share the same leading coefficient, so the degree-2 term cancels and the result has degree 1. This illustrates the strict case of the bound:
+If $R$ is commutative, multiplication in $R[x]$ is also commutative. Reversing the order of the factors gives the right distributive law $(15)$ from the left distributive law $(14)$ and vice versa.
 
-$$ \deg(P - Q) < \max\\{\deg P, \deg Q\\} $$
+## Polynomials in several variables
 
-The difference is the polynomial $4x - 6$, of degree 1.
+We now consider polynomials in several variables, recalling that two [monomials](../monomials/) are like terms if and only if each variable has the same exponent in both. To extend $(2)$ to $n$ variables, we collect the exponents, all of which are nonnegative integers, into an $n$-tuple $\alpha=(\alpha_1,\dots,\alpha_n),$ called a multi-index, and write:
 
+$$
+x^\alpha = x_1^{\alpha_1}\cdots x_n^{\alpha_n} \tag{16}
+$$
 
-## Example 3
-
-Consider the following polynomials of different degrees:
-
-$$ P(x) = x^2 + 3x - 1 $$
-
-$$ Q(x) = 2x^4 - x + 5 $$
-
-Their sum is computed by aligning the coefficients of terms of equal degree:
+Consider a commutative ring $R$ and two polynomials $P,Q \in R[x_1,\dots,x_n].$ To compare the coefficients of like terms, we must collect the multi-indices that occur in at least one of the two polynomials into a single [finite set](../sets/) $I.$ Assigning a coefficient of zero to each missing term, we can write both polynomials in the notation of $(16)$:
 
 $$
 \begin{align}
-P(x) + Q(x)
-  &= (x^2 + 3x - 1) + (2x^4 - x + 5) \\[6pt]
-  &= 2x^4 + x^2 + (3-1)x + (-1+5) \\[6pt]
-  &= 2x^4 + x^2 + 2x + 4
+P &= \sum_{\alpha\in I} a_\alpha x^\alpha \notag \\[6pt]
+Q &= \sum_{\alpha\in I} b_\alpha x^\alpha \tag{17}
 \end{align}
 $$
 
-Since the two polynomials have different degrees, the leading term of $Q(x)$ has no counterpart in $P(x)$ and is preserved in the result. The degree of the sum is therefore $\max\\{2, 4\\} = 4$, and the result is the polynomial $2x^4 + x^2 + 2x + 4$.
+Since both sums in $(17)$ range over the same set $I,$ we can add or subtract the coefficients corresponding to each multi-index to obtain:
 
+$$
+P \pm Q = \sum_{\alpha\in I} (a_\alpha \pm b_\alpha)x^\alpha \tag{18}
+$$
 
-## Example 4
-
-Consider the following polynomials of degree 3:
-
-$$ P(x) = 2x^3 - 4x^2 + x - 7 $$
-
-$$ Q(x) = 2x^3 - 4x^2 + x - 7 $$
-
-The two polynomials are identical, so their difference is computed by subtracting each coefficient from itself:
+Since the operations in $(18)$ are performed on individual coefficients in $R,$ properties $(7)$ through $(10)$ also hold for polynomials in several variables. We apply $(18)$ to find the sum of two polynomials in $x$ and $y$:
 
 $$
 \begin{align}
-P(x) - Q(x)
-  &= (2x^3 - 4x^2 + x - 7) - (2x^3 - 4x^2 + x - 7) \\[6pt]
-  &= (2-2) x^3 + (-4+4) x^2 + (1-1) x + (-7+7) \\[6pt]
-  &= 0
+P(x,y) &= 3x^2y + 2xy - y^2 + 4 \notag \\[6pt]
+Q(x,y) &= x^2y - xy + 5y^2 - 1 \tag{19}
 \end{align}
 $$
 
-Every coefficient cancels and the result is the zero polynomial. By the convention introduced earlier, the degree of the zero polynomial is $-\infty$, so:
+In $(19),$ the terms $xy$ and $y^2$ have the same degree but correspond to the multi-indices $(1,1)$ and $(0,2).$ We therefore keep the two terms separate and obtain:
 
-$$ \deg\bigl(P(x) - Q(x)\bigr) = -\infty $$
+$$
+\begin{align}
+P+Q &= (3+1)x^2y + (2-1)xy + (-1+5)y^2 + (4-1) \notag \\[6pt]
+    &= 4x^2y + xy + 4y^2 + 3
+\end{align}
+$$
 
-This is the extreme case of the bound $\deg(P - Q) \leq \max\\{\deg P, \deg Q\\}$, in which the difference loses every term and the inequality becomes vacuous on the right-hand side. The convention $\deg 0 = -\infty$ ensures that the multiplicative identity $\deg(PQ) = \deg P + \deg Q$ continues to hold without exception, since adding $-\infty$ to any finite degree yields $-\infty$.
+## Examples
+
+Consider the following two quadratic polynomials and find their sum:
+
+$$
+\begin{align}
+P(x) &= x^2 + 3x - 1 \notag \\[6pt]
+Q(x) &= 2x^2 - x + 5 \notag
+\end{align}
+$$
+
+Adding the coefficients of terms of the same degree as in $(2)$ gives:
+
+$$
+\begin{align}
+P(x)+Q(x) &= (1+2)x^2 + (3-1)x + (-1+5) \notag \\[6pt]
+          &= 3x^2 + 2x + 4
+\end{align}
+$$
+
+Now consider two polynomials with the same coefficient of $x^2$ and find their difference:
+
+$$
+\begin{align}
+P(x) &= 2x^2 + 3x - 1 \notag \\[6pt]
+Q(x) &= 2x^2 - x + 5 \notag
+\end{align}
+$$
+
+The quadratic terms cancel in the difference, so the inequality in $(3)$ is strict:
+
+$$
+\begin{align}
+P(x)-Q(x) &= (2-2)x^2 + (3+1)x + (-1-5) \notag \\[6pt]
+          &= 4x - 6
+\end{align}
+$$
+
+Now consider two polynomials of different degrees and find their sum:
+
+$$
+\begin{align}
+P(x) &= x^2 + 3x - 1 \notag \\[6pt]
+Q(x) &= 2x^4 - x + 5 \notag
+\end{align}
+$$
+
+Combining the linear terms and the constant terms gives:
+
+$$
+\begin{align}
+P(x)+Q(x) &= 2x^4 + x^2 + (3-1)x + (-1+5) \notag \\[6pt]
+          &= 2x^4 + x^2 + 2x + 4
+\end{align}
+$$
+
+Now consider the following polynomials in two variables:
+
+$$
+\begin{align}
+P(x,y) &= x^2 + 2xy - y \notag \\[6pt]
+Q(x,y) &= -x^2 + 2xy + y \notag
+\end{align}
+$$
+
+Applying $(18)$ to find the sum and the difference gives:
+
+$$
+\begin{align}
+P+Q &= (1-1)x^2 + (2+2)xy + (-1+1)y \\[6pt]
+    &= 4xy \\[6pt]
+P-Q &= (1+1)x^2 + (2-2)xy + (-1-1)y \\[6pt]
+    &= 2x^2 - 2y
+\end{align}
+$$
+
+Finally, consider two polynomials in three variables:
+
+$$
+\begin{align}
+P(x,y,z) &= xyz + 2xz - yz \notag \\[6pt]
+Q(x,y,z) &= xyz + 2xy + yz \notag
+\end{align}
+$$
+
+Combining like terms gives the sum and the difference, respectively:
+
+$$
+\begin{align}
+P+Q &= (1+1)xyz + 2xz + 2xy + (-1+1)yz \\[6pt]
+    &= 2xyz + 2xz + 2xy \\[6pt]
+P-Q &= (1-1)xyz + 2xz - 2xy + (-1-1)yz \\[6pt]
+    &= 2xz - 2xy - 2yz
+\end{align}
+$$
