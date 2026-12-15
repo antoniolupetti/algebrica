@@ -11,7 +11,6 @@ tags:
   - polynomial-degree
   - polynomial-ring
 ---
-
 ## Definizione
 
 Consideriamo due polinomi di grado rispettivamente $n$ e $m$:

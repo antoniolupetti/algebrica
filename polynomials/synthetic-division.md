@@ -11,96 +11,54 @@ tags:
   - ruffinis-rule
   - synthetic-division
 ---
-
 ## Introduction
 
-The synthetic division (or Ruffini's rule) is a method for dividing a polynomial by a binomial of the form $(x - a)$. It is widely used to factorize [polynomials](../polynomials/) and to simplify the resolution of [equations](../equations/) of degree higher than two, especially when these cannot be reduced to [quadratic equations](../quadratic-equations/), [monomials](../monomials/), or standard [trinomials](../trinomials/). When $a$ is a [root](../roots-of-a-polynomial/) of a polynomial $P(x)$ of degree $n$ and the [binomial](../binomials/) $(x - r)$ is a factor of $P(x)$ we can write:
+Synthetic division, also known as Ruffini's rule, is a very useful method for factoring [polynomials](../polynomials/) and simplifying the solution of [equations](../polynomial-equations/) of degree greater than two, especially when they cannot be reduced directly to [quadratic equations](../quadratic-equations/), [monomials](../monomials/), or [trinomials](../trinomials/) in standard form. The method allows us to find the quotient $Q(x)$ and the remainder $R$ when we divide a polynomial $P(x)$ of degree $n \geq 1$ by a [binomial](../binomials/) of the form $x - r.$ By the [remainder theorem](../polynomial-division/), we have:
 
+$$ \tag{1}
+\begin{align}
+P(x) &= (x - r)Q(x) + R \\[6pt]
+R &= P(r)
+\end{align}
 $$
+
+If $r$ is a [root](../roots-of-a-polynomial/) of $P(x),$ then the binomial $x - r$ is a factor of $P(x)$ and we can write:
+
+$$ \tag{2}
 P(x) = (x - r) Q(x)
 $$
 
-where $Q(x)$ is a polynomial of degree $n - 1$. Synthetic division is useful for two reasons:
-
-+ The method provides a simple way to divide by $(x - r)$, making the factorization of a polynomial almost immediate once a root has been identified.
-
-+ Since each step lowers the degree of the polynomial, higher-degree equations become easier to deal with, and other roots or factors often show up along the way.
-
-Although this method is often used in conjunction with the rational root theorem, it is not the only available technique. Depending on how the expression is built, other tools, like [special products](../notable-products/) or factoring methods such as [the AC method](../factoring-ac-method/), can sometimes get you to the factorization more easily or directly.
-
-
-## Rational root theorem
-
-The rational root theorem is used to find the rational roots of a polynomial with integer coefficients, when they exist. Consider a polynomial of the form:
+In $(2),$ $Q(x)$ is a polynomial of degree $n - 1,$ and to find all solutions of $P(x) = 0$ other than $r,$ it suffices to solve the [equation](../equations/) $Q(x) = 0.$ To obtain the [factorization](../unique-factorization-of-polynomials/) in $(2),$ however, we must first find a root $r$ of $P(x),$ and when the coefficients are [integers](../integers/), we can use the [rational root theorem](../roots-of-a-polynomial/) to determine which fractions to try. We begin by writing $P(x)$ in the following form, with $a_n \neq 0$:
 
 $$
-P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \dotsb + a_{1}x + a_{0}
+P(x) = a_nx^n + a_{n-1}x^{n-1} + \dotsb + a_1x + a_0 \tag{3}
 $$
 
-where the coefficients $a_n, a_{n-1}, \dotsc, a_0 \in \mathbb{Z}$ and $a_n \neq 0$. The rational root theorem states that if $P(x)$ admits a rational root, then that root can always be written as:
+If $a_0 = 0,$ we already have a root, $r = 0,$ whereas if $a_0 \neq 0,$ every rational root of the polynomial in $(3),$ expressed as a [fraction in lowest terms](../rational-numbers/), satisfies the following conditions:
 
 $$
-r = \frac{p}{q}
+r = \frac{p}{q}, \quad p \mid a_0, \quad q \mid a_n \tag{4}
 $$
 
-where $p$ and $q$ are coprime integers, $p$ is a divisor of the constant term $a_0$ and $q$ is a divisor of the leading coefficient $a_n$. Both positive and negative divisors are admitted, since the sign of $r$ depends on the signs of $p$ and $q$. In this way it is possible to reduce the search for rational solutions to a finite list of possible candidates, obtained by combining the divisors of $a_0$ with those of $a_n$.
+Recall that, in general, for two integers $p$ and $a$ with $p \neq 0,$ the notation $p \mid a$ is read as "$p$ divides $a$" and means that $a$ is an integer multiple of $p.$ In $(4)$ we therefore choose the numerator $p$ from the positive and negative divisors of the constant term $a_0$ and the denominator $q$ from the positive divisors of the leading coefficient $a_n.$ Of the fractions obtained in this way with $p$ and $q$ [coprime](../greatest-common-divisor/), the rational roots are those for which the following equation holds:
 
-> Two integers are coprime when their greatest common divisor is $1$. It means they share no factor other than $1$.
+$$P(p/q) = 0 \tag{5}$$
 
-
-## Statement of the method
-
-To illustrate how the method works, consider a polynomial $P(x)$ of degree $n$ with real coefficients:
+To illustrate how the method works in practice, we consider a concrete example and look for a divisor of the following polynomial:
 
 $$
-P(x) = a_{n}x^{n} + a_{n-1}x^{n-1} + \dotsb + a_{1}x + a_{0}
+P(x) = x^3 - 6x^2 + 11x - 6 \tag{6}
 $$
 
-Dividing $P(x)$ by a binomial of the form $(x - r)$, with $r$ real, the result can be written as:
+We first look for a rational root of this polynomial, which by the rational root theorem must have the form $r=p/q$ specified in $(4),$ where $p$ divides the constant term $a_0 = -6$ and $q$ divides the leading coefficient $a_3 = 1.$ Since the only divisors of $1$ are $\pm 1,$ the set of possible roots is:
 
 $$
-P(x) = (x - r) Q(x) + R
+r \in \{\, \pm 1,\ \pm 2,\ \pm 3,\ \pm 6 \,\}
 $$
 
-$Q(x)$, the quotient, is a polynomial of degree $n - 1$. $R$ is the remainder (a real constant) and, by the remainder theorem, coincides with the value of $P(r)$. Moreover, if $r$ is a root of $P(x)$, the remainder is zero and $(x - r)$ becomes a factor of the polynomial.
+To determine which candidates are actually roots, we substitute each value into $P(x)$ and check whether it satisfies the equation. Trying $x = 1$ shows that $1$ is a root:
 
-The procedure as a whole is fairly mechanical and follows these steps:
-
-+ Write down the coefficients of $P(x)$ starting from the highest degree, and remember to put a zero whenever a power of $x$ is missing.
-+ Place the candidate root $r$ to the left of the row of coefficients.
-+ Bring down the leading coefficient $a_n$ to the bottom row, where it becomes the leading coefficient of $Q(x)$.
-+ Multiply the value just written in the bottom row by $r$, and add the result to the next coefficient in the top row. Write the sum in the bottom row.
-+ Repeat the previous step for each coefficient, moving from left to right.
-+ The last value in the bottom row is the remainder $R$. The preceding values are the coefficients of $Q(x)$, arranged in order of decreasing degree.
-
-After $n$ iterations the procedure stops, and you have both the quotient and the remainder. If $R = 0$, then $P(x) = (x - r) Q(x)$, and you can apply the same procedure to $Q(x)$ to find more roots.
-
-> Synthetic division is equivalent to polynomial long division by $(x - r)$ but it works only on the coefficients and skips rewriting the variable at each step. However, the choice of $r$ is not guaranteed to produce a factor: if $R \neq 0$, then $r$ is not a root of $P(x)$, and $(x - r)$ is not a factor of the polynomial.
-
-
-## Example
-
-Let us examine a concrete example. Consider the polynomial:
-
-$$
-P(x) = x^3 - 6x^2 + 11x - 6
-$$
-
-We want to identify its rational roots using the rational root theorem. According to the theorem, any rational root must have the form:
-
-$$
-r = \frac{p}{q}
-$$
-
-where $p$ divides the constant term $a_0 = -6$ and $q$ divides the leading coefficient $a_3 = 1$. Since the only divisors of $1$ are $\pm 1$, the set of possible rational roots is:
-
-$$
-r \in \\{\, \pm 1,\ \pm 2,\ \pm 3,\ \pm 6 \,\\}
-$$
-
-To determine which of these candidates is an actual root, we evaluate $P(x)$ at each value. Testing $x = 1$:
-
-$$
+$$ \tag{7}
 \begin{align}
 P(1) &= 1^3 - 6 \cdot 1^2 + 11 \cdot 1 - 6 \\[6pt]
      &= 1 - 6 + 11 - 6 \\[6pt]
@@ -108,9 +66,7 @@ P(1) &= 1^3 - 6 \cdot 1^2 + 11 \cdot 1 - 6 \\[6pt]
 \end{align}
 $$
 
-Since $P(1) = 0$, we conclude that $x = 1$ is a root of the polynomial, and we can therefore apply synthetic division to divide $P(x)$ by $(x - 1)$.
-
-We begin by setting up the table. In the top row we insert the coefficients of $P(x)$ in order of decreasing degree. If a coefficient of a certain degree were missing, we would write $0$ in its place. To the left we place the value of the root, which is $1$. The bottom row is initially empty and will be filled during the procedure.
+We have thus found the factor $(x-r)$ in $(2)$ and can now use the method to divide $P(x)$ by $(x - 1).$ We begin setting up the table by writing the coefficients of $P(x)$ in the top row in descending order of degree. If a power of the variable were missing, we would write $0$ in place of its coefficient. On the left, one row down, we write the value of the root found in $(7),$ namely $1.$ We leave the bottom row blank for now:
 
 $$
 \begin{array}{c|cccc}
@@ -121,7 +77,7 @@ $$
 \end{array}
 $$
 
-We bring down the leading coefficient unchanged, placing it as the first entry of the bottom row.
+We now bring down the leading coefficient unchanged as the first entry in the bottom row:
 
 $$
 \begin{array}{c|cccc}
@@ -132,7 +88,7 @@ $$
 \end{array}
 $$
 
-Multiply the root by the value just written in the bottom row, and place the product in the middle row above the next coefficient.
+We then multiply the root $1$ by the value we just wrote in the bottom row, namely $1,$ and write the product in the middle row under the next coefficient:
 
 $$
 \begin{array}{c|cccc}
@@ -143,7 +99,7 @@ $$
 \end{array}
 $$
 
-Sum the coefficient in the top row with the product in the middle row, and write the result in the bottom row.
+We now add the coefficient in the top row and the product in the middle row $(-6 + 1)$ and write the result $-5$ in the bottom row:
 
 $$
 \begin{array}{c|cccc}
@@ -154,7 +110,7 @@ $$
 \end{array}
 $$
 
-Multiply the root by the new value in the bottom row, and place the product above the next coefficient.
+Once again, we multiply the root $1$ on the left by the new entry $-5$ in the bottom row and write the product under the next coefficient:
 
 $$
 \begin{array}{c|cccc}
@@ -165,7 +121,7 @@ $$
 \end{array}
 $$
 
-Sum the coefficient with the product, and write the result in the bottom row.
+We repeat the addition, adding the coefficient $11$ to the product $-5$ obtained in the previous step, and write the result in the bottom row:
 
 $$
 \begin{array}{c|cccc}
@@ -176,7 +132,7 @@ $$
 \end{array}
 $$
 
-Repeat the multiplication for the last column.
+For the last column, we again multiply the root $1$ by the sum $6$ and write the result under the coefficient $-6$:
 
 $$
 \begin{array}{c|cccc}
@@ -187,7 +143,7 @@ $$
 \end{array}
 $$
 
-Finally, sum the last coefficient with the product to obtain the remainder.
+Finally, we add the last coefficient and the product we just obtained to find the last entry in the bottom row, which is the remainder of the division:
 
 $$
 \begin{array}{c|cccc}
@@ -198,78 +154,82 @@ $$
 \end{array}
 $$
 
-The last entry of the bottom row is the remainder of the division, and in this case it is zero. This confirms that $x = 1$ is a root of $P(x)$ and that $(x - 1)$ is a factor of the polynomial. The preceding entries of the bottom row are the coefficients of the quotient $Q(x)$, arranged in order of decreasing degree. Since the original polynomial has degree three, the quotient has degree two, and we obtain:
-
-$$
-Q(x) = x^2 - 5x + 6
-$$
-
-The polynomial can therefore be written as:
+In this case the remainder is zero, confirming that $x = 1$ is a root of $P(x)$ and that $(x - 1)$ is a factor of the polynomial. The first three entries in the bottom row are the coefficients of the quotient $Q(x),$ so we can rewrite $(6)$ in the form given in $(2)$ as follows:
 
 $$
 P(x) = (x - 1)(x^2 - 5x + 6)
 $$
 
-The quadratic factor can be further decomposed by elementary techniques. The two numbers whose product is $6$ and whose sum is $-5$ are $-2$ and $-3$, so we can write:
-
+The equation $P(x) = 0$ is now easier to solve. We know that the root of the first factor is $1,$ and for the second factor we need only use [elementary factoring techniques](../factoring-quadratic-equations/) to express it as the product of two binomials:
 $$
 x^2 - 5x + 6 = (x - 2)(x - 3)
 $$
 
-Substituting this factorization into the previous expression, the polynomial $P(x)$ admits the complete factorization $P(x) = (x - 1)(x - 2)(x - 3)$, and its three roots are $1$, $2$ and $3$.
+The roots of $P(x)$ are therefore $1,$ $2,$ and $3.$ Bear in mind that the remainder in the final step is not always zero. If the remainder is nonzero, the candidate is not a root of the polynomial, so we must repeat the procedure with another candidate from the list given by the rational root theorem. If none of the candidates makes the polynomial zero, there are no rational roots.
 
-> If the remainder is not zero, the value tested is not a root of the polynomial. In that case, the procedure must be repeated with a different candidate from the list provided by the rational root theorem.
+- - -
 
+In general, synthetic division is very useful because the sequence of operations requires one multiplication and one addition for each coefficient after the first. Its [arithmetic complexity](../big-o-notation/) is therefore linear, $O(n),$ where $n$ is the degree of the polynomial. The cost grows in proportion to the number of coefficients, so division by $x - r$ is quite efficient even for polynomials of high degree.
 
-## Limitations
+If we compare this method with [polynomial long division](../polynomial-division/), we find that long division also has linear complexity when the divisor is of degree one.
 
-In its usual form, the method applies to polynomials with real coefficients and linear divisors of the form $(x - r)$ where $r \in \mathbb{R}$. It also has some limitations.
+## Examples
 
-The first is that if the divisor has the form $x - (a + bi)$, the method cannot be applied directly, because the procedure only handles real numbers and not complex ones.
+In the following examples, we show the completed table for brevity and omit the individual steps. We begin by dividing the polynomial $P(x)$ by the polynomial $D(x)$:
 
-The second limitation is that dividing by $(x - r)$ provides you with only one quotient and one remainder. Therefore, in order to completely factor a polynomial of degree $n$, one must repeat the process multiple times.
-
-Advancing through the iterations requires knowing a valid root, which makes finding the roots impractical for high-degree polynomials.
-
-> The rational root theorem makes the search easier for polynomials with integer coefficients, because it reduces it to a finite number of candidates. But it does not help when the remaining roots are irrational or complex.
-
-
-## A practical case where the method cannot be applied
-
-Suppose we want to divide the polynomial $P(x)$ by the binomial $D(x)$:
-
-$$
-P(x) = x^3 - 3x^2 + 4x - 4
-$$
-$$
-D(x) = x - (1 + i)
-$$
-
-As mentioned earlier, synthetic division only works with polynomials that have real coefficients and divisors of the form $x - r$ with $r \in \mathbb{R}$. In this example the divisor has the form $x - r$, but the value $r = 1 + i$ is a [complex number](../complex-numbers-introduction/) rather than a real one, and for the reason explained above the synthetic division table cannot be used to carry out the division.
-
-Consider now the case when $1 + i$ is a root of the polynomial, evaluating $P(x)$ at this value we obtain:
-
-$$
+$$ \tag{8}
 \begin{align}
-P(1 + i) &= (1 + i)^3 - 3(1 + i)^2 + 4(1 + i) - 4 \\[6pt]
-&= (-2 + 2i) - 6i + (4 + 4i) - 4 \\[6pt]
-&= -2
+P(x) &= 3x^3 + 9x^2 - x - 14 \\[6pt]
+D(x) &= x + 2
 \end{align}
 $$
 
-The nonzero result demonstrates that $1 + i$ is not a root of $P(x)$. Although division by $x - (1 + i)$ is a valid operation, standard synthetic division is not applicable. Instead, [polynomial long division](../polynomial-division/) must be used, as it is a general method that imposes no restrictions on the type of coefficients.
+Solving $x + 2 = 0$ gives us $x = -2,$ the root of the divisor. We use this value to complete the following table:
 
-> The roots of $P(x) = x^3 - 3x^2 + 4x - 4$ are the real root $x = 2$ and the complex conjugate pair $x = \frac{1 \pm i\sqrt{7}}{2}$. The real root can be identified by inspection or by applying the rational root theorem. The remaining two roots are obtained from the quadratic factor that results after performing synthetic division with the real root.
+$$
+\begin{array}{c|cccc}
+   & 3 &  9 & -1 & -14 \\[4pt]
+-2 &   & -6 & -6 &  14 \\[4pt]
+\hline
+   & 3 &  3 & -7 &   0
+\end{array}
+$$
 
+We now look for the rational roots of the following polynomial:
 
-## Computational insight
+$$
+P(x) = x^3 - 4x^2 + 5x - 2 \tag{9}
+$$
 
-Why is synthetic division so useful in practice? It comes down to how it compares with the alternatives in terms of cost.
+Since the leading coefficient is $1,$ the rational root theorem tells us that the candidates are the divisors of the constant term $-2,$ namely $\pm 1$ and $\pm 2.$ We first try $r = -1$ and divide the polynomial in $(9)$ by $x + 1$ to obtain:
 
-Synthetic division consists of a sequence of operations, each requiring a constant amount of work, and for this reason its complexity is linear, $O(n)$, where $n$ is the degree of the polynomial. The cost increases proportionally with the number of coefficients, making division by $(x - r)$ efficient even for polynomials of high degree.
+$$
+\begin{array}{c|cccc}
+   & 1 & -4 &  5 &  -2 \\[4pt]
+-1 &   & -1 &  5 & -10 \\[4pt]
+\hline
+   & 1 & -5 & 10 & -12
+\end{array}
+$$
 
-[Polynomial long division](../polynomial-division/) has a higher complexity of $O(n^2)$. At each step you multiply and subtract polynomials of decreasing degree, and the total effort grows quadratically. Long division works with any kind of divisor, but when the divisor is linear, like $(x - r)$, synthetic division gives you the same result at a much lower cost.
+The remainder is $-12,$ so $-1$ is not a root of $P(x).$ We then try $r = 1$ and divide the same polynomial by $x - 1$:
 
-Polynomial factorization is harder. For polynomials with [integer](../integers/) coefficients, no polynomial-time algorithm is currently known, and in practice the process combines several techniques, like testing candidate roots. In this case synthetic division plays a key role: once a root is found, it removes the corresponding factor and leaves a simpler polynomial.
+$$
+\begin{array}{c|cccc}
+  & 1 & -4 &  5 & -2 \\[4pt]
+1 &   &  1 & -3 &  2 \\[4pt]
+\hline
+  & 1 & -3 &  2 &  0
+\end{array}
+$$
 
-The expressions $O(n)$ and $O(n^2)$ use [Big-O notation](../big-o-notation/), the standard way of describing how the number of operations of an algorithm scales with the size of the input.
+This time the remainder is zero, so $1$ is a root of $P(x).$ By factoring the quotient $x^2 - 3x + 2,$ we can rewrite the polynomial in $(9)$ as follows:
+
+$$
+\begin{align}
+P(x) &= (x - 1)(x^2 - 3x + 2) \\[6pt]
+     &= (x - 1)^2(x - 2)
+\end{align}
+$$
+
+The polynomial therefore has a [double root](../roots-of-a-polynomial/) at $x = 1$ and a simple root at $x = 2.$

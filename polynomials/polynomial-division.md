@@ -3,7 +3,6 @@ title: Polynomial Division
 source: https://algebrica.org/polynomial-division/
 license: CC BY-NC 4.0
 tags:
-  - bezouts-identity
   - division-algorithm
   - euclidean-algorithm
   - factor-theorem
@@ -13,392 +12,267 @@ tags:
   - rational-function
   - remainder-theorem
 ---
+## Definition
 
-## The division algorithm
-
-Polynomial division inverts [polynomial multiplication](../multiplying-polynomials/) up to a remainder. Let $P(x)$ and $D(x)$ be [polynomials](../polynomials/) in $\mathbb{R}[x]$ with $D(x)\neq 0$. The dividend $P(x)$ has a unique quotient $Q(x)$ and remainder $R(x)$ in $\mathbb{R}[x]$ such that:
-
-$$
-P(x) = Q(x) \cdot D(x) + R(x)
-$$
-
-$$
-\deg R(x) < \deg D(x) \quad \text{or} \quad R(x) = 0
-$$
-
-+ $P(x)$ is the dividend.
-+ $D(x)$ is the divisor.
-+ $Q(x)$ is the quotient.
-+ $R(x)$ is the remainder.
-
-If $R(x)=0$, the division is exact and $D(x)$ divides $P(x)$ in $\mathbb{R}[x]$. The same identity holds in every polynomial [ring](../rings/) $F[x]$ over a [field](../fields/) $F$ and is the polynomial analogue of Euclidean division for [integers](../integers/).
-
-Existence follows by induction on $\deg P$. If $P=0$ or $\deg P<\deg D$, take $Q=0$ and $R=P$. Otherwise, write the leading terms of $P(x)$ and $D(x)$ as $a_nx^n$ and $b_mx^m$, respectively, with $n\geq m$. Since $b_m$ is a nonzero element of a field, define the polynomial $T(x)$ by:
-
-$$
-T(x)=\frac{a_n}{b_m}x^{n-m}
-$$
-
-The quotient $a_n/b_m$ belongs to the coefficient field. Subtract the corresponding multiple of $D(x)$ and set:
-
-$$
-P_1(x)=P(x)-T(x)D(x)
-$$
-
-The leading terms cancel, so $P_1=0$ or $\deg P_1<\deg P$. By the inductive hypothesis, $P_1(x)$ has the form $Q_1(x)D(x)+R(x)$, where $R=0$ or $\deg R<\deg D$. Substituting the definition of $P_1$ proves that $P(x)=(Q_1(x)+T(x))D(x)+R(x)$.
-
-For uniqueness, suppose that two representations exist:
+Like [Euclidean division](../euclidean-division/) of [integers](../integers/), polynomial division allows us to write the dividend as the sum of a multiple of the divisor and a remainder. Consider the [ring](../rings/) $\mathbb{R}[x]$ of [polynomials](../polynomials/) in the variable $x$ with [real coefficients](../real-numbers/). Given a dividend $P(x)$ and a divisor $D(x)\neq 0$ in $\mathbb{R}[x],$ there is a unique quotient $Q(x)$ and a unique remainder $R(x)$ in the same ring satisfying the following identity:
 
 $$
 \begin{align}
-P(x) &= Q_1(x) \cdot D(x) + R_1(x) \\[6pt]
-     &= Q_2(x) \cdot D(x) + R_2(x)
+P(x) &= Q(x)D(x) + R(x) \tag{1}
 \end{align}
 $$
 
-Subtracting yields $(Q_1(x) - Q_2(x)) \cdot D(x) = R_2(x) - R_1(x)$. If $Q_1 \neq Q_2$, the left-hand side has degree at least $\deg D$, whereas the right-hand side satisfies $\deg(R_2 - R_1) < \deg D$, a contradiction. Therefore $Q_1 = Q_2$, and consequently $R_1 = R_2$.
+In $(1)$ the remainder $R(x)$ must be zero or have degree strictly less than that of $D(x).$ In the first case, $P(x)=Q(x)D(x),$ so the division is exact and we say that $D(x)$ divides $P(x).$ More generally, this result holds in the polynomial ring $F[x]$ over any [field](../fields/) $F.$
 
-> A ring is an algebraic structure with two operations, addition and multiplication, that satisfy associativity, distributivity, and the existence of additive inverses. A field is a ring in which every nonzero element has a multiplicative inverse. Common examples are $\mathbb{Q}$, $\mathbb{R}$, and $\mathbb{C}$.
+When $P=0$ or $\deg P \lt \deg D,$ equation $(1)$ holds with $Q=0$ and $R=P$, whereas if $\deg P=n\geq m=\deg D,$ the remainder cannot contribute to the term of degree $n$ in the dividend. The [product](../multiplying-polynomials/) $Q(x)D(x)$ must therefore have degree $n,$ so it follows that:
+
+$$
+\begin{align}
+\deg Q(x) &= \deg P(x)-\deg D(x)=n-m \tag{2}
+\end{align}
+$$
+
+Having established in $(2)$ what the degree of the quotient must be, we prove the existence of $Q(x)$ and $R(x)$ by [induction](../principle-of-mathematical-induction/) on the degree of the dividend. For $n\geq m,$ we want to subtract a multiple $T(x)D(x)$ of the divisor from $P(x)$ to cancel the leading term $a_nx^n.$ If $b_mx^m$ is the leading term of $D(x),$ we therefore choose:
+
+$$
+\begin{align}
+T(x) &= \frac{a_nx^n}{b_mx^m} = \frac{a_n}{b_m}x^{n-m} \tag{3}
+\end{align}
+$$
+
+Since $b_m\neq 0,$ the ratio $a_n/b_m$ is defined in $F.$ We set:
+
+$$
+\begin{align}
+P_1(x) &= P(x)-T(x)D(x) \tag{4}
+\end{align}
+$$
+
+With our choice of $T(x)$ in $(3)$, the term $a_nx^n$ cancels in the [subtraction](../adding-and-subtracting-polynomials/), and if $P_1=0,$ we have already verified $(1)$ for a zero dividend. Otherwise, $\deg P_1 \lt \deg P$ and $(1)$ holds by the induction hypothesis. Writing $Q_1(x)$ and $R(x)$ for the quotient and remainder in the division of $P_1(x)$ by $D(x),$ we obtain the following equality from $(4)$:
+
+$$
+\begin{align}
+P(x) &= T(x)D(x)+Q_1(x)D(x)+R(x) \notag \\[6pt]
+     &= \big(T(x)+Q_1(x)\big)D(x)+R(x) \tag{5}
+\end{align}
+$$
+
+Comparing $(5)$ with $(1)$ gives:
+
+$$Q(x)=T(x)+Q_1(x) \tag{6}$$
+
+Equation $(5)$, with the quotient defined by $(6)$, completes the proof of existence. To prove uniqueness, suppose that $P(x)$ has two representations of the form $(1)$ with the same divisor $D(x)$ and that each remainder is zero or has degree less than that of $D(x)$:
+
+$$
+\begin{align}
+P(x) &= Q_1(x) \cdot D(x) + R_1(x) \notag \\[6pt]
+     &= Q_2(x) \cdot D(x) + R_2(x) \tag{7}
+\end{align}
+$$
+
+Subtracting the two equations in $(7)$ gives:
+
+$$(Q_1(x) - Q_2(x)) \cdot D(x) = R_2(x) - R_1(x)\tag{8}$$
+
+If $Q_1\neq Q_2,$ the left-hand side of $(8)$ is a nonzero polynomial of degree at least $\deg D.$ The difference $R_2-R_1,$ on the other hand, is either zero or satisfies $\deg(R_2-R_1)\lt\deg D.$ In either case, the equality is impossible. It follows that $Q_1=Q_2$ and, by $(8)$, that $R_1=R_2.$ This proves the uniqueness of the quotient and remainder.
 
 - - -
-Let $P(x)$ and $D(x)$ be nonzero polynomials such that $\deg P \geq \deg D$. The degrees of the quotient and remainder are as follows:
+
+We now consider two applications of $(1)$. The first concerns [rational functions](../rational-functions/). For all values of $x$ for which $D(x)\neq 0,$ we can divide both sides of $(1)$ by $D(x)$ to obtain:
 
 $$
-\deg Q(x) = \deg P(x) - \deg D(x)
+\begin{align}
+\frac{P(x)}{D(x)} &= Q(x)+\frac{R(x)}{D(x)} \tag{9}
+\end{align}
 $$
 
-$$
-\deg R(x) < \deg D(x)
-$$
-
-If $\deg P < \deg D$, then the quotient is the zero polynomial and the remainder is $P(x)$.
-
-
-## Properties of polynomial division
-
-The following properties follow from the uniqueness of the quotient and remainder and from the degree laws for polynomial operations.
-
-For fixed $P(x)$ and nonzero $D(x)$, the pair $(Q(x),R(x))$ is unique and has $P(x)=Q(x)D(x)+R(x)$, with $\deg R<\deg D$ or $R=0$. When $\deg P\geq\deg D$, the quotient has degree:
-
-$$\deg Q(x) = \deg P(x) - \deg D(x)$$
-
-When $\deg P<\deg D$, the quotient is $Q(x)=0$ and the remainder is $R(x)=P(x)$. The degree of the remainder is always strictly less than the degree of the divisor, regardless of the dividend.
-
-Polynomial division is linear in the dividend. Given two polynomials $P_1(x)$ and $P_2(x)$, and constants $\alpha, \beta \in \mathbb{R}$, the division of $\alpha P_1(x) + \beta P_2(x)$ by $D(x)$ yields:
+When the remainder is nonzero, $R(x)/D(x)$ is a proper fraction, meaning that the numerator has lower degree than the denominator. Equation $(9)$ thus allows us to separate the polynomial part of an improper rational function before proceeding with [partial fraction decomposition](../partial-fraction-decomposition/). Consider, for example, the following improper fraction:
 
 $$
-\alpha P_1(x) + \beta P_2(x) = \big(\alpha Q_1(x) + \beta Q_2(x)\big) D(x) + \big(\alpha R_1(x) + \beta R_2(x)\big)
+\frac{2x^3-3x^2+x-5}{x-2}
 $$
 
-where $Q_i$ and $R_i$ are the quotient and the remainder of dividing $P_i$ by $D$. The linearity reduces the division of a sum of polynomials to the division of each term separately.
+Dividing the numerator by the denominator gives a quotient of $2x^2+x+3$ and a remainder of $1.$ For $x\neq 2$ we can therefore write:
 
-The division is invariant under multiplication of the divisor by a nonzero constant. Given $\lambda \in \mathbb{R}$ with $\lambda \neq 0$, dividing $P(x)$ by $\lambda D(x)$ produces the quotient $Q(x)/\lambda$ and the same remainder $R(x)$. The relation $P(x) = Q(x) D(x) + R(x)$ is therefore unaffected by rescaling the divisor, up to a corresponding rescaling of the quotient.
+$$
+\begin{align}
+\frac{2x^3-3x^2+x-5}{x-2} &= 2x^2+x+3+\frac{1}{x-2} \tag{10}
+\end{align}
+$$
 
-> The polynomial [ring](../rings/) $\mathbb{R}[x]$ is a Euclidean ring. Its Euclidean valuation is the degree, and division has a remainder with $\deg R<\deg D$.
+Multiplying both sides of $(10)$ by $x-2$ recovers the relationship between the dividend, divisor, quotient and remainder in $(1)$.
+
+A second application of $(1)$ is to compute the [greatest common divisor](../greatest-common-divisor/) of two polynomials. Every common divisor of $P$ and $D$ also divides $R=P-QD.$ Conversely, every common divisor of $D$ and $R$ also divides $P=QD+R.$ The two pairs therefore have the same common divisors, which gives the identity:
+
+$$
+\begin{align}
+\gcd(P,D) &= \gcd(D,R) \tag{11}
+\end{align}
+$$
+
+In $(11)$ we take the greatest common divisor to be [monic](../unique-factorization-of-polynomials/), meaning that its leading coefficient is $1.$ This identity is the basis of the [Euclidean algorithm](../euclidean-division/).
+
+## Algebraic properties
+
+The uniqueness of the quotient and remainder in $(1)$ implies that for a fixed divisor $D\neq 0,$ both the quotient and the remainder depend [linearly](../linear-maps/) on the dividend. Indeed, applying $(1)$ to $P_1$ and $P_2$ with the same divisor gives the following identity for any $\alpha,\beta\in\mathbb{R}$:
+
+$$
+\begin{align}
+\alpha P_1+\beta P_2
+&= \alpha(Q_1D+R_1)+\beta(Q_2D+R_2) \notag \\[6pt]
+&= (\alpha Q_1+\beta Q_2)D+(\alpha R_1+\beta R_2) \tag{12}
+\end{align}
+$$
+
+In $(12)$ the sum $\alpha R_1+\beta R_2$ is zero or has degree less than that of $D.$ It is therefore the remainder, and the quotient is $\alpha Q_1+\beta Q_2.$ In particular, if we add a multiple $AD$ of the divisor to the dividend, the quotient becomes $Q+A$ and the remainder stays the same. Indeed, for any polynomial $A$ we have:
+
+$$
+\begin{align}
+P+AD &= (Q+A)D+R \tag{13}
+\end{align}
+$$
+
+If instead we multiply the divisor by a constant $\lambda\neq 0,$ equation $(1)$ becomes:
+
+$$
+\begin{align}
+P &= \frac{Q}{\lambda}(\lambda D)+R \tag{14}
+\end{align}
+$$
+
+Since $\lambda D$ has the same degree as $D,$ the remainder in $(14)$ is still $R,$ while the quotient is $Q/\lambda.$ We now examine what happens when we multiply both the dividend and the divisor by the same polynomial $A\neq 0.$ This gives:
+
+$$
+\begin{align}
+AP &= Q(AD)+AR \tag{15}
+\end{align}
+$$
+
+If $R\neq 0,$ the degrees of the remainder and the divisor both increase by $\deg A,$ so $\deg(AR)\lt\deg(AD).$ Equation $(15)$ shows that the quotient remains $Q$ and the remainder becomes $AR.$ We now examine how the remainder changes when we multiply only the dividend by another polynomial. Returning to the polynomials $P_1$ and $P_2$ in $(12)$, we can write their [product](../multiplying-polynomials/) as follows:
+
+$$
+\begin{align}
+P_1P_2 &= (Q_1D+R_1)(Q_2D+R_2) \notag \\[6pt]
+       &= (Q_1Q_2D+Q_1R_2+Q_2R_1)D+R_1R_2 \tag{16}
+\end{align}
+$$
+
+By $(16)$, $P_1P_2$ and $R_1R_2$ differ by a multiple of $D$ and therefore have the same remainder by $(13)$. If $R_1R_2$ is zero or has degree less than that of $D,$ it is already the remainder we seek, but in all other cases we need only divide $R_1R_2$ by $D$ and take the remainder.
 
 
 ## Polynomial long division
 
-The long division algorithm repeatedly divides the leading term of the current remainder by the leading term of $D(x)$ and subtracts the resulting product. It stops when the remainder has degree less than $\deg D$. The procedure has three steps:
+We now look at how to divide two polynomials by long division, using the property in $(13)$ that allows us to subtract a multiple of the divisor from the dividend without changing the remainder. We start with the dividend $P(x)$ and set $Q(x)=0.$ At each step we proceed as follows:
 
-+ Divide the leading term of the current dividend by the leading term of $D(x)$ to determine the next term of $Q(x)$.
-+ Multiply this term by $D(x)$ and subtract the result from the current dividend.
-+ Repeat these steps until the degree of the remaining expression is strictly less than $\deg D(x)$.
++ Before dividing, we check whether the current dividend is zero or has degree less than that of $D(x).$ If so, it is the remainder $R(x)$ and the process ends.
++ Otherwise, we divide the leading term of the current dividend by that of $D(x)$ and add the result to the quotient $Q(x).$
++ We multiply the term we have just found by $D(x)$ and subtract the product from the current dividend. We repeat the process using the difference as the new dividend.
 
-> When the divisor is a linear polynomial of the form $x - c$, the procedure can be carried out more efficiently using the [synthetic division method](../synthetic-division/), which reduces the computation to operations on coefficients alone.
-
-
-## Example 1
-
-Consider the polynomials $P(x) = x^3 + 2x^2 - x - 2$ and $D(x) = x - 1$. The method outlined above is applied to compute the quotient and the remainder of $P(x)$ divided by $D(x)$:
+When $D(x)=x-c,$ we can use [Ruffini's rule](../synthetic-division/), which works with the coefficients of the dividend alone. To see how long division works in practice, consider the following polynomials:
 
 $$
-P(x) = x^3 + 2x^2 - x - 2
+\begin{align}
+P(x) &= x^3+x^2+x+2 \notag \\[6pt]
+D(x) &= x^2+1 \tag{17}
+\end{align}
 $$
 
-$$
-D(x) = x - 1
-$$
-
-The division table is constructed with terms arranged in descending order of degree:
+We arrange the terms in $(17)$ in descending order of degree, with the dividend on the left and the divisor on the right:
 
 $$
 \begin{array}{rrrr|rr}
-+x^3 & +2x^2 & -x & -2 & +x & -1 \\
-\\
+x^3 & +x^2 & +x & +2 & x^2 & +1
 \end{array}
 $$
 
-Dividing the leading term $x^3$ by $x$ yields $x^2$. Multiplying $x^2$ by $D(x) = x - 1$ and subtracting the result gives:
+Dividing $x^3$ by $x^2$ gives $x,$ the first term of the quotient, and to eliminate $x^3$ we subtract the product $xD(x)=x^3+x$ from the dividend:
 
 $$
 \begin{array}{rrrr|rr}
-+x^3 & +2x^2 & -x & -2 & +x & -1 \\
--x^3 & +x^2 &     &    & x^2 &    \\
-\text{//} & +3x^2 & -x & -2 & &
+ x^3 & +x^2 & +x & +2 & x^2 & +1 \\
+-x^3 &      & -x &    & x   &    \\
+     &  x^2 &    & +2 &     &
 \end{array}
 $$
 
-Dividing $3x^2$ by $x$ yields $3x$. Multiplying and subtracting as before produces:
+The new dividend $x^2+2$ and the divisor have the same leading term, so the second term of the quotient is $x^2/x^2=1.$ We therefore subtract $D(x)$ from the new dividend:
 
 $$
 \begin{array}{rrrr|rr}
-+x^3 & +2x^2 & -x & -2 & +x & -1 \\
--x^3 & +x^2 &     &    & x^2 & +3x \\
-\text{//} & +3x^2 & -x & -2 & & \\
-     & -3x^2 & +3x &    & & \\
-\text{//} & \text{//} & +2x & -2 & &
+ x^3 & +x^2 & +x & +2 & x^2 & +1 \\
+-x^3 &      & -x &    & x   & +1 \\
+     &  x^2 &    & +2 &     &    \\
+     & -x^2 &    & -1 &     &    \\
+     &      &    &  1 &     &
 \end{array}
 $$
 
-Dividing $2x$ by $x$ yields $2$. Multiplying and subtracting completes the process:
+We stop because the constant polynomial $1$ has degree $0,$ which is less than the degree of the divisor. With $Q(x)=x+1$ and $R(x)=1,$ equation $(1)$ becomes:
 
 $$
-\begin{array}{rrrr|rr}
-+x^3 & +2x^2 & -x & -2 & +x & -1 \\
--x^3 & +x^2 &     &    & x^2 & +3x+2 \\
-\text{//} & +3x^2 & -x & -2 & & \\
-     & -3x^2 & +3x &    & & \\
-\text{//} & \text{//} & +2x & -2 & & \\
-     &      & -2x & +2 & & \\
-     &      & \text{//} & 0 & &
-\end{array}
+\begin{align}
+x^3+x^2+x+2 &= (x+1)(x^2+1)+1 \tag{18}
+\end{align}
 $$
 
-The remainder is zero, so the division is exact. The quotient and the remainder are:
-
-$$
-Q(x) = x^2 + 3x + 2 \qquad R(x) = 0
-$$
-
-The factorization of $P(x)$ is therefore:
-
-$$
-x^3 + 2x^2 - x - 2 = (x^2 + 3x + 2)(x - 1)
-$$
-
-
-## Example 2
-
-The following example illustrates a case where the division is not exact: the remainder $R(x)$ is a nonzero polynomial whose degree is strictly less than $\deg D(x)$. Consider the polynomials:
-
-$$
-P(x) = x^3 + x^2 + x + 2
-$$
-
-$$
-D(x) = x^2 + 1
-$$
-
-The division table is constructed with terms arranged in descending order of degree:
-
-$$
-\begin{array}{rrrr|rr}
-+x^3 & +x^2 & +x & +2 & +x^2 & +1 \\
-\\
-\end{array}
-$$
-
-Dividing $x^3$ by $x^2$ yields $x$. Multiplying $x$ by $D(x)$ and subtracting the result produces:
-
-$$
-\begin{array}{rrrr|rr}
-+x^3 & +x^2 & +x & +2 & +x^2 & +1 \\
--x^3 &      & -x &    & +x   &    \\
-\text{//} & +x^2 & \text{//} & +2 & &
-\end{array}
-$$
-
-Dividing $x^2$ by $x^2$ yields $1$. Multiplying and subtracting gives:
-
-$$
-\begin{array}{rrrr|rr}
-+x^3 & +x^2 & +x & +2 & +x^2 & +1 \\
--x^3 &      & -x &    & +x   & +1 \\
-\text{//} & +x^2 & \text{//} & +2 & & \\
-     & -x^2 &           & -1 & & \\
-     & \text{//} &      & +1 & &
-\end{array}
-$$
-
-The degree of the remainder $1$ is $0$, which is strictly less than $\deg D(x) = 2$, so the algorithm terminates. The quotient and the remainder are:
-
-$$
-Q(x) = x + 1 \qquad R(x) = 1
-$$
-
-The division can therefore be written as:
-
-$$
-x^3 + x^2 + x + 2 = (x + 1)(x^2 + 1) + 1
-$$
+As the example in $(18)$ shows, the procedure is the same as in ordinary long division of integers, except that we build up the quotient term by term rather than digit by digit.
 
 
 ## The remainder theorem and the factor theorem
 
-The division algorithm leads to a result that connects polynomial division with the evaluation of a polynomial at a specific point. The remainder theorem expresses $P(c)$ as the remainder of dividing $P(x)$ by the linear polynomial $x - c$. Let $P(x) \in \mathbb{R}[x]$ and $c \in \mathbb{R}$. When $P(x)$ is divided by $x - c$, the remainder equals $P(c)$.
-
-Applying the division algorithm with divisor $D(x) = x - c$, and observing that $\deg D = 1$, the remainder $R(x)$ must satisfy $\deg R < 1$, so that $R(x)$ is a constant, denoted $r$. The division algorithm yields:
-
-$$
-P(x) = Q(x)(x - c) + r
-$$
-
-Substituting $x = c$ into both sides gives:
-
-$$
-P(c) = Q(c)(c - c) + r = 0 + r = r
-$$
-
-The identity $r = P(c)$ establishes the result.
-
-> The remainder theorem is a direct evaluation method. The remainder after division by $x-c$ is $P(c)$.
-
-- - -
-The factor theorem is a direct consequence of the remainder theorem. Let $P(x) \in \mathbb{R}[x]$ and $c \in \mathbb{R}$. The polynomial $x - c$ divides $P(x)$ in $\mathbb{R}[x]$ if and only if $P(c) = 0$.
-
-The proof follows directly from the remainder theorem. Dividing $P(x)$ by $x - c$ gives $P(x) = Q(x)(x - c) + r$, where $r = P(c)$. The polynomial $x - c$ divides $P(x)$ if and only if $r = 0$, which is equivalent to $P(c) = 0.$
-
-The factor theorem establishes a correspondence between the [roots](../roots-of-a-polynomial/) of a polynomial and its linear factors: $c$ is a root of $P(x)$ if and only if $x - c$ is a factor of $P(x)$ in $\mathbb{R}[x]$.
-
-> The factor theorem is the link between roots and linear factors used in the [unique factorization theorem for polynomials](../unique-factorization-of-polynomials/).
-
-
-## Example 3
-
-As an application of the remainder theorem, consider the polynomial:
-
-$$
-P(x) = 2x^3 - 3x^2 + x - 5
-$$
-
-and the value $c = 2$. According to the theorem, dividing $P(x)$ by $x - 2$ yields a remainder equal to $P(2)$. Computing $P(2)$ directly by substitution gives:
-
-$$
-P(2) = 2(2)^3 - 3(2)^2 + (2) - 5 = 16 - 12 + 2 - 5 = 1
-$$
-
-The remainder theorem predicts that the remainder of dividing $P(x)$ by $x - 2$ is $1$. The result can be verified using the long division method:
-
-$$
-\begin{array}{rrrr|rr}
-+2x^3 & -3x^2 & +x & -5 & +x & -2 \\
-\\
-\end{array}
-$$
-
-Dividing the leading term $2x^3$ by $x$ yields $2x^2$, which is the initial term of the quotient. Multiplying $2x^2$ by $D(x)=x-2$ and subtracting the result from the dividend gives:
-
-$$
-\begin{array}{rrrr|rr}
-+2x^3 & -3x^2 & +x & -5 & +x & -2 \\
--2x^3 & +4x^2 &    &    & 2x^2 &    \\
-\text{//} & +x^2 & +x & -5 & &
-\end{array}
-$$
-
-Dividing $x^2$ by $x$ yields $x$. Multiplying and subtracting gives:
-
-$$
-\begin{array}{rrrr|rr}
-+2x^3 & -3x^2 & +x & -5 & +x & -2 \\
--2x^3 & +4x^2 &    &    & 2x^2 & +x \\
-\text{//} & +x^2 & +x & -5 & & \\
-      & -x^2 & +2x &    & & \\
-\text{//} & \text{//} & +3x & -5 & &
-\end{array}
-$$
-
-Dividing $3x$ by $x$ yields $3$. Multiplying and subtracting:
-
-$$
-\begin{array}{rrrr|rr}
-+2x^3 & -3x^2 & +x & -5 & +x & -2 \\
--2x^3 & +4x^2 &    &    & 2x^2 & +x+3 \\
-\text{//} & +x^2 & +x & -5 & & \\
-      & -x^2 & +2x &    & & \\
-\text{//} & \text{//} & +3x & -5 & & \\
-      &      & -3x & +6 & & \\
-      &      & \text{//} & +1 & &
-\end{array}
-$$
-
-The remainder is $1$, confirming that $R = P(2) = 1$ in accordance with the remainder theorem. The quotient and the remainder are:
-
-$$
-Q(x) = 2x^2 + x + 3 \qquad R = 1
-$$
-
-The division can therefore be written as:
-
-$$
-2x^3 - 3x^2 + x - 5 = (2x^2 + x + 3)(x - 2) + 1
-$$
-
-
-## Rational functions and polynomial division
-
-The quotient of two polynomials is a [rational function](../rational-functions/) when $D(x)\neq 0$:
-
-$$
-F(x) = \frac{P(x)}{D(x)}
-$$
-
-Polynomial division decomposes $F(x)$ into a polynomial part and a proper rational part. A rational function is proper when the numerator has degree less than the denominator:
-
-$$
-\frac{P(x)}{D(x)} = Q(x) + \frac{R(x)}{D(x)}
-$$
-
-The decomposition is unique: the polynomial part $Q(x)$ and the proper rational part $R(x)/D(x)$ are uniquely determined by $P(x)$ and $D(x)$, as a direct consequence of the uniqueness of the division algorithm.
-
-[Partial fraction decomposition](../partial-fraction-decomposition/) starts from this identity and writes the proper rational part as a sum of simpler fractions. These fractions have standard antiderivatives.
-
-
-## Polynomial division and the GCD
-
-The Euclidean algorithm computes the greatest common divisor through successive polynomial divisions, as in the integer case. For $P(x),D(x)\in\mathbb{R}[x]$ with $D(x)\neq 0$, a greatest common divisor is a polynomial of highest degree that divides both $P(x)$ and $D(x)$. Each division has the form:
-
-$$
-P(x) = Q(x) D(x) + R(x)
-$$
-
-The common divisors of $P(x)$ and $D(x)$ coincide with the common divisors of $D(x)$ and $R(x)$. Indeed, a polynomial that divides both $P(x)$ and $D(x)$ also divides $R(x)=P(x)-Q(x)D(x)$. Conversely, a polynomial that divides $D(x)$ and $R(x)$ divides $P(x)=Q(x)D(x)+R(x)$. The two pairs therefore have exactly the same common divisors.
-
-The identity $\gcd(P, D)=\gcd(D, R)$ reduces the original problem to polynomials of strictly smaller degree. Iterating the construction produces the following sequence of remainders:
+When the divisor has the form $x-c,$ the remainder theorem allows us to find the remainder without carrying out long division. The theorem states that for every $P(x)\in\mathbb{R}[x]$ and every $c\in\mathbb{R},$ the remainder when $P(x)$ is divided by $x-c$ is $P(c).$ To prove this, we first observe that the divisor has degree $1,$ so the remainder is either zero or of degree $0.$ In either case, the remainder $R(x)$ is a constant, which we denote by $r,$ so $(1)$ takes the following form:
 
 $$
 \begin{align}
-P(x)     &= Q_1(x) D(x) + R_1(x) \\[6pt]
-D(x)     &= Q_2(x) R_1(x) + R_2(x) \\[6pt]
-R_1(x)   &= Q_3(x) R_2(x) + R_3(x) \\[6pt]
-         &\vdots
+P(x) &= Q(x)(x-c)+r \tag{19}
 \end{align}
 $$
 
-The sequence terminates when a remainder $R_n(x)=0$ is reached. The last nonzero remainder $R_{n-1}(x)$ is the greatest common divisor of $P(x)$ and $D(x)$, determined up to multiplication by a nonzero constant. Its quotient by its leading coefficient is the unique monic GCD.
-
-The Euclidean algorithm is a constructive test for common factors and coprimality, and it also simplifies rational expressions. Two polynomials $P(x)$ and $D(x)$ are coprime in $\mathbb{R}[x]$ when $\gcd(P,D)$ is a nonzero constant.
-
-Every remainder in the Euclidean algorithm is a linear combination of the two initial polynomials with polynomial coefficients. Bézout's identity follows by back-substitution. For the monic GCD $G(x)$, polynomials $A(x)$ and $B(x)$ satisfy:
-
-$$
-A(x)P(x)+B(x)D(x)=G(x)
-$$
-
-For example, take $P(x)=x^3-2x+1$ and $D(x)=x^2-1$. The successive divisions reduce to:
+If in $(19)$ we set $x=c,$ the term containing the quotient vanishes, leaving only the remainder:
 
 $$
 \begin{align}
-P(x) &= xD(x)+(1-x) \\[6pt]
-D(x) &= -(x+1)(1-x)
+P(c) &= Q(c)(c-c)+r = r \tag{20}
 \end{align}
 $$
 
-The last nonzero remainder is $1-x$, whose monic associate is $x-1$. The first identity is equivalent to the Bézout relation:
+Since the division is exact if and only if the remainder is zero, $(20)$ implies the factor theorem, which states that the polynomial $x-c$ is a [factor](../unique-factorization-of-polynomials/) of $P(x)$ if and only if $P(c)=0,$ that is, if $c$ is a [root](../roots-of-a-polynomial/) of $P(x).$ We now apply both theorems to determine whether $x-2$ is a factor of the polynomial:
 
 $$
-x-1=-P(x)+xD(x)
+\begin{align}
+P(x) &= 2x^3-3x^2+x-5 \tag{21}
+\end{align}
 $$
 
-Thus $G(x)=x-1$, with coefficients $A(x)=-1$ and $B(x)=x$. Bézout's identity is also the step that proves Euclid's lemma in the [unique factorization theorem for polynomials](../unique-factorization-of-polynomials/).
+By $(20)$, we find the remainder by setting $x=2$ in $(21)$:
+
+$$
+\begin{align}
+P(2) &= 2\cdot 2^3-3\cdot 2^2+2-5 \notag \\[6pt]
+     &= 16-12+2-5 = 1 \tag{22}
+\end{align}
+$$
+
+To verify the remainder found in $(22)$ and compute the quotient as well, we carry out long division:
+
+$$
+\begin{array}{rrrr|rr}
+ 2x^3 & -3x^2 &  +x & -5 & x    & -2   \\
+-2x^3 & +4x^2 &     &    & 2x^2 & +x+3 \\
+      &   x^2 &  +x & -5 &      &      \\
+      &  -x^2 & +2x &    &      &      \\
+      &       &  3x & -5 &      &      \\
+      &       & -3x & +6 &      &      \\
+      &       &     &  1 &      &
+\end{array}
+$$
+
+Dividing $2x^3,$ $x^2$ and $3x$ in turn by $x,$ we obtain the three terms of the quotient $Q(x)=2x^2+x+3.$ With $r=1,$ equation $(19)$ becomes:
+
+$$
+\begin{align}
+2x^3-3x^2+x-5 &= (2x^2+x+3)(x-2)+1 \tag{23}
+\end{align}
+$$
+
+The remainder in $(23)$ agrees with the value $P(2)=1$ calculated in $(22)$, and since the remainder is nonzero, $x-2$ is not a factor of $P(x).$
