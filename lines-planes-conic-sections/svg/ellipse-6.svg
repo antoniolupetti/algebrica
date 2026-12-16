@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="331px" height="355px" viewBox="0 0 331 355" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 24</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <line x1="235.5" y1="43.5" x2="235.5" y2="96.5" stroke="#BEB8B7"></line>
+            <line x1="0" y1="215.5" x2="329" y2="215.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="321 211 329 215.5 321 220"></polyline>
+            <line x1="156.5" y1="354" x2="156.5" y2="53" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="152 61 156.5 53 161 61"></polyline>
+            <path d="M156.5,345.5 C228.297017,345.5 286.5,287.297017 286.5,215.5 C286.5,143.702983 228.297017,85.5 156.5,85.5 C84.7029825,85.5 26.5,143.702983 26.5,215.5 C26.5,287.297017 84.7029825,345.5 156.5,345.5 Z" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <line x1="234.5" y1="111.5" x2="234.5" y2="215.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></line>
+            <ellipse stroke="#312f2f" stroke-linecap="round" stroke-linejoin="round" cx="156.5" cy="215.5" rx="130" ry="55"></ellipse>
+            <line x1="156.5" y1="215.5" x2="234.5" y2="111.5" stroke="#636060" stroke-linecap="round" stroke-linejoin="round"></line>
+            <path d="M193.5,215.5 C193.5,203.85398 188.016816,192.887612 178.7,185.9" stroke="#636060" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <path d="M215.413354,214.595607 C215.413354,204.605879 211.378897,195.11623 204.351087,188.20887" stroke="#636060" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4" transform="translate(209.882221, 201.402238) rotate(3.000000) translate(-209.882221, -201.402238) "></path>
+            <line x1="156.5" y1="215.5" x2="234.5" y2="171.5" stroke="#312f2f" stroke-linecap="round" stroke-linejoin="round"></line>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="156.5" cy="215.5" r="2.5"></circle>
+            <circle fill="#636060" fill-rule="nonzero" cx="234.5" cy="111.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="234.5" cy="171.5" r="2.5"></circle>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="321" y="233">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="141" y="61">y</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="141" y="231">O</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="241" y="166">P</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="219" y="202">γ</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="241" y="107">Q</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="190" y="188">t</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="143" y="10">Since P lies directly below Q,</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="143" y="23">the polar angle γ here is less</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="143" y="36">than the eccentric anomaly t.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
