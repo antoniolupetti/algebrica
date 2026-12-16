@@ -86,6 +86,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Basic Real Analysis](https://www.math.stonybrook.edu/~aknapp/download/b2-realanal-inside.pdf), Anthony W. Knapp
 + [Calculus](https://ia800204.us.archive.org/28/items/CalculusSpivak/Calculus%20-%20Spivak_text.pdf), Michael Spivak
 + [Calculus](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf), Gilbert Strang
++ [Calculus I, II, and III](https://www.cds.caltech.edu/~marsden/volume/Calculus/), Jerrold E. Marsden, Alan Weinstein
 + [Calculus in Context](https://www.science.smith.edu/~callahan/cic/book.pdf), James Callahan, David Cox, Kenneth Hoffman, Donal O'Shea, Harriet Pollatsek, Lester Senechal
 + [Calculus: Early Transcendentals](https://open.umn.edu/opentextbooks/textbooks/415), David Guichard
 + [CLP-2 Integral Calculus: Problem Book](https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic_problems.pdf), Joel Feldman, Andrew Rechnitzer, Elyse Yeager
@@ -118,7 +119,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 ## Ordinary differential equations
 
 + [Differential Equations I](https://www.math.toronto.edu/selick/B44.pdf), Paul Selick
-+ [Elementary Differential Equations with Boundary Value Problems](https://digitalcommons.trinity.edu/mono/9/), William F. Trench
++ [Elementary Differential Equations with Boundary Value Problems](https://digitalcommons.trinity.edu/cgi/viewcontent.cgi?article=1008&context=mono), William F. Trench
 + [Notes on Diffy Qs](https://jirilebl.github.io/diffyqs/diffyqs.pdf), Jiří Lebl
 
 ## Probability and statistics
