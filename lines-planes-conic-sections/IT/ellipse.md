@@ -377,3 +377,16 @@ $$
 $$
 
 La $(35)$ vale anche per $y_0=0.$ In questo caso $x_0=\pm a$ e la $(35)$ si riduce a $x=x_0,$ l'equazione della tangente verticale nel vertice considerato.
+## Summary
+
+[class="entry-summary"]
+- **Definition** An _ellipse_ is the set of points in the plane for which the sum of the distances from two fixed points is constant. These two points are called the _foci_ (plural of _focus_).
+- **Equation** $\displaystyle \frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ (standard form)
+- **Center** $(0,0)$
+- **Foci** $(\pm c,0)$ where $c=\sqrt{a^2-b^2}$ if $a\gt b.$
+- **Foci** $(0,\pm c)$ where $c=\sqrt{b^2-a^2}$ if $a\lt b.$
+- **x-intercepts** $(a,0)$ and $(-a,0)$
+- **y-intercepts** $(0,b)$ and $(0,-b)$
+- **Focal property** For any point $P$ on the ellipse, the sum of its distances from the foci is $2a$ if $a\gt b$ or $2b$ if $b\gt a.$
+- **Special case** If $a=b,$ the ellipse is a circle.
+[/class]
