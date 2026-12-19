@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="181px" height="299px" viewBox="0 0 181 299" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>circle-8</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <g transform="translate(12.500000, 0.000000)" fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <text>
+                    <tspan x="0" y="10">The shorter the arcs, the closer</tspan>
+                </text>
+                <text>
+                    <tspan x="0" y="23">the polygon's perimeter is to</tspan>
+                </text>
+                <text>
+                    <tspan x="0" y="36">the circumference.</tspan>
+                </text>
+            </g>
+            <line x1="34.5" y1="54" x2="34.5" y2="91.5" stroke="#BEB8B7"></line>
+            <g transform="translate(0.000000, 91.500000)">
+                <circle stroke="#BEB8B7" cx="89.5" cy="89.5" r="89.5"></circle>
+                <path d="M66.3357,3.04964 L89.5,89.5 L112.6643,3.04964" stroke="#979797" fill="#E9E3E2" fill-rule="nonzero" stroke-dasharray="4"></path>
+                <polygon stroke="#312F2F" points="66.3357 3.04964 112.6643 3.04964 152.78606 26.21394 175.95036 66.3357 175.95036 112.6643 152.78606 152.78606 112.6643 175.95036 66.3357 175.95036 26.21394 152.78606 3.04964 112.6643 3.04964 66.3357 26.21394 26.21394"></polygon>
+                <line x1="66.3357" y1="3.04964" x2="112.6643" y2="3.04964" stroke="#312F2F" stroke-width="2"></line>
+                <g transform="translate(0.849640, 0.849640)" fill="#312F2F" fill-rule="nonzero">
+                    <circle cx="88.65036" cy="88.65036" r="2.5"></circle>
+                    <circle cx="65.48606" cy="2.2" r="2.2"></circle>
+                    <circle cx="111.81466" cy="2.2" r="2.2"></circle>
+                    <circle cx="151.93642" cy="25.3643" r="2.2"></circle>
+                    <circle cx="175.10072" cy="65.48606" r="2.2"></circle>
+                    <circle cx="175.10072" cy="111.81466" r="2.2"></circle>
+                    <circle cx="151.93642" cy="151.93642" r="2.2"></circle>
+                    <circle cx="111.81466" cy="175.10072" r="2.2"></circle>
+                    <circle cx="65.48606" cy="175.10072" r="2.2"></circle>
+                    <circle cx="25.3643" cy="151.93642" r="2.2"></circle>
+                    <circle cx="2.2" cy="111.81466" r="2.2"></circle>
+                    <circle cx="2.2" cy="65.48606" r="2.2"></circle>
+                    <circle cx="25.3643" cy="25.3643" r="2.2"></circle>
+                </g>
+                <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                    <tspan x="89.5" y="204.5">n = 12</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

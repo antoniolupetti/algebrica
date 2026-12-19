@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="234px" height="274px" viewBox="0 0 234 274" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
+                <tspan x="0" y="11">The segment labeled c is a chord connecting </tspan>
+                <tspan x="0" y="24">two points on the circle. The segment labeled </tspan>
+                <tspan x="0" y="37">d is the diameter, the longest chord of the </tspan>
+                <tspan x="0" y="50">circle, passing through its center.</tspan>
+            </text>
+            <line x1="58.5" y1="59.5" x2="58.5" y2="98.5" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <circle stroke="#312f2f" cx="109" cy="184" r="89.5"></circle>
+            <line x1="31.81851343" y1="138.68699821" x2="177.55029566" y2="126.45778102" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
+            <line x1="27.76737985" y1="221.57008682" x2="190.23262015" y2="146.42991318" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
+            <text x="104" y="126" font-size="14" fill="#312f2f">c</text>
+            <text x="149" y="177" font-size="14" fill="#312f2f">d</text>
+            <circle fill="#312f2f" cx="109" cy="184" r="2.5"></circle>
+            <circle fill="#312f2f" cx="31.81851343" cy="138.68699821" r="2.5"></circle>
+            <circle fill="#312f2f" cx="177.55029566" cy="126.45778102" r="2.5"></circle>
+        </g>
+    </g>
+</svg>
