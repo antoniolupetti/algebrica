@@ -223,3 +223,19 @@ $$(1+m^2)x^2+(2mq+a+bm)x+q^2+bq+c=0 \tag{21}$$
 Each real solution of $(21)$ corresponds to a point of intersection. If the [discriminant](../quadratic-formula/) $\Delta$ is positive, we obtain two distinct real solutions, so the line is a secant. When $\Delta=0,$ the two solutions coincide and the line is tangent to the circle. If $\Delta\lt 0,$ equation $(21)$ has no real solutions and the line lies outside the circle.
 
 If the line is vertical, its equation is $x=k.$ Substituting $k$ for $x$ in $(6)$ gives a [quadratic equation](../quadratic-equations/) in $y,$ to which the same criterion applies.
+
+## Summary
+
+[class="entry-summary"]
+- **Definition** A _circle_ is the set of all points in a plane at a fixed distance $r\gt 0$ from a fixed point $C.$ The point $C$ is the _center_ and the distance $r$ is the _radius_.
+- **Equation** $(x-x_0)^2+(y-y_0)^2=r^2$ (standard form)
+- **Equation** $x^2+y^2+ax+by+c=0$ (general form)
+- **Center** $\displaystyle C=(x_0,y_0)=\left(-\frac{a}{2},-\frac{b}{2}\right)$
+- **Radius** $\displaystyle r=\sqrt{\frac{a^2+b^2}{4}-c}$ where $a^2+b^2\gt 4c$
+- **Diameter** $d=2r$
+- **Circumference** $L=2\pi r=\pi d$
+- **Area of the disk** $A=\pi r^2$
+- **Arc length** $\gamma=r\theta$ where $\theta$ is the central angle in radians
+- **Sector area** $\displaystyle A=\frac{1}{2}r^2\theta$ where $\theta$ is the central angle in radians
+- **Special case** The [unit circle](../unit-circle/) has center $(0,0),$ radius $1$ and equation $x^2+y^2=1.$
+[/class]

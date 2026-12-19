@@ -223,3 +223,19 @@ $$(1+m^2)x^2+(2mq+a+bm)x+q^2+bq+c=0 \tag{21}$$
 A ogni soluzione reale della $(21)$ corrisponde un punto di intersezione. Se il discriminante $\Delta$ è positivo, troviamo due soluzioni reali distinte e la retta è quindi secante. Quando $\Delta=0,$ le due soluzioni coincidono e la retta è tangente alla circonferenza. Se invece $\Delta\lt 0,$ la $(21)$ non ha soluzioni reali e la retta è esterna.
 
 Se la retta è verticale, la sua equazione è $x=k.$ Sostituendo $k$ al posto di $x$ nella $(6)$ otteniamo un'equazione di secondo grado in $y,$ alla quale si applica lo stesso criterio.
+
+## Riepilogo
+
+[class="entry-summary"]
+- **Definizione** Una _circonferenza_ è l'insieme dei punti del piano che si trovano a una distanza costante $r\gt 0$ da un punto fisso $C.$ Il punto $C$ è il _centro_ e la distanza $r$ è il _raggio_.
+- **Equazione** $(x-x_0)^2+(y-y_0)^2=r^2$ (forma canonica)
+- **Equazione** $x^2+y^2+ax+by+c=0$ (forma generale)
+- **Centro** $\displaystyle C=(x_0,y_0)=\left(-\frac{a}{2},-\frac{b}{2}\right)$
+- **Raggio** $\displaystyle r=\sqrt{\frac{a^2+b^2}{4}-c}$ con $a^2+b^2\gt 4c$
+- **Diametro** $d=2r$
+- **Lunghezza della circonferenza** $L=2\pi r=\pi d$
+- **Area del cerchio** $A=\pi r^2$
+- **Lunghezza dell'arco** $\gamma=r\theta$ dove $\theta$ è l'angolo al centro espresso in radianti
+- **Area del settore** $\displaystyle A=\frac{1}{2}r^2\theta$ dove $\theta$ è l'angolo al centro espresso in radianti
+- **Caso particolare** La circonferenza goniometrica ha centro $(0,0),$ raggio $1$ ed equazione $x^2+y^2=1.$
+[/class]
