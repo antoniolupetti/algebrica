@@ -92,7 +92,7 @@ P\left(\frac{\pi}{3}\right)
 \end{align}
 $$
 
-The coordinates in $(6)$ satisfy the [equation of the circle](../circumference/), since the sum of their squares is $1/4+3/4=1.$
+The coordinates in $(6)$ satisfy the [equation of the circle](../circle/), since the sum of their squares is $1/4+3/4=1.$
 
 In the parametrization $(5),$ adding an integer number of full turns to $\theta$ returns the point to the same position. The following equality therefore holds for every $\theta\in\mathbb{R}$ and every $k\in\mathbb{Z}$:
 
