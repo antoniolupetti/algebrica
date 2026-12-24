@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="234px" height="302px" viewBox="206 -3 234 302" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <line x1="276" y1="48.5" x2="276" y2="96.5" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
+                <tspan x="237" y="11">A plane intersects one nappe of a </tspan>
+                <tspan x="237" y="24">double cone at an angle to the </tspan>
+                <tspan x="237" y="37">cone axis, producing an ellipse.</tspan>
+            </text>
+            <ellipse stroke="#BEB8B7" cx="301.5" cy="123" rx="68" ry="16.5"></ellipse>
+            <path d="M233.5,247 C233.5,256.388841 264.168495,264 302,264 C339.831505,264 370.5,256.388841 370.5,247" stroke="#BEB8B7"></path>
+            <path d="M370.5,247 C370.5,244.337677 368.034018,241.818293 363.637992,239.574856 C352.531171,233.906677 329.10391,230 302,230 C278.495786,230 254.901952,232.832023 245.419033,237.414704 C238,241 233.5,243.444322 233.5,247" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <line x1="237.5" y1="128.5" x2="369.15" y2="243.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <line x1="234.23" y1="128.5" x2="365.5" y2="244.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" transform="translate(299.865000, 186.500000) scale(-1, 1) translate(-299.865000, -186.500000) "></line>
+            <path d="M359,192 L387,208 L211,233 L231,210 L280.791533,202.998066 L274,209 L273.484732,209.516823 C272.91751,209.904647 272.535069,210.281632 272.359763,210.640591 L272,211 L272.259313,210.953089 C272.247604,211.032501 272.247043,211.110862 272.257896,211.188087 C272.60378,213.649182 284.411486,214.024236 298.631145,212.025793 C312.850804,210.02735 324.09772,206.412181 323.751836,203.951086 C323.645445,203.19408 322.45464,202.634437 320.442783,202.280521 L322,202 L318,198 L359,192 Z" fill="#E9E3E2"></path>
+            <path d="M272.318005,207.54769 C272.318005,210.032971 283.958602,212.04769 298.318005,212.04769 C312.677409,212.04769 324.318005,210.032971 324.318005,207.54769" stroke="#312f2f" transform="translate(298.318005, 209.797690) rotate(-8.000000) translate(-298.318005, -209.797690) "></path>
+            <path d="M323.691726,207.591483 C323.691726,205.106202 312.05113,203.091483 297.691726,203.091483 C283.332323,203.091483 271.691726,205.106202 271.691726,207.591483" stroke="#312f2f" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4" transform="translate(297.691726, 205.341483) rotate(-8.000000) translate(-297.691726, -205.341483) "></path>
+        </g>
+    </g>
+</svg>
