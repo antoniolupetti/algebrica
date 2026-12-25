@@ -41,12 +41,12 @@ A suitable choice of axes can simplify $(1).$ For a circle, an ellipse, or a hyp
 
 [class="table-1"]
 
-| Conic         | Standard equation                                |
-| ------------- | ------------------------------------------------ |
-| Circle        | $x^2+y^2=r^2$                                    |
-| Ellipse       | $\displaystyle\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ |
-| Parabola      | $x^2=4py$                                        |
-| Hyperbola      | $\displaystyle\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$ |
+|           |                                                  |
+| --------- | ------------------------------------------------ |
+| Circle    | $x^2+y^2=r^2$                                    |
+| Ellipse   | $\displaystyle\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ |
+| Parabola  | $x^2=4py$                                        |
+| Hyperbola | $\displaystyle\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$ |
 
 [/class]
 
@@ -136,11 +136,11 @@ If $0\lt e\lt 1,$ dividing both sides of $(8)$ by the expression on the right gi
 
 [class="table-1"]
 
-| Eccentricity  | Conic         |
-| ------------- | ------------- |
-| $e=0$         | Circle        |
-| $0\lt e\lt 1$ | Ellipse       |
-| $e=1$         | Parabola      |
-| $e\gt 1$      | Hyperbola      |
+|               |           |
+| ------------- | --------- |
+| $e=0$         | Circle    |
+| $0\lt e\lt 1$ | Ellipse   |
+| $e=1$         | Parabola  |
+| $e\gt 1$      | Hyperbola |
 
 [/class]

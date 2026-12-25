@@ -255,7 +255,7 @@ $$e = \frac{c}{a} = \frac{\sqrt{a^2 - b^2}}{a} \tag{22}$$
 
 ![IMG. 5](svg/ellipse-3.svg)
 
-The closer $e$ is to $0,$ the more closely the ellipse resembles a [circle](../circumference/). As $e$ approaches $1,$ the ellipse becomes more elongated.
+The closer $e$ is to $0,$ the more closely the ellipse resembles a [circle](../circle/). As $e$ approaches $1,$ the ellipse becomes more elongated.
 
 ## Area and perimeter
 
@@ -288,7 +288,7 @@ When $a=b,$ however, $(25)$ gives the exact value $2\pi a.$
 
 ## Parametric and polar equations
 
-In addition to the representation in $(2),$ an ellipse admits both a parametric representation and a representation in [polar coordinates](../polar-coordinates/). To derive the parametric equations of the ellipse in $(2),$ we choose the following point on a [circle](../circumference/) with center $O=(0,0)$ and radius $a$:
+In addition to the representation in $(2),$ an ellipse admits both a parametric representation and a representation in [polar coordinates](../polar-coordinates/). To derive the parametric equations of the ellipse in $(2),$ we choose the following point on a [circle](../circle/) with center $O=(0,0)$ and radius $a$:
 
 $$Q=(a\cos t,a\sin t) \tag{26}$$
 
