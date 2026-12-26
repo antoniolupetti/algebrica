@@ -127,7 +127,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [The Elements of Statistical Learning](https://hastie.su.domains/Papers/ESLII.pdf), Trevor Hastie, Robert Tibshirani, Jerome Friedman
 + [High-Dimensional Probability: An Introduction with Applications in Data Science](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf), Roman Vershynin
 + [Introduction to Probability](https://math.dartmouth.edu/~prob/prob/prob.pdf), Charles M. Grinstead, J. Laurie Snell
-+ [Introduction to Probability](http://probabilitybook.net), Joseph K. Blitzstein, Jessica Hwang
++ [Introduction to Probability](http://probabilitybook.net), Joseph K. Blitzstein, Jessica Hwang ([PDF](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/edit))
 + [Introduction to Probability](https://vfu.bg/en/e-Learning/Math--Bertsekas_Tsitsiklis_Introduction_to_probability.pdf), Dimitri P. Bertsekas, John N. Tsitsiklis
 + [An Introduction to Statistical Learning](https://www.statlearning.com/s/ISLR-Seventh-Printing.pdf), Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
 + [Lecture Notes on Probability, Statistics and Linear Algebra](https://people.math.harvard.edu/~knill/teaching/math19b_2011/handouts/chapters1-19.pdf), C. H. Taubes
@@ -161,6 +161,7 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Lectures on Classical Dynamics](https://www.damtp.cam.ac.uk/user/tong/dynamics/clas.pdf), David Tong
 + [Mathematical Methods for Physics](https://web.archive.org/web/20160807113844id_/http://www.theory.physics.manchester.ac.uk/~godfrey/lecture/PHYS30672/Notes.pdf), Niels Walet
 + [Mathematics for Physics](https://people.physics.illinois.edu/stone/bookmaster.pdf), Michael Stone, Paul Goldbart
++ [Quantum Mechanics Done Right: The Shortest Path from Novice to Researcher](https://link.springer.com/book/10.1007/978-3-031-87845-9), James K. Freericks
 
 ## Foundations and general references
 
@@ -195,10 +196,12 @@ The bibliography below is my attempt to reconstruct the books, lecture notes, an
 + [Introduction to Algorithms](https://www.cs.mcgill.ca/~akroit/math/compsci/Cormen%20Introduction%20to%20Algorithms.pdf), Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein
 + [Mathematical Methods for Computer Vision, Robotics, and Graphics](https://graphics.stanford.edu/courses/cs205a-13-fall/assets/notes/cs205a_notes.pdf), Justin Solomon
 + [Mathematics for Computer Science](https://people.csail.mit.edu/meyer/mcs.pdf), Eric Lehman, F. Thomson Leighton, Albert R. Meyer
++ [Mathematics of Public Key Cryptography](https://www.math.auckland.ac.nz/~sgal018/crypto-book/main.pdf), Steven Galbraith
 + [Open Data Structures](https://opendatastructures.org/ods-python.pdf), Pat Morin
 + [Scientific Computing](https://www.math.hkust.edu.hk/~machas/scientific-computing.pdf), Jeffrey R. Chasnov
 + [A Spiral Workbook for Discrete Mathematics](https://milneopentextbooks.org/a-spiral-workbook-for-discrete-mathematics/), Harris Kwong
 + [Start Doing Graph Theory](https://vertex.degree/pdf/book.pdf), Mikhail Lavrov
++ [The Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), John Watrous
 
 ## Machine learning and artificial intelligence
 
