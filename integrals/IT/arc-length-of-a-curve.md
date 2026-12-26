@@ -110,7 +110,7 @@ Si ha quindi che $x'(t) = 1$ e $y'(t) = f'(t).$ Sostituendo queste espressioni n
 
 - - -
 
-Facciamo un ulteriore esempio, andando a calcolare la lunghezza di una [circonferenza](../circumference/) di raggio $r$ e centro nell'origine, usando stavolta la rappresentazione parametrica:
+Facciamo un ulteriore esempio, andando a calcolare la lunghezza di una [circonferenza](../circle/) di raggio $r$ e centro nell'origine, usando stavolta la rappresentazione parametrica:
 
 $$\begin{cases} x(t) = r\cos t \\[6pt] y(t) = r\sin t \end{cases} \quad t \in [0, 2\pi]$$
 

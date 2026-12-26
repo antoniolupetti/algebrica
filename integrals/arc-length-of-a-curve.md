@@ -110,7 +110,7 @@ We therefore have $x'(t) = 1$ and $y'(t) = f'(t).$ Substituting these expression
 
 - - -
 
-As another example, we calculate the length of a [circle](../circumference/) of radius $r$ centered at the origin, this time using the parametric representation:
+As another example, we calculate the length of a [circle](../circle/) of radius $r$ centered at the origin, this time using the parametric representation:
 
 $$\begin{cases} x(t) = r\cos t \\[6pt] y(t) = r\sin t \end{cases} \quad t \in [0, 2\pi]$$
 
