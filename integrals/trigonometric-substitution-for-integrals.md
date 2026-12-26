@@ -54,7 +54,7 @@ $$
 \end{align}
 $$
 
-In terms of this variable, we can then use the substitution $u = \tan\theta.$ The substitutions chosen for $(1),$ $(2)$ and $(3)$ also have a geometric interpretation. If $y$ denotes the value of the radical, squaring gives the equations of three [conics](../introduction-to-conics/), one [circle](../circumference/) and two hyperbolas:
+In terms of this variable, we can then use the substitution $u = \tan\theta.$ The substitutions chosen for $(1),$ $(2)$ and $(3)$ also have a geometric interpretation. If $y$ denotes the value of the radical, squaring gives the equations of three [conics](../introduction-to-conics/), one [circle](../circle/) and two hyperbolas:
 
 $$
 \begin{align}

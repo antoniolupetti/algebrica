@@ -217,7 +217,7 @@ $$
 
 We therefore need to study matrix algebra and [Gaussian elimination](../gaussian-elimination/), which allows us to solve systems through row operations. For square matrices, calculating the [determinant](../determinant/) is also useful because, if $\det A\neq 0,$ the matrix is [invertible](../inverse-matrix/) and the system has a unique solution. Otherwise, the system may have no solutions or infinitely many. Solving systems is perhaps the most demanding topic covered so far and requires plenty of practice to understand the methods and learn to apply them confidently.
 
-After this overview, we can return to conic sections, already introduced through the parabola when studying quadratic equations. Conic sections are curves obtained by intersecting a plane with a circular cone, whose nondegenerate cases are the [circle](../circumference/), [ellipse](../ellipse/), parabola and [hyperbola](../hyperbola/). In the Cartesian plane, their general equation is:
+After this overview, we can return to conic sections, already introduced through the parabola when studying quadratic equations. Conic sections are curves obtained by intersecting a plane with a circular cone, whose nondegenerate cases are the [circle](../circle/), [ellipse](../ellipse/), parabola and [hyperbola](../hyperbola/). In the Cartesian plane, their general equation is:
 
 $$
 Ax^2+Bxy+Cy^2+Dx+Ey+F=0

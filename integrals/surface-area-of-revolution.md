@@ -20,7 +20,7 @@ For this, we shall start from a right circular cone (that is, a cone whose axis 
 
 $$\ell = \sqrt{h^2 + r^2} \tag{1}$$
 
-This expression should be very familiar to you, where $h$ is the height and $r$ is the radius of the base of the cone. It is nothing other than the [Pythagorean theorem](../pythagorean-theorem/) applied to the cone, where the slant height is the hypotenuse of the right triangle and $h$ and $r$ are its legs. A cone such as the one just described unrolls in the plane into a [circular sector](../circumference/) of radius $\ell$ whose arc has length $2\pi r,$ equal to the circumference of the base. Since the area of a circular sector is half the product of the radius and the length of the arc, the lateral area of the cone can be written as:
+This expression should be very familiar to you, where $h$ is the height and $r$ is the radius of the base of the cone. It is nothing other than the [Pythagorean theorem](../pythagorean-theorem/) applied to the cone, where the slant height is the hypotenuse of the right triangle and $h$ and $r$ are its legs. A cone such as the one just described unrolls in the plane into a [circular sector](../circle/) of radius $\ell$ whose arc has length $2\pi r,$ equal to the circumference of the base. Since the area of a circular sector is half the product of the radius and the length of the arc, the lateral area of the cone can be written as:
 
 $$S=\pi r\ell \tag{2}$$
 

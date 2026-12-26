@@ -11,7 +11,7 @@ tags:
 ---
 ## Solidi generati da una rotazione
 
-Il metodo dei dischi serve a calcolare il volume dei cosiddetti solidi di rotazione, caratterizzati da una regione piana che ruota attorno a una retta fissa. Durante la rotazione ogni punto della regione descrive una [circonferenza](../circumference/) il cui piano è perpendicolare all'asse di rotazione e l'unione di tutte le circonferenze genera il solido.
+Il metodo dei dischi serve a calcolare il volume dei cosiddetti solidi di rotazione, caratterizzati da una regione piana che ruota attorno a una retta fissa. Durante la rotazione ogni punto della regione descrive una [circonferenza](../circle/) il cui piano è perpendicolare all'asse di rotazione e l'unione di tutte le circonferenze genera il solido.
 
 Consideriamo $f$ una funzione [continua](../continuous-functions/) su $[a, b]$ con $f(x) \geq 0,$ e sia $R$ la regione delimitata superiormente dal grafico $y = f(x),$ inferiormente dall'asse delle $x$ e lateralmente dalle rette $x = a$ e $x = b.$ Nel caso in questione l'asse delle $x$ rappresenta l'asse di rotazione.
 
