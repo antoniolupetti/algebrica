@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="315px" height="302px" viewBox="0 0 315 302" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 6</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="80.5" y="10">For a parabola, the distances r and δ are equal.</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="80.5" y="24">The eccentricity is therefore e = 1.</tspan>
+            </text>
+            <line x1="123.5" y1="34" x2="123.5" y2="85" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <line x1="0" y1="189.5" x2="303" y2="189.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="295 185 303 189.5 295 194"></polyline>
+            <line x1="110.5" y1="301" x2="110.5" y2="77" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="106 85 110.5 77 115 85"></polyline>
+            <line x1="70.5" y1="79.5" x2="70.5" y2="299.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></line>
+            <polyline stroke="#636060" stroke-linecap="round" stroke-linejoin="round" points="70.5 109.5 170.5 109.5 110.5 189.5"></polyline>
+            <path d="M225.7,85.5 C45.4333333,154.833333 45.4333333,224.166667 225.7,293.5" stroke="#312F2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="295" y="206">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="95" y="84">y</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="55" y="84">d</tspan>
+            </text>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="70.5" cy="109.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="170.5" cy="109.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="110.5" cy="189.5" r="2.5"></circle>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="55" y="113">H</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="179" y="120">P</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="118" y="204">F</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="120.5" y="102">δ</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="148" y="157">r</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

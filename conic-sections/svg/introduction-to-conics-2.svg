@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="340" viewBox="0 0 380 340">
+  <title>Parabola con asse di simmetria y′ e vertice nell'origine</title>
+  <desc>Gli assi x′ e y′ sono ruotati di 30° in senso antiorario. P e Q hanno la stessa ordinata nel riferimento ruotato.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#BEB8B7">
+      <path d="M14 250H362m-6 -3 6 3-6 3 M228 323V14m-3 6 3-6 3 6"/>
+      <path d="M278 250A50 50 0 0 0 271.301 225"/>
+    </g>
+    <g transform="translate(228 250) rotate(-30)">
+      <path stroke="#636060" d="M-146 0H147m-6 -3 6 3-6 3 M0 79V-264m-3 6 3-6 3 6"/>
+      <path stroke="#BEB8B7" stroke-dasharray="4 4" d="M-94 0V-94H94V0"/>
+      <path stroke="#312f2f" stroke-width="2" d="M-131.6 -184.24Q0 184.24 131.6 -184.24"/>
+      <g fill="#312f2f">
+        <circle cx="94" cy="-94" r="3"/>
+        <circle cx="-94" cy="-94" r="3"/>
+        <circle r="3"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#636060" font-size="13">
+    <text x="365" y="254">x</text>
+    <text x="213" y="17">y</text>
+    <text x="358" y="175">x′</text>
+    <text x="79" y="21">y′</text>
+    <text x="284" y="237">30°</text>
+  </g>
+  <g fill="#312f2f" font-size="13">
+    <text x="212" y="279">O</text>
+    <text x="271" y="121">P</text>
+    <text x="82" y="231">Q</text>
+  </g>
+</svg>

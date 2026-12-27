@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="339px" height="328px" viewBox="0 0 339 328" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 25</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="50" y="10">With the major axis fixed, the foci move closer to O</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="50" y="24">as eccentricity decreases. When they meet at O,</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="50" y="38">the ellipse becomes a circle.</tspan>
+            </text>
+            <line x1="138.5" y1="55.5" x2="138.5" y2="97.5" stroke="#BEB8B7"></line>
+            <path d="M218,327.5 C284.27417,327.5 338,273.77417 338,207.5 C338,141.22583 284.27417,87.5 218,87.5 C151.72583,87.5 98,141.22583 98,207.5 C98,273.77417 151.72583,327.5 218,327.5 Z" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <line x1="18.5" y1="87.5" x2="18.5" y2="327.5" stroke="#BEB8B7"></line>
+            <polyline stroke="#312F2F" stroke-linecap="round" stroke-linejoin="round" points="18 130.5 289.5 130.5 146.5 207.5"></polyline>
+            <path d="M218,303.5 C284.27417,303.5 338,260.519336 338,207.5 C338,154.480664 284.27417,111.5 218,111.5 C151.72583,111.5 98,154.480664 98,207.5 C98,260.519336 151.72583,303.5 218,303.5 Z" stroke="#BEB8B7" stroke-dasharray="4"></path>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="18" cy="130.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="289.665455" cy="130.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="146" cy="207.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="290" cy="207.5" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="218" cy="207.5" r="2.5"></circle>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="26" y="96">d</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="0" y="134.5">H</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="301" y="115.5">P</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="146" y="224.5">F</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="218" y="224.5">O</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="290" y="224.5">F′</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="218" y="292.5">e = 0.6</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="218" y="319.5">e = 0</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

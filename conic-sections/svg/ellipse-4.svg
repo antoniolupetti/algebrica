@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="308px" height="220px" viewBox="0 0 308 220" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 23</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <line x1="208.5" y1="41.5" x2="208.5" y2="94.5" stroke="#BEB8B7"></line>
+            <line x1="0" y1="122.5" x2="304" y2="122.5" stroke="#BEB8B7"></line>
+            <polyline stroke="#BEB8B7" points="296 118 304 122.5 296 127"></polyline>
+            <line x1="152.5" y1="219.5" x2="152.5" y2="4.5" stroke="#BEB8B7"></line>
+            <polyline stroke="#BEB8B7" points="147.5 12.5 152 4.5 156.5 12.5"></polyline>
+            <ellipse stroke="#312f2f" cx="152" cy="122.5" rx="116" ry="57"></ellipse>
+            <path d="M152.5,65.5 L152.5,122.5 L268.5,122.5" stroke="#312f2f" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="152.5" cy="123" r="3"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="268" cy="122.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="152.5" cy="65" r="3"></circle>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="134" y="12">y</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="297" y="140">x</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="140" y="139">O</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="205" y="115">a</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="141" y="98">b</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="174" y="10">The semi-major axis has </tspan>
+                <tspan x="174" y="23">length a and the semi-</tspan>
+                <tspan x="174" y="36">minor axis has length b.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
