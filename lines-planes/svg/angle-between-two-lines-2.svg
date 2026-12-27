@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="318px" height="241px" viewBox="0 0 318 241" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 25</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <path d="M94.882134,50.6769926 L94.9357878,50.7548694 L99.4357878,58.7548694 C99.5711697,58.9955483 99.4858096,59.3004059 99.2451306,59.4357878 C99.0311938,59.5561272 98.7665479,59.5020533 98.6152959,59.3195146 L98.5642122,59.2451306 L95,52.908 L95,238.5 C95,238.776142 94.7761424,239 94.5,239 C94.2545401,239 94.0503916,238.823125 94.0080557,238.589876 L94,238.5 L94,52.908 L90.4357878,59.2451306 C90.3154483,59.4590675 90.0612021,59.5502832 89.8371522,59.4728292 L89.7548694,59.4357878 C89.5409325,59.3154483 89.4497168,59.0612021 89.5271708,58.8371522 L89.5642122,58.7548694 L94.0642122,50.7548694 C94.2394349,50.4433624 94.6651608,50.4174034 94.882134,50.6769926 Z" fill="#979797" fill-rule="nonzero"></path>
+            <path d="M295.662848,209.527171 L295.745131,209.564212 L303.745131,214.064212 C304.056638,214.239435 304.082597,214.665161 303.823007,214.882134 L303.745131,214.935788 L295.745131,219.435788 C295.504452,219.57117 295.199594,219.48581 295.064212,219.245131 C294.943873,219.031194 294.997947,218.766548 295.180485,218.615296 L295.254869,218.564212 L301.591,214.999 L295.5,215 L0.5,215 C0.223857625,215 0,214.776142 0,214.5 C0,214.25454 0.176875161,214.050392 0.410124368,214.008056 L0.5,214 L295.5,214 L301.591,213.999 L295.254869,210.435788 C295.040933,210.315448 294.949717,210.061202 295.027171,209.837152 L295.064212,209.754869 C295.184552,209.540933 295.438798,209.449717 295.662848,209.527171 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="297" y="236">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="73" y="61">y</tspan>
+            </text>
+            <path d="M113.085,214.5 C113.085,206.04097 110.802074,197.738727 106.477,190.469" stroke="#BEB8B7" stroke-linecap="round" stroke-dasharray="4"></path>
+            <path d="M290.5,214.5 C290.5,201.587088 282.237097,190.122922 269.986833,186.039501 C257.736569,181.95608 244.247747,186.16967 236.5,196.5" stroke="#BEB8B7" stroke-linecap="round" stroke-dasharray="4"></path>
+            <path d="M201.142,134.15 C195.854271,125.261864 186.482393,119.596023 176.155039,119.043941 C165.827684,118.491858 155.905173,123.126254 149.7,131.4" stroke="#BEB8B7" stroke-linecap="round" stroke-dasharray="4"></path>
+            <path d="M199.3,168.6 C206.837257,158.550544 207.564682,144.945877 201.142,134.15" stroke="#BEB8B7" stroke-linecap="round" stroke-dasharray="4"></path>
+            <line x1="24" y1="239.538" x2="300.5" y2="75.038" stroke="#312f2f" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="64.5" y1="67.5" x2="293.5" y2="239.25" stroke="#312f2f" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="175.5" y1="37" x2="175.5" y2="93" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <text fill="#636060" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="119" y="206">θ₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="272" y="174">θ₂</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="170" y="111">φ</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="213" y="155">θ</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="117" y="10">The difference φ = θ₂ − θ₁ is obtuse.</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="117" y="24">The angle between the lines is θ = π − φ.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="325px" height="267px" viewBox="0 0 325 267" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 26</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="59" y="10">The components of the vector from P to Q</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="59" y="24">are the differences x₂ − x₁ and y₂ − y₁.</tspan>
+            </text>
+            <line x1="104.5" y1="39" x2="104.5" y2="95" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <path d="M41.5,106.5 L240.5,106.5 L240.5,234.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <path d="M41.5,187.5 L105.5,187.5 L105.5,234.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <polyline stroke="#636060" stroke-linecap="round" stroke-linejoin="round" points="105.5 187.5 240.5 187.5 240.5 106.5"></polyline>
+            <polyline stroke="#636060" stroke-linecap="round" stroke-linejoin="round" points="232 183 240 187 232 191"></polyline>
+            <polyline stroke="#636060" stroke-linecap="round" stroke-linejoin="round" points="236 114 240 106 244 114"></polyline>
+            <line x1="11" y1="243.4" x2="296" y2="72.4" stroke="#312f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></line>
+            <path d="M231.755211,109.930451 C232.495726,109.909688 232.987121,110.665932 232.703375,111.322481 L232.652055,111.42519 L225.834986,123.387217 C225.561532,123.867051 224.95087,124.034356 224.471036,123.760902 C224.025475,123.50698 223.849392,122.962303 224.045453,122.501605 L224.097351,122.396952 L229.024,113.751 L222.027773,117.949526 L104.52698,188.450002 C104.0534,188.73415 103.43914,188.580585 103.154992,188.107005 C102.89114,187.667252 103.004704,187.106198 103.401448,186.800786 L103.497989,186.735016 L220.998782,116.234541 L227.995,112.036 L218.048502,112.315537 C217.535868,112.32991 217.102543,111.955867 217.030862,111.460343 L217.020868,111.343956 C217.006495,110.831322 217.380538,110.397997 217.876062,110.326316 L217.992449,110.316322 L231.755211,109.930451 Z" fill="#312f2f" fill-rule="nonzero"></path>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="105" cy="187" r="3"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="240" cy="106" r="3"></circle>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="315" y="253">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="26" y="78">y</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="105" y="252">x₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="240" y="252">x₂</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="25" y="191">y₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="25" y="110">y₂</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="152" y="205">x₂ − x₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="255" y="151">y₂ − y₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="97" y="177">P</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="232" y="94">Q</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <tspan x="301" y="85">r</tspan>
+            </text>
+            <path d="M316.162848,227.527171 L316.245131,227.564212 L324.245131,232.064212 C324.556638,232.239435 324.582597,232.665161 324.323007,232.882134 L324.245131,232.935788 L316.245131,237.435788 C316.004452,237.57117 315.699594,237.48581 315.564212,237.245131 C315.443873,237.031194 315.497947,236.766548 315.680485,236.615296 L315.754869,236.564212 L322.091,233 L0.5,233 C0.223857625,233 0,232.776142 0,232.5 C0,232.25454 0.176875161,232.050392 0.410124368,232.008056 L0.5,232 L322.091,232 L315.754869,228.435788 C315.540933,228.315448 315.449717,228.061202 315.527171,227.837152 L315.564212,227.754869 C315.684552,227.540933 315.938798,227.449717 316.162848,227.527171 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
+            <path d="M41.5,65.9801356 L41.9357878,66.7548694 L46.4357878,74.7548694 L46.6809184,75.1906571 L45.8093429,75.6809184 L45.5642122,75.2451306 L42,68.908 L42,267 L41,267 L41,68.908 L37.4357878,75.2451306 L37.1906571,75.6809184 L36.3190816,75.1906571 L36.5642122,74.7548694 L41.0642122,66.7548694 L41.5,65.9801356 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>
