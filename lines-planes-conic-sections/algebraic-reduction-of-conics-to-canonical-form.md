@@ -68,10 +68,7 @@ $$\tag{5}
 \begin{align}
 \mathbf{v}^{\mathrm{T}}A_0\mathbf{v} &= \begin{pmatrix}x'&y'\end{pmatrix}
 \begin{pmatrix}\lambda_1&0\\[6pt]0&\lambda_2\end{pmatrix}
-\begin{pmatrix}x'\\[6pt]y'\end{pmatrix} \\[6pt]
-&= \begin{pmatrix}x'&y'\end{pmatrix}
-\begin{pmatrix}\lambda_1x'\\[6pt]\lambda_2y'\end{pmatrix} \\[6pt]
-&= \lambda_1x'^2+\lambda_2y'^2
+\begin{pmatrix}x'\\[6pt]y'\end{pmatrix} = \lambda_1x'^2+\lambda_2y'^2
 \end{align}
 $$
 
@@ -274,9 +271,7 @@ If $-2e/\lambda\lt0,$ we reverse the directions of both axes so that the parabol
 
 $$
 \begin{align}
-X^2 &= 4pY \\[6pt]
-p &= \frac{\lvert e\rvert}{2\lvert\lambda\rvert} \\[6pt]
-  &= \frac{1}{2}\sqrt{-\frac{\det A}{\mathrm{tr}(A_0)^3}}
+X^2 &= 4pY  \quad \quad p = \frac{\lvert e\rvert}{2\lvert\lambda\rvert} = \frac{1}{2}\sqrt{-\frac{\det A}{\mathrm{tr}(A_0)^3}}
 \end{align}
 $$
 

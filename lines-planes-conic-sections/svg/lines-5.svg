@@ -1,96 +1,96 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="323px" height="270px" viewBox="0 0 323 270" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <title>Group 23</title>
-    <g id="NEW---Lines,-Planes,-Conic-Section" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="Group-23" transform="translate(1.000000, 0.000000)">
-            <text id="The-distance-between-P-and-Q" fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="117" y="11">The distance between P and Q</tspan>
             </text>
-            <text id="is-the-length-of-the-hypotenuse" fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="117" y="24">is the length of the hypotenuse</tspan>
             </text>
-            <text id="of-the-right-triangle-PRQ." fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="117" y="37">of the right triangle PRQ.</tspan>
             </text>
-            <line x1="174.5" y1="50.5" x2="174.5" y2="107.5" id="Path" stroke="#BEB8B7" fill="#000000" fill-rule="nonzero" stroke-linecap="round"></line>
-            <line x1="0" y1="242.5" x2="321.5" y2="242.5" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round"></line>
-            <polyline id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round" points="313.5 238 321.5 242.5 313.5 247"></polyline>
-            <line x1="99.5" y1="269" x2="99.5" y2="65.5" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round"></line>
-            <polyline id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round" points="95 73.5 99.5 65.5 104 73.5"></polyline>
-            <text id="x" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="14" font-weight="normal">
+            <line x1="174.5" y1="50.5" x2="174.5" y2="107.5" stroke="#BEB8B7" fill="#312f2f" fill-rule="nonzero" stroke-linecap="round"></line>
+            <line x1="0" y1="242.5" x2="321.5" y2="242.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="313.5 238 321.5 242.5 313.5 247"></polyline>
+            <line x1="99.5" y1="269" x2="99.5" y2="65.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" points="95 73.5 99.5 65.5 104 73.5"></polyline>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
                 <tspan x="315" y="264">x</tspan>
             </text>
-            <text id="y" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="14" font-weight="normal">
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
                 <tspan x="81" y="74">y</tspan>
             </text>
-            <line x1="23.5" y1="242.5" x2="23.5" y2="180.5" id="Path" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
-            <line x1="265.5" y1="180.5" x2="265.5" y2="242.5" id="Path" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
-            <path d="M23.5,180.5 L265.5,180.5 L265.5,88.5" id="Path" stroke="#636363" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
-            <line x1="23.5" y1="180.5" x2="265.5" y2="88.5" id="Path" stroke="#333333" stroke-width="2"></line>
-            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="23.5" cy="180.5" r="2.5"></circle>
-            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="265.5" cy="88.5" r="2.5"></circle>
-            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="265.5" cy="180.5" r="2.5"></circle>
-            <text id="P" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <line x1="23.5" y1="242.5" x2="23.5" y2="180.5" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
+            <line x1="265.5" y1="180.5" x2="265.5" y2="242.5" stroke="#979797" stroke-linecap="round" stroke-dasharray="4"></line>
+            <path d="M23.5,180.5 L265.5,180.5 L265.5,88.5" stroke="#636060" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <line x1="23.5" y1="180.5" x2="265.5" y2="88.5" stroke="#312f2f" stroke-width="2"></line>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="23.5" cy="180.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="265.5" cy="88.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="265.5" cy="180.5" r="2.5"></circle>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="9" y="175">P</tspan>
             </text>
-            <text id="Q" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="273" y="84">Q</tspan>
             </text>
-            <text id="R" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="273" y="192">R</tspan>
             </text>
-            <text id="x" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="166" y="197">x</tspan>
             </text>
-            <text id="Q" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="172" y="200">Q</tspan>
             </text>
-            <text id="−" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="181" y="197">−</tspan>
             </text>
-            <text id="x" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="190" y="197">x</tspan>
             </text>
-            <text id="P" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="196" y="200">P</tspan>
             </text>
-            <text id="y" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="275" y="137">y</tspan>
             </text>
-            <text id="Q" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="281" y="140">Q</tspan>
             </text>
-            <text id="−" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="290" y="137">−</tspan>
             </text>
-            <text id="y" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="299" y="137">y</tspan>
             </text>
-            <text id="P" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="305" y="140">P</tspan>
             </text>
-            <text id="x" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="18" y="259">x</tspan>
             </text>
-            <text id="P" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="24" y="262">P</tspan>
             </text>
-            <text id="x" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="260" y="259">x</tspan>
             </text>
-            <text id="Q" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="266" y="262">Q</tspan>
             </text>
-            <text id="y" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="80" y="172">y</tspan>
             </text>
-            <text id="P" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="86" y="175">P</tspan>
             </text>
-            <text id="y" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="80" y="91">y</tspan>
             </text>
-            <text id="Q" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="8" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="8" font-weight="normal">
                 <tspan x="86" y="94">Q</tspan>
             </text>
         </g>

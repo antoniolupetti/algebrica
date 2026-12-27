@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="324px" height="285px" viewBox="0 0 324 285" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <title>Group 24</title>
-    <g id="NEW---Lines,-Planes,-Conic-Section" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="Group-24" transform="translate(1.000000, 0.000000)">
-            <text id="The-x-intercept-p-is-the-x-coordinate" fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="22" y="11">The x-intercept p is the x-coordinate</tspan>
             </text>
-            <text id="of-P.-The-y-intercept-q-is-the" fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="22" y="24">of P. The y-intercept q is the</tspan>
             </text>
-            <text id="y-coordinate-of-Q." fill="#636060" fill-rule="nonzero" font-family="Geist-Regular, Geist" font-size="11" font-weight="normal">
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="22" y="37">y-coordinate of Q.</tspan>
             </text>
-            <line x1="59.5" y1="48.5" x2="59.5" y2="103.5" id="Path" stroke="#BEB8B7"></line>
-            <line x1="0" y1="257.5" x2="321.5" y2="257.5" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round"></line>
-            <polyline id="Path" stroke="#BABABA" points="313.5 253 321.5 257.5 313.5 262"></polyline>
-            <line x1="99.5" y1="284" x2="99.5" y2="80.5" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round"></line>
-            <polyline id="Path" stroke="#BABABA" points="95 88.5 99.5 80.5 104 88.5"></polyline>
-            <line x1="19.5" y1="89.5" x2="293.5" y2="281.3" id="Path" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
-            <text id="x" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="14" font-weight="normal">
+            <line x1="59.5" y1="48.5" x2="59.5" y2="103.5" stroke="#BEB8B7"></line>
+            <line x1="0" y1="257.5" x2="321.5" y2="257.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" points="313.5 253 321.5 257.5 313.5 262"></polyline>
+            <line x1="99.5" y1="284" x2="99.5" y2="80.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline stroke="#BEB8B7" points="95 88.5 99.5 80.5 104 88.5"></polyline>
+            <line x1="19.5" y1="89.5" x2="293.5" y2="281.3" stroke="#312f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
                 <tspan x="315" y="279">x</tspan>
             </text>
-            <text id="y" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="14" font-weight="normal">
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
                 <tspan x="81" y="89">y</tspan>
             </text>
-            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="99.5" cy="145.5" r="2.5"></circle>
-            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="259.5" cy="257.5" r="2.5"></circle>
-            <text id="Q(0,-q)" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <circle fill="#312f2f" fill-rule="nonzero" cx="99.5" cy="145.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="259.5" cy="257.5" r="2.5"></circle>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="56" y="160">Q(0, q)</tspan>
             </text>
-            <text id="P(p,-0)" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+            <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
                 <tspan x="260" y="246">P(p, 0)</tspan>
             </text>
         </g>

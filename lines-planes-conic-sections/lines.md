@@ -4,264 +4,291 @@ source: https://algebrica.org/lines/
 license: CC BY-NC 4.0
 tags:
   - analytic-geometry
-  - angle-between-lines
   - cartesian-plane
   - collinear-points
-  - distance-point-line
   - line-equation
   - pencil-of-lines
   - slope
 ---
-## Lines in the coordinate plane
+## Definition
 
-A line is a set of points extending without end in two opposite directions, with no thickness and no endpoints. Two distinct points determine a unique line. In the [Cartesian plane](../the-cartesian-coordinate-plane/), a line is the [solution set](../equations/) of a [first-degree equation](../linear-equations/) in the variables $x$ and $y$. Its implicit form is:
+A line is a set of points that extends indefinitely and has neither thickness nor endpoints. In general, a line in the [Cartesian plane](../the-cartesian-coordinate-plane/) is the [solution set](../equations/) of a [first-degree equation](../linear-equations/) in the variables $x$ and $y,$ whose implicit form, also called the general form, is given by:
 
-$$ax + by + c = 0$$
+$$ax + by + c = 0 \tag{1}$$
 
-The coefficients $a$, $b$, $c$ are [real numbers](../real-numbers/), with at least one of $a$ and $b$ different from zero. The form is called implicit because it is not solved for either variable. When the line is not parallel to the $y$-axis, its equation can be solved for $y$ and written in explicit form:
+Equation $(1)$ is said to be in implicit form because it has not been solved for either variable. Its coefficients are [real numbers](../real-numbers/), and at least one of $a$ and $b$ must be nonzero. The coefficients in the implicit form are not unique, since multiplying $(1)$ by a nonzero constant $\lambda$ gives:
 
-$$y = mx + q$$
+$$\lambda ax + \lambda by + \lambda c = 0 \tag{2}$$
 
-The number $m$ is the slope, which measures the rate of change of $y$ with respect to $x$, and $q$ is the $y$-intercept, the ordinate of the point where the line meets the $y$-axis. This explicit form is a linear equation in two variables. The $x$-intercept is the value of $x$ for which $y = 0,$ the [root](../roots-of-a-polynomial/) of the line's equation.
+Equation $(2)$ has the same solutions as $(1)$ and therefore describes the same line. The line passes through the origin if and only if $c=0,$ since for $x=y=0$ the left-hand side of $(1)$ reduces to $c.$ If $b\ne 0,$ we can solve $(1)$ for $y$ to obtain the explicit form of the equation of the line:
 
-A point lies on a line exactly when its coordinates satisfy the equation, so substituting them leaves both sides equal. The point $(2, 5)$ lies on the line $y = 2x + 1$ because $2(2) + 1 = 5,$ and the equation holds.
+$$y = -\frac{a}{b}x-\frac{c}{b} \tag{3}$$
 
-The coefficients of the implicit form are not unique. Multiplying $ax + by + c = 0$ by a nonzero constant $\lambda$ gives $\lambda ax + \lambda by + \lambda c = 0,$ an equation with the same solutions. Thus, only the ratios of $a$, $b$, $c$ are determined by the line, not their separate values. The implicit form is also called the general form of the line. The origin belongs to the line exactly when $c = 0,$ since substituting $(0, 0)$ into the equation leaves only the constant term. The explicit equation of a line through the origin is $y = mx$.
+We now set:
 
-## Intercept form
+$$ \tag{4}
+\begin{align}
+m = -\frac{a}{b} \quad \quad
+q &= -\frac{c}{b}
+\end{align}
+$$
 
-A line that meets both axes away from the origin has an equation in terms of its intercepts. Let it cross the $x$-axis at $(p, 0)$ and the $y$-axis at $(0, q)$, with $p \ne 0$ and $q \ne 0$. Its equation is:
+With the substitutions in $(4),$ we can write $(3)$ in explicit form, where $m$ is the slope and $q$ is the $y$-intercept:
 
-$$\frac{x}{p} + \frac{y}{q} = 1$$
+$$y=mx+q \tag{5}$$
 
-The number $p$ is the $x$-intercept and $q$ is the $y$-intercept. Substituting $(p, 0)$ gives $\frac{p}{p} + \frac{0}{q} = 1,$ and substituting $(0, q)$ gives $\frac{0}{p} + \frac{q}{q} = 1,$ so both points satisfy the equation. This form is not defined for lines through the origin, where $p$ and $q$ would both be zero and the denominators would vanish, or for lines parallel to an axis, which meet only one of the two axes.
+In other words, $m$ measures the change in $y$ for each unit increase in $x,$ and $q$ is the $y$-coordinate of the point $(0,q)$ where the line meets the $y$-axis. If a nonvertical line passes through the origin, $q=0$ and its equation reduces to $y=mx.$
 
-As an example, take the line crossing the $x$-axis at $(3, 0)$ and the $y$-axis at $(0, 5)$. With $p = 3$ and $q = 5$ the intercept form is:
+![IMG. 1](svg/lines-6.svg)
 
-$$\frac{x}{3} + \frac{y}{5} = 1$$
 
-Multiplying both sides by $15$ clears the denominators and gives the implicit form $5x + 3y - 15 = 0$.
+When $b=0,$ we must have $a\ne 0,$ and the equation reduces to that of a vertical line:
 
-## Slope and inclination
+$$x=-\frac{c}{a}$$
 
-A line parallel to the $y$-axis is vertical, and all of its points have the same abscissa. Its equation is:
+If instead $a=0,$ we obtain the equation of a horizontal line:
 
-$$x = k$$
+$$y=-\frac{c}{b}$$
 
-A line parallel to the $x$-axis is horizontal, and all of its points have the same ordinate. Its equation is:
+In each of these cases, a point lies on the line if and only if its coordinates satisfy the equation of the line. To check, for example, whether the point $P(2,5)$ lies on the line $y=2x+1,$ we substitute $x=2$ and $y=5$ into the equation to obtain:
 
-$$y = k$$
+$$ \tag{6}
+\begin{align}
+5 &= 2\cdot 2+1 \\[6pt]
+5 &= 5
+\end{align}
+$$
 
-A horizontal line has slope $0$. A vertical line has no slope, since it cannot be written in the form $y = mx + q$.
+Since the equality in $(6)$ holds, $P$ lies on the line.
 
-Every nonhorizontal line meets the $x$-axis at a point. The inclination of the line is the [angle](../angles-and-angular-measure/) $\theta$ measured counterclockwise from the positive direction of the $x$-axis to the line, with $0 \le \theta < \pi$. A horizontal line has inclination $0$. The inclination and the slope of a nonvertical line are related by:
+## Distance between two points
 
-$$m = \tan\theta$$
+The distance between two points $P(x_P,y_P)$ and $Q(x_Q,y_Q)$ in the Cartesian plane is the length of the line segment $PQ$ joining them. To calculate this distance, consider the configuration shown in the figure:
 
-For $\theta = \pi/2$ the [tangent](../tangent-and-cotangent/) is undefined, which matches the fact that a vertical line has no slope. An acute inclination gives a positive slope, and an obtuse inclination gives a negative slope.
+![IMG. 2](svg/lines-5.svg)
 
-The bisectors of the quadrants are the two lines through the origin with inclination $\pi/4$ and $3\pi/4$. The first has slope $1$ and equation $y = x,$ the locus of the points with equal coordinates, which lie in the first and third quadrants. The second has slope $-1$ and equation $y = -x,$ whose points have opposite coordinates and lie in the second and fourth.
 
-As an example, find the inclination of the line:
+Let $R(x_Q,y_P)$ be the point where the line through $P$ parallel to the $x$-axis meets the line through $Q$ parallel to the $y$-axis. The [right triangle](../right-triangle-trigonometry/) $PRQ$ has its right angle at $R$ and hypotenuse $PQ.$ In the figure, $x_P\lt x_Q$ and $y_P\lt y_Q,$ so the lengths of the legs are:
 
-$$5x + 2y = 10$$
+$$ \tag{7}
+\begin{align}
+|PR| &= x_Q-x_P \\[6pt] 
+|RQ| &= y_Q-y_P
+\end{align}
+$$
 
-Solving for $y$ gives:
+In general, we take the [absolute values](../absolute-value/) of the differences to obtain the lengths of the legs and apply the [Pythagorean theorem](../pythagorean-theorem/) to obtain:
 
-$$y = -\frac{5}{2}x + 5$$
+$$
+\begin{align}
+|PQ|^2 &= |PR|^2+|RQ|^2 \\[6pt]
+       &= (x_Q-x_P)^2+(y_Q-y_P)^2
+\end{align}
+$$
 
-Thus, the slope is:
+Since distance is always nonnegative, taking the square root of both sides gives:
 
-$$m = -\frac{5}{2}$$
+$$d(P,Q)=\sqrt{(x_Q-x_P)^2+(y_Q-y_P)^2}$$
 
-The slope is negative, so the inclination is obtuse, and from $\tan\theta = -\frac{5}{2}$ we add $\pi$ to the principal value of the [arctangent](../arctangent-and-arccotangent/):
+If $y_P=y_Q,$ the distance reduces to $|x_Q-x_P|,$ whereas if $x_P=x_Q,$ it is $|y_Q-y_P|.$
 
-$$\theta = \pi + \arctan\left(-\frac{5}{2}\right) \approx \pi - 1.190 \approx 1.951$$
+## Slope
 
-The inclination is about $1.951$ radians, or about $111.8°$.
+In $(4)$ we expressed the slope $m$ in terms of the coefficients $a$ and $b$ in the equation of the line. We now derive the same value from the coordinates of two distinct points on the line:
 
-## Parallel and perpendicular lines
+$$P(x_P,y_P) \quad \quad Q(x_Q,y_Q)$$
 
-Two lines $r$ and $s$ with slopes $m_r$ and $m_s$ are parallel when their slopes are equal:
+If the line is not vertical, we can write $(5)$ for each point and subtract the first equation from the second to obtain:
 
-$$m_r = m_s$$
+$$ \tag{8}
+\begin{align}
+y_P &= mx_P+q \\[6pt]
+y_Q &= mx_Q+q \\[6pt]
+y_Q-y_P &= m(x_Q-x_P)
+\end{align}
+$$
 
-They are perpendicular when their slopes are negative reciprocals of each other:
+Since $x_Q\ne x_P,$ dividing both sides of the last equality in $(8)$ by $x_Q-x_P$ gives:
 
-$$m_r = -\frac{1}{m_s}$$
+$$m=\frac{y_Q-y_P}{x_Q-x_P} \tag{9}$$
 
-The second condition is equivalent to $m_r m_s = -1,$ and it applies only when neither line is vertical or horizontal.
+In Figure 2, the differences in $(9)$ are precisely the lengths of the legs given in $(7).$ To examine the sign of $m,$ let $\theta$ denote the [angle](../angles-and-angular-measure/) measured counterclockwise from the positive $x$-axis to the line, with $0\le\theta\lt\pi.$ Suppose that $x_P\lt x_Q.$ In Figure 2, the $y$-coordinate increases as the $x$-coordinate increases, and the angle at $P$ is $\theta,$ so we have:
 
-![IMG. 1](svg/lines-3.svg)
+$$
+\begin{align}
+m &= \frac{|RQ|}{|PR|}=\tan\theta
+\end{align}
+$$
 
-> A line parallel to the $y$-axis has no slope, while a line parallel to the $x$-axis has slope $0$. These two lines are perpendicular to each other, a case the slope conditions above leave out.
+If the $y$-coordinate decreases instead, the difference $y_Q-y_P$ is negative and the angle at $P$ measures $\pi-\theta.$ In this case, the ratio of the lengths of the legs is $-m$ and equals $\tan(\pi-\theta)=-\tan\theta.$ Thus, in both cases we have:
 
-The corresponding conditions in implicit form are valid for vertical lines as well. Take $r$ with equation $ax + by + c = 0$ and $s$ with equation $a'x + b'y + c' = 0$. When $b$ and $b'$ are nonzero, the slopes are $m_r = -a/b$ and $m_s = -a'/b',$ and clearing the denominators in $m_r = m_s$ gives:
+$$m=\tan\theta \tag{10}$$
 
-$$ab' - a'b = 0$$
+Equation $(10)$ also holds for a horizontal line, for which $\theta=0$ and $m=0.$ For a vertical line, $\theta=\pi/2$ and the slope is undefined because the denominator in $(9)$ is zero.
 
-This condition is also valid when $b$ or $b'$ vanishes, and it holds exactly when the two lines have the same direction, coincident lines included. The same substitution gives:
+For example, the line that bisects the first and third quadrants has an inclination of $\pi/4,$ so by $(10)$ its slope is $1,$ and since it passes through the origin, its equation is $y=x.$ Similarly, the line that bisects the second and fourth quadrants has an inclination of $3\pi/4,$ a slope of $-1,$ and equation $y=-x.$
 
-$$aa' + bb' = 0$$
+As an example, let us find the inclination of the following line:
 
-The left-hand side is the [dot product](../vectors/) of the normal vectors $(a,b)$ and $(a',b')$. The vertical and horizontal pair of the previous note satisfies this second condition, since $x = k$ has $a = 1$ and $b = 0,$ while $y = k$ has $a' = 0$ and $b' = 1$.
+$$5x+2y=10$$ 
 
-Each condition determines a line once a point is fixed. The line through $P(x_P, y_P)$ parallel to $r: y = m_r x + q_r$ has slope $m_r,$ so its equation is $y = m_r x + q$ with $q$ still unknown. Requiring that $P$ satisfy it gives $y_P = m_r x_P + q,$ hence:
+From $(4)$ we obtain $m=-5/2,$ so by $(10)$ we must use the [arctangent](../arctangent-and-arccotangent/) to find the angle $\theta$ whose [tangent](../tangent-and-cotangent/) is $-5/2.$ Recall that the [principal value](../arctangent-function/) of $\arctan(-5/2)$ lies between $-\pi/2$ and $0,$ and since the [tangent function](../tangent-function/) has period $\pi,$ we must add $\pi$ to this value to obtain an angle with the same tangent between $\pi/2$ and $\pi.$ The inclination of the line is therefore:
 
-$$q = y_P - m_r x_P$$
+$$
+\begin{align}
+\theta &= \pi+\arctan\left(-\frac{5}{2}\right) \\[6pt]
+       &\approx 1.951 \ \mathrm{rad} \approx 111.8^\circ
+\end{align}
+$$
 
-When $m_r \ne 0,$ the perpendicular through $P$ has slope $-1/m_r$. If $m_r = 0,$ the perpendicular is the vertical line $x = x_P$.
+## A line through one or two points
 
-As an example, take the line $r$ of equation $2x + 3y - 6 = 0$ and the point $P(4, -1)$. Solving for $y$ gives $y = -\frac{2}{3}x + 2,$ so $m_r = -\frac{2}{3}$. The parallel through $P$ has the same slope, and its intercept is $q = -1 + \frac{2}{3}(4) = \frac{5}{3}$. Its equation is:
+In $(9)$ we found the slope from the coordinates of two points on the line, but suppose now that we know the slope $m$ and only one point $P(x_P,y_P)$ and wish to find the equation of the line through that point. Replacing the coordinates of $Q$ in $(8)$ with those of an arbitrary point $X(x,y)$ on the line gives:
 
-$$y = -\frac{2}{3}x + \frac{5}{3}$$
+$$y-y_P=m(x-x_P) \tag{11}$$
 
-Clearing the denominators gives the implicit form $2x + 3y - 5 = 0$. The perpendicular through $P$ has slope $\frac{3}{2}$ and intercept $q = -1 - \frac{3}{2}(4) = -7,$ so its equation is:
+Equation $(11)$ is the point-slope form of the equation of a line. If we take the point $(0,q)$ where the line meets the $y$-axis as our known point, we recover $(5).$ As an example, let us find the line through $P(2,3)$ with slope $-2.$ Substituting these values into $(11)$ and solving for $y$ gives:
 
-$$y = \frac{3}{2}x - 7$$
+$$ \tag{12}
+\begin{align}
+y-3 &= -2(x-2) \\[6pt]
+y &= -2x+7
+\end{align}
+$$
 
-which becomes $3x - 2y - 14 = 0$ once the denominators are cleared. Its coefficients satisfy $aa' + bb' = 2(3) + 3(-2) = 0,$ as the condition requires.
+From $(12)$ we see that the line intersects the $y$-axis at $(0,7).$ Suppose now that, in addition to $P(x_P,y_P),$ we know a second point $Q(x_Q,y_Q)$ on the line, distinct from $P.$ If $x_Q\ne x_P,$ we can find the slope from $(9)$ and substitute it into $(11)$ to obtain the equation of the line through the two points:
 
-## Angle between two lines
+$$ \tag{13}
+\begin{align}
+y &= y_P+\frac{y_Q-y_P}{x_Q-x_P}(x-x_P)
+\end{align}
+$$
 
-Two distinct lines in the plane are either parallel or intersecting. Parallel lines have angle $0$. Intersecting lines form two pairs of opposite angles, and the angle between the lines is the smaller one. Thus, the angle lies between $0$ and $\pi/2$.
+If the $y$-coordinates are also distinct, subtracting $y_P$ from both sides of $(13)$ and dividing by $y_Q-y_P$ gives the symmetric form of the equation of the line:
 
-![IMG. 2](svg/lines-2.svg)
+$$\frac{y-y_P}{y_Q-y_P}=\frac{x-x_P}{x_Q-x_P} \tag{14}$$
 
-If two nonvertical lines have inclinations $\theta_1$ and $\theta_2$ with $\theta_1 \le \theta_2,$ set $\varphi = \theta_2 - \theta_1$. The tangent of a [difference of angles](../trigonometric-identities/) is:
+Clearing the denominators in $(14)$ gives an equation that also holds for lines parallel to the coordinate axes:
 
-$$\tan\varphi = \tan(\theta_2 - \theta_1) = \frac{\tan\theta_2 - \tan\theta_1}{1 + \tan\theta_1\tan\theta_2}$$
+$$(y-y_P)(x_Q-x_P)=(y_Q-y_P)(x-x_P) \tag{15}$$
 
-When $\varphi \ne \pi/2,$ the smaller angle $\theta$ has $|\tan\varphi|$ as its tangent. Replacing the other tangents by the corresponding slopes gives:
+When $x_Q=x_P,$ the left-hand side of $(15)$ vanishes and, since the two points are distinct, $y_Q-y_P\ne 0.$ Hence $x=x_P,$ which is the equation of the vertical line. Similarly, if $y_Q=y_P,$ we obtain the horizontal line $y=y_P.$ As an example, let us find the line through $P(1,2)$ and $Q(3,6)$ by substituting the coordinates of the two points into $(13):$
 
-$$\tan\theta = \left|\frac{m_2 - m_1}{1 + m_1 m_2}\right|$$
+$$ \tag{16}
+\begin{align}
+y &= 2+\frac{6-2}{3-1}(x-1) \\[6pt]
+  &= 2+2(x-1) \\[6pt]
+  &= 2x
+\end{align}
+$$
 
-The [absolute value](../absolute-value/) makes the right-hand side nonnegative, as required for the smaller angle. When $m_1 = m_2$ the numerator vanishes and $\theta = 0,$ so the lines are parallel. When $1 + m_1 m_2 = 0$ the expression is undefined and $\theta = \pi/2,$ so the lines are perpendicular and $m_1 m_2 = -1$.
+From $(16)$ we see that the line passes through the origin and has slope $2.$ We can also use $(15)$ to determine whether three distinct points $A,$ $B$ and $C$ are collinear. It suffices to check whether the coordinates of $C$ satisfy the following equation of the line through $A$ and $B$:
 
-As an example, find the angle between the lines $2x - y - 4 = 0$ and $3x + 4y - 12 = 0$. Their slopes are $m_1 = 2$ and $m_2 = -3/4,$ so the tangent of the angle between them is:
+$$(y_C-y_A)(x_B-x_A)=(y_B-y_A)(x_C-x_A) \tag{17}$$
 
-$$\tan\theta = \left|\frac{-\frac{3}{4} - 2}{1 + 2\left(-\frac{3}{4}\right)}\right| = \left|\frac{-\frac{11}{4}}{-\frac{1}{2}}\right| = \frac{11}{2}$$
-
-The angle is $\theta = \arctan\frac{11}{2} \approx 1.391$ radians, or about $79.70°$.
-
-## Line through two points
-
-Consider the line through two points $P(x_P, y_P)$ and $Q(x_Q, y_Q)$. When $x_P = x_Q,$ the two points have the same abscissa, the line is parallel to the $y$-axis, and its equation is:
-
-$$x = x_P$$
-
-When $x_P \ne x_Q$ the line has slope:
-
-$$m = \frac{y_Q - y_P}{x_Q - x_P}$$
-
-Using this slope and the point $P$, the equation in point-slope form is:
-
-$$y - y_P = m(x - x_P)$$
-
-If $m$ is a free parameter, the point-slope form $y - y_P = m(x - x_P)$ describes the pencil of lines through $P$, the family of all lines through that point. Each value of $m$ gives one nonvertical member, and the vertical line $x = x_P$ completes the family. If $m$ is the slope determined above, the corresponding member also passes through $Q$. This pencil is called proper, and $P$ is its center.
-
-Holding the slope fixed instead of the point gives a second family. If $q$ is a free parameter and $m$ is constant, the equation $y = mx + q$ describes all the lines of slope $m,$ which are parallel to one another. This family is the improper pencil of direction $m$. Exactly one of its members passes through each point of the plane, just as a proper pencil has exactly one member with any assigned slope.
-
-Eliminating $m$ between the slope formula and the point-slope form gives the symmetric form:
-
-$$\frac{y - y_P}{y_Q - y_P} = \frac{x - x_P}{x_Q - x_P}$$
-
-One of the two denominators vanishes in the degenerate cases, the left one when the two points have the same ordinate and the right one when they have the same abscissa. Cross-multiplication gives an equation without denominators:
-
-$$(y - y_P)(x_Q - x_P) = (y_Q - y_P)(x - x_P)$$
-
-This equation holds for every pair of distinct points. When $x_P = x_Q,$ its left side vanishes identically, and $y_Q \ne y_P,$ so the equation reduces to $x = x_P,$ the vertical line found at the start of the section. When $y_P = y_Q,$ the same argument on the right side gives $y = y_P$.
-
-As an example, find the equation of the line through $P(1, 2)$ and $Q(3, 6)$. The slope is the ratio of the difference of the ordinates to the difference of the abscissas:
-
-$$m = \frac{y_Q - y_P}{x_Q - x_P} = \frac{6 - 2}{3 - 1} = \frac{4}{2} = 2$$
-
-With slope $2$ and the point $P(1, 2)$, the point-slope form gives:
-
-$$y - 2 = 2(x - 1)$$
-
-Expanding and simplifying gives the explicit form:
-
-$$y = 2x - 2 + 2 = 2x$$
-
-The line through $P(1, 2)$ and $Q(3, 6)$ has equation $y = 2x$.
-
-The same line has a [vector and parametric description](../vector-and-parametric-equations-of-a-line/) based on a point and a direction vector rather than a slope. For this line the direction vector is $Q - P = (2, 4)$, parallel to the line.
-
-Three points are collinear when a single line contains all of them. Two of them already determine a line, so the test is whether the third satisfies its equation. Take $A(-2, -3)$, $B(1, 3)$, and $C(3, 7)$. The line through $A$ and $B$ has slope:
-
-$$m = \frac{3 - (-3)}{1 - (-2)} = \frac{6}{3} = 2$$
-
-The point-slope form gives $y + 3 = 2(x + 2),$ that is $y = 2x + 1$. Substituting the abscissa of $C$ gives $2(3) + 1 = 7,$ the ordinate of $C,$ so the three points are collinear. The slopes give the same test, since $m_{AB} = m_{AC}$ holds exactly when the three points lie on one line, provided no two of them have the same abscissa.
-
-Evaluating the cross-multiplied equation of the line through $A$ and $B$ at the third point gives $(y_C - y_A)(x_B - x_A) = (y_B - y_A)(x_C - x_A)$. This equality is equivalent to the vanishing of a [determinant](../determinant/):
+When $x_B\ne x_A$ and $x_C\ne x_A,$ dividing both sides of $(17)$ by $(x_B-x_A)(x_C-x_A)$ gives the equality of slopes $m_{AB}=m_{AC}.$ We can also express $(17)$ in terms of the [determinant](../determinant/) of the following [matrix](../matrices/):
 
 $$
 \det\begin{pmatrix}
 x_A & y_A & 1 \\[6pt]
 x_B & y_B & 1 \\[6pt]
 x_C & y_C & 1
-\end{pmatrix} = 0
+\end{pmatrix}=0 \tag{18}
 $$
 
-Each row contains the coordinates of one point followed by $1,$ so the criterion does not depend on the order in which the points are listed and includes the vertical case. Expanding along the first row for $A(-2, -3)$, $B(1, 3)$, $C(3, 7)$ gives $-2(3 - 7) + 3(1 - 3) + (7 - 9) = 8 - 6 - 2 = 0$.
-
-## Distance from a point to a line
-
-The distance from a point $P(x_P, y_P)$ to a line $r$ with equation $ax + by + c = 0$ is the length of the segment from $P$ to the foot of the perpendicular on the line. This distance is given by:
-
-$$d = \frac{\left|ax_P + by_P + c\right|}{\sqrt{a^2 + b^2}}$$
-
-The coefficients $a$, $b$, $c$ are those of the implicit form $ax + by + c = 0,$ so the line must be written in this form before the coordinates of $P$ are substituted.
-
-![IMG. 4](svg/lines-1.svg)
-
-The denominator $\sqrt{a^2+b^2}$ is the length of the normal vector $\mathbf{n}=(a,b)$ to the line, given by the [Pythagorean theorem](../pythagorean-theorem/). Dividing by this quantity normalizes the expression, so the distance does not depend on the coefficients used to write the equation of the line.
-
-Dividing the implicit equation itself by $\pm\sqrt{a^2+b^2}$, with the sign chosen to make the constant term nonpositive, rewrites the line in normal form:
-
-$$x\cos\alpha + y\sin\alpha = p$$
-
-The coefficients of $x$ and $y$ are the [cosine and sine](../sine-and-cosine/) of $\alpha,$ so they are the components of the unit normal vector $(\cos\alpha,\sin\alpha)$. The angle $\alpha$ is measured from the positive direction of the $x$-axis to this normal. The constant $p\ge0$ is the distance from the origin to the line. At $P=(0,0),$ the distance formula gives $d=|c|/\sqrt{a^2+b^2}$.
-
-When $p>0,$ the nonpositive constant term fixes the sign of the divisor. The unit normal is then unique, and $\alpha$ is determined modulo $2\pi,$ so the pair $(\alpha, p)$ identifies the line. A line through the origin has $p=0,$ so either of the two opposite unit normals is admissible and $\alpha$ is determined only modulo $\pi$.
-
-As an example, find the distance from the point $(4, 1)$ to the line $y = x - 1$. Writing the line in implicit form gives $x - y - 1 = 0,$ so $a = 1,$ $b = -1,$ $c = -1$. Substituting the coordinates of the point gives:
-
-$$d = \frac{\left|1(4) - 1 - 1\right|}{\sqrt{1^2 + (-1)^2}} = \frac{2}{\sqrt{2}} = \sqrt{2} \approx 1.41$$
-
-The point lies about $1.41$ units from the line.
-
-## Intersection of two lines
-
-The common points of two lines are the solutions of the [system in two variables](../systems-of-linear-equations-in-two-variables/) formed by their equations. The system can have one, zero, or infinitely many solutions. Two lines with different slopes meet at a single point, and the system has one solution. Two lines with equal slopes have no point in common when their intercepts differ, and the system has no solution. When the intercepts agree as well, the two equations describe the same line, every one of its points solves the system, and the lines are coincident.
-
-
-![IMG. 5](svg/lines-4.svg)
-
-The implicit form gives the same classification without excluding vertical lines. For $r: ax + by + c = 0$ and $s: a'x + b'y + c' = 0$, the system has exactly one solution when $ab' - a'b \ne 0$. When this quantity vanishes, the two lines have the same direction, and the constant terms distinguish the remaining cases. If the triples $(a, b, c)$ and $(a', b', c')$ are not proportional, the lines are parallel and distinct. If they are proportional, the two equations differ by a nonzero factor and describe one line. With all the coefficients different from zero, the three cases are:
-
-$$\frac{a}{a'} \ne \frac{b}{b'} \qquad \frac{a}{a'} = \frac{b}{b'} \ne \frac{c}{c'} \qquad \frac{a}{a'} = \frac{b}{b'} = \frac{c}{c'}$$
-
-The lines $x - 2y + 3 = 0$ and $x - 2y - 1 = 0$ fall in the second case, since only their constant terms differ. Multiplying the first by $-2$ gives $-2x + 4y - 6 = 0,$ a third equation whose coefficients are proportional to those of the first, so it falls in the third case and describes the same line.
-
-As an example, consider the lines $y = x + 2$ and $y = -2x + 8$. Their slopes differ, so they intersect at one point, found by solving the system:
-
-$$
-\begin{cases}
-y = x + 2 \\[6pt]
-y = -2x + 8
-\end{cases}
-$$
-
-Equating the right-hand sides removes $y$ and leaves an equation in $x$:
+To verify that $(17)$ and $(18)$ are equivalent, we subtract the first row from the second and third rows. This leaves the value of the determinant unchanged. Expanding along the third column gives:
 
 $$
 \begin{align}
-x + 2 &= -2x + 8 \\[6pt]
-3x &= 6 \\[6pt]
-x &= 2
+\begin{vmatrix}
+x_A & y_A & 1 \\[6pt]
+x_B-x_A & y_B-y_A & 0 \\[6pt]
+x_C-x_A & y_C-y_A & 0
+\end{vmatrix}
+&= \begin{vmatrix}
+x_B-x_A & y_B-y_A \\[6pt]
+x_C-x_A & y_C-y_A
+\end{vmatrix} \\[6pt]
+&= (x_B-x_A)(y_C-y_A) \\[6pt]
+&\quad -(y_B-y_A)(x_C-x_A)
 \end{align}
 $$
 
-Substituting $x = 2$ into the first equation gives $y = 2 + 2 = 4$. The two lines meet at the point $(2, 4)$.
+The determinant therefore vanishes if and only if the two products in $(17)$ are equal.
+
+As an example, let us verify that the following points lie on the same line:
+
+$$
+\begin{align}
+A&(-2,-3) \\[6pt]
+B&(1,3) \\[6pt]
+C&(3,7)
+\end{align}
+$$
+
+Applying $(13)$ to the first two points gives:
+
+$$ \tag{19}
+\begin{align}
+y &= -3+\frac{3-(-3)}{1-(-2)}(x+2) \\[6pt]
+  &= -3+2(x+2) \\[12pt]
+  &= 2x+1
+\end{align}
+$$
+
+For $x=3,$ equation $(19)$ gives $y=7,$ so $C$ also lies on the line. We obtain the same result by expanding the determinant in $(18)$ along the first row and verifying that it is zero:
+
+$$
+\begin{align}
+\det\begin{pmatrix}
+-2 & -3 & 1 \\[6pt]
+1 & 3 & 1 \\[6pt]
+3 & 7 & 1
+\end{pmatrix}
+&= -2(3-7)+3(1-3)+(7-9) = 0
+\end{align}
+$$
+
+## Intercept form
+
+Suppose the two points that determine the line are its intersections with the coordinate axes, $P(p,0)$ and $Q(0,q),$ with $p\ne 0$ and $q\ne 0.$ The coordinates $p$ and $q$ are the intercepts of the line, called the $x$-intercept and the $y$-intercept, respectively.
+
+![IMG. 3](svg/lines-7.svg)
+
+To find $p,$ we set $y=0$ in the equation of the line, whereas to find $q,$ we set $x=0.$ Substituting the coordinates of $P$ and $Q$ into $(13)$ gives:
+
+$$ \tag{20}
+\begin{align}
+y &= \frac{q-0}{0-p}(x-p) \\[6pt]
+  &= -\frac{q}{p}x+q
+\end{align}
+$$
+
+Dividing both sides of $(20)$ by $q$ and moving the term in $x$ to the left-hand side gives the intercept form of the equation of the line:
+
+$$\frac{x}{p}+\frac{y}{q}=1 \tag{21}$$
+
+Equation $(21)$ requires both intercepts to exist and to be nonzero. This excludes lines through the origin and lines parallel to either coordinate axis. As an example, let us find the equation of the line that meets the axes at $P(3,0)$ and $Q(0,5).$ Setting $p=3$ and $q=5$ in $(21)$ gives:
+
+$$
+\begin{align}
+\frac{x}{3}+\frac{y}{5} &= 1 \\[6pt]
+5x+3y-15 &= 0
+\end{align}
+$$
+
+## Pencils of lines
+
+In $(11)$ we determined a line by specifying a point $P(x_P,y_P)$ and the slope $m.$ We now examine the families of lines we obtain by fixing only a point or only a direction.
+
+A pencil of lines is called a proper pencil if it consists of all the lines through a fixed point $P,$ called the center of the pencil. As $m$ ranges over $\mathbb{R},$ equation $(11)$ describes every line in the pencil except the vertical line $x=x_P.$ To include this line as well, we write the equation of the pencil in implicit form:
+
+$$a(x-x_P)+b(y-y_P)=0 \tag{22}$$
+
+In $(22)$ the point $P$ is fixed, while $a$ and $b$ range over the real numbers but cannot both be zero. If $b\ne 0,$ we recover $(11)$ with $m=-a/b.$ If instead $b=0,$ we are left with $a(x-x_P)=0$ and, since $a\ne 0,$ we obtain $x=x_P.$
+
+A pencil of lines is called an improper pencil if it consists of all the lines with a given direction. If the lines in the pencil are not vertical, we can describe them by fixing $m$ in $(5)$ and letting the $y$-intercept $q$ vary. In implicit form, we fix the real coefficients $a$ and $b,$ which cannot both be zero, and let the constant term vary:
+
+$$ax+by+k=0 \qquad k\in\mathbb{R} \tag{23}$$
+
+If $b\ne 0,$ the lines in $(23)$ all have the same slope $m=-a/b$ and their $y$-intercepts are given by $q=-k/b.$ If $b=0,$ we obtain all the vertical lines $x=-k/a.$ Exactly one line of the improper pencil passes through each point $P(x_P,y_P),$ since substituting its coordinates into $(23)$ gives a unique value of $k,$ namely $k=-ax_P-by_P.$
