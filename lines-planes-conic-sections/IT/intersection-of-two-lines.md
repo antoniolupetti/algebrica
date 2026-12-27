@@ -140,3 +140,32 @@ y_P &= \frac{2(-3)-1(-1)}{-1}=5
 $$
 
 Le rette si incontrano nel punto $(3,5),$ come possiamo verificare sostituendo direttamente $x=3$ nell'equazione $y=2x-1.$
+
+## Interpretazione matriciale
+
+Negli gli esempi visti sopra il determinante $\Delta$ della $(6)$ è sempre diverso da zero e la risoluzione del sistema è piuttosto semplice. Quando invece $\Delta=0,$ per distinguere le rette parallele e distinte da quelle coincidenti possiamo applicare il teorema di Rouché-Capelli al sistema $(5)$ riscrivendolo nella seguente forma matriciale:
+
+$$
+\begin{align}
+A &=
+\begin{pmatrix}
+a & b \\[6pt]
+a' & b'
+\end{pmatrix}
+\qquad
+\mathbf{b} =
+\begin{pmatrix}
+-c \\[6pt]
+-c'
+\end{pmatrix}
+
+\end{align}
+$$
+
+Per il teorema di Rouché-Capelli il sistema ammette soluzioni solo se il rango di $A$ della matrice completa $(A\mid\mathbf{b})$ è lo stesso. Quando $\Delta\ne 0,$ il rango di $A$ è $2$ e coincide con quello della matrice completa, che ha soltanto due righe. Poiché il rango comune è uguale al numero delle incognite, il sistema ha un'unica soluzione e le rette sono quindi incidenti. Quando $\Delta=0,$ le due righe di $A$ sono non nulle e legate dalla seguente relazione:
+
+$$(a',b')=\lambda(a,b) \tag{12}$$
+
+Quindi il rango di $A$ in questo caso è $1.$ Se $c'=\lambda c,$ la stessa relazione di proporzionalità della $(12)$ vale anche per le righe della matrice completa, che ha quindi rango $1$ e il sistema ammette quindi infinite soluzioni dipendenti da un parametro e le rette sono coincidenti. 
+
+Infine, se $c'\ne\lambda c,$ le righe della matrice completa sono linearmente indipendenti e il suo rango è $2.$ Poiché i ranghi delle due matrici sono diversi, il sistema non ha soluzioni e le rette sono parallele e distinte.

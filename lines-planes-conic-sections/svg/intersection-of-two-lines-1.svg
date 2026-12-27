@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="324px" height="285px" viewBox="0 0 324 285" xmlns="http://www.w3.org/2000/svg">
+    <title>Intersection of two lines</title>
+    <desc>The lines r and s meet at P. Dashed lines project P onto the coordinate axes.</desc>
+    <g fill="#636060" font-family="Geist-Regular, Geist, sans-serif" font-size="11" font-weight="normal">
+        <text x="89" y="11">The coordinates of P satisfy both</text>
+        <text x="89" y="24">equations. The dashed lines show</text>
+        <text x="89" y="37">how to read them from the axes.</text>
+    </g>
+    <g fill="none" stroke="#BABABA" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M182.5 48.5V129.5" stroke="#BEB8B7"/>
+        <path d="M1 257.5H322.5 M314.5 253L322.5 257.5L314.5 262"/>
+        <path d="M100.5 284V80.5 M96 88.5L100.5 80.5L105 88.5"/>
+        <path d="M100.5 139.5H182.5V257.5" stroke="#979797" stroke-dasharray="4"/>
+        <path d="M18.5 246.1L286.5 71.9 M134.5 74.7L284.5 277.2" stroke="#333333" stroke-width="2"/>
+    </g>
+    <g font-family="Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#BABABA">
+        <text x="316" y="279">x</text>
+        <text x="82" y="89">y</text>
+    </g>
+    <g font-family="Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#333333">
+        <circle cx="182.5" cy="139.5" r="2.5"/>
+        <text x="294" y="71">r</text>
+        <text x="124" y="71">s</text>
+        <text x="197" y="144">P(x</text>
+        <text x="213" y="147" font-size="8">P</text>
+        <text x="219" y="144">, y</text>
+        <text x="231" y="147" font-size="8">P</text>
+        <text x="237" y="144">)</text>
+        <text x="177" y="274">x</text>
+        <text x="183" y="277" font-size="8">P</text>
+        <text x="81" y="142">y</text>
+        <text x="87" y="145" font-size="8">P</text>
+    </g>
+</svg>

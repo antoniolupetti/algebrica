@@ -140,3 +140,31 @@ y_P &= \frac{2(-3)-1(-1)}{-1}=5
 $$
 
 The lines meet at $(3,5),$ as we can verify by substituting $x=3$ directly into the equation $y=2x-1.$
+
+## Matrix interpretation
+
+In the examples above, the determinant $\Delta$ in $(6)$ is always nonzero, and solving the system is fairly straightforward. When $\Delta=0,$ we can distinguish between distinct parallel lines and coincident lines by applying the [Rouché-Capelli theorem](../rouche-capelli-theorem/) to system $(5)$ written in the following matrix form:
+
+$$
+\begin{align}
+A &=
+\begin{pmatrix}
+a & b \\[6pt]
+a' & b'
+\end{pmatrix}
+\qquad
+\mathbf{b} =
+\begin{pmatrix}
+-c \\[6pt]
+-c'
+\end{pmatrix}
+\end{align}
+$$
+
+By the Rouché-Capelli theorem, the system has a solution only if $A$ and the [augmented matrix](../systems-of-linear-equations/) $(A\mid\mathbf{b})$ have the same [rank](../rank-of-a-matrix/). When $\Delta\ne 0,$ the rank of $A$ is $2$ and equals that of the augmented matrix, which has only two rows. Since the common rank equals the number of unknowns, the system has a unique solution, so the lines intersect at a single point. When $\Delta=0,$ the two rows of $A$ are nonzero and satisfy the following relation:
+
+$$(a',b')=\lambda(a,b) \tag{12}$$
+
+Thus, in this case, the rank of $A$ is $1.$ If $c'=\lambda c,$ the proportionality relation in $(12)$ also holds for the rows of the augmented matrix, so its rank is $1$ and the system has infinitely many solutions depending on one parameter, which means that the lines coincide.
+
+Finally, if $c'\ne\lambda c,$ the rows of the augmented matrix are [linearly independent](../linear-combinations/), and its rank is $2.$ Since the two matrices have different ranks, the system has no solution and the lines are distinct and parallel.
