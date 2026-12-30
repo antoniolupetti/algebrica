@@ -3,198 +3,202 @@ title: Polar Coordinates
 source: https://algebrica.org/polar-coordinates/
 license: CC BY-NC 4.0
 tags:
+  - analytic-geometry
   - cartesian-coordinates
   - coordinate-transformation
   - polar-coordinates
-  - spherical-coordinates
 ---
-## Radial and angular description of a point
+## Definition and polar coordinate system
 
-The [Cartesian coordinate system](../the-cartesian-coordinate-plane/) describes a point in the plane by projecting it onto two perpendicular axes, which privileges horizontal and vertical directions. In many problems the distance from a fixed point and the direction relative to a fixed ray are more natural descriptors, and this leads to the polar coordinate system. Fix in the plane:
-
-+ a point $O$, called the pole
-+ a reference half-line from $O$, called the polar axis
-+ a counterclockwise orientation
-
-Every point $Q\neq O$ determines a distance from the pole $\rho=|OQ|$ and an oriented [angle](../angles-and-angular-measure/) $\theta$ between the polar axis and the ray $OQ$. The ordered pair $(\rho,\theta)$ is a system of polar coordinates for $Q$. The first component $\rho$ is the radius [vector](../vectors/), and the second component $\theta$ is the anomaly.
+To locate a point $Q$ in the plane, we can specify its distance from a fixed point $O,$ called the pole, and indicate the direction in which we must travel from $O$ to reach $Q.$ We fix a ray starting at $O,$ called the polar axis, and, for $Q\neq O,$ draw the ray from $O$ through $Q$ and measure [angles](../angles-and-angular-measure/) from the polar axis, taking the anticlockwise direction as positive.
 
 ![IMG. 1](svg/polar-coordinates-1.svg)
 
-Let $(x,y)$ be the Cartesian coordinates of $Q$ and $(\rho,\theta)$ its polar coordinates. Consider the [right triangle](../right-triangle-trigonometry/) formed by the origin $O$, the point $Q$, and its projection onto the $x$-axis. The hypotenuse is the segment $OQ$ of length $\rho$, and the angle at the origin is $\theta$. Resolving this segment into its horizontal and vertical components through the [sine and cosine](../sine-and-cosine/) of $\theta$ gives:
+The radial coordinate of a point $Q\neq O$ is defined as the following distance:
+
+$$\rho=|OQ|$$
+
+We can therefore represent a point by an [ordered pair](../cartesian-product/) $(\rho,\theta)$ in which the first component is called the radial coordinate and the second the angular coordinate or anomaly. We first consider how to convert the Cartesian coordinates of a point to polar coordinates. Given a rectangular [Cartesian coordinate system](../the-cartesian-coordinate-plane/), we take the origin $O$ as the pole and the positive $x$-axis as the polar axis. Rotating the polar axis anticlockwise through $\pi/2$ gives the positive $y$-axis.
+
+![IMG. 2](svg/polar-coordinates-4.svg)
+
+In the figure above, if $|OA|=3,$ the Cartesian coordinates of $A$ are $(3,0)$ and those of $B$ are $(0,3).$ As a point $Q$ moves along the dashed arc from $A$ to $B,$ its radial coordinate (the length $|OQ|$) remains equal to $3,$ while its angular coordinate increases from $0$ to $\pi/2.$ Suppose now that we know the Cartesian coordinates $x$ and $y$ of $Q.$ We know that the radial coordinate $\rho$ is the distance from $Q$ to the origin, so [Pythagoras' theorem](../pythagorean-theorem/) gives $\rho^2=x^2+y^2$ and, since $\rho\geq 0,$ we have:
+
+$$ \tag{1}
+\begin{align}
+\rho &= \sqrt{x^2+y^2}
+\end{align}
+$$
+
+If $Q$ coincides with the pole, $(1)$ gives $\rho=0$ and the angle $\theta$ is indeterminate, whereas for $Q\neq O,$ the coordinates $x$ and $y$ are the signed projections of the line segment $OQ$ onto the two axes. Dividing each of these projections by the length $\rho$ gives the [cosine and sine](../sine-and-cosine/) of $\theta$:
+
+$$ \tag{2}
+\begin{align}
+\cos\theta &= \frac{x}{\rho} \\[6pt]
+\sin\theta &= \frac{y}{\rho}
+\end{align}
+$$
+
+Equations $(2)$ determine a unique angle $\theta$ in the interval $[0,2\pi).$ If $x\neq 0,$ dividing the second equation by the first gives:
+
+$$ \tag{3}
+\begin{align}
+\tan\theta &= \frac{y}{x}
+\end{align}
+$$
+
+Since the [tangent](../tangent-and-cotangent/) has period $\pi,$ equation $(3)$ determines two opposite rays. To choose the ray that contains $Q,$ we consider the signs of the Cartesian coordinates of the point. Setting $\beta=\arctan(y/x)$ for $x\neq 0,$ we obtain the value of $\theta$ in the interval $[0,2\pi)$ for each point $Q\neq O$ as follows:
 
 $$
+\begin{align}
+\theta &=
+\begin{cases}
+\beta & \text{if } x\gt 0,\ y\geq 0 \\[6pt]
+\beta+2\pi & \text{if } x\gt 0,\ y\lt 0 \\[6pt]
+\beta+\pi & \text{if } x\lt 0 \\[6pt]
+\pi/2 & \text{if } x=0,\ y\gt 0 \\[6pt]
+3\pi/2 & \text{if } x=0,\ y\lt 0
+\end{cases}
+\end{align}
+$$
+
+Suppose now that we know the polar coordinates $(\rho,\theta)$ of the point $Q$ and wish to find its Cartesian coordinates. Multiplying both sides of each equation in $(2)$ by $\rho$ gives the formulae for the inverse transformation:
+
+$$ \tag{4}
 \begin{align}
 x &= \rho\cos\theta \\[6pt]
 y &= \rho\sin\theta
 \end{align}
 $$
 
-The point is reconstructed by projecting the segment of length $\rho$, inclined at angle $\theta$ to the polar axis, onto each coordinate axis. Starting instead from the Cartesian description of $Q$, the radial coordinate follows from the [Pythagorean theorem](../pythagorean-theorem/) applied to the same right triangle:
-
-$$\rho=\sqrt{x^2+y^2}$$
-
-The quantity $\rho$ is the Euclidean distance of the point from the origin, independent of the direction from which it is approached.
-
-> Identifying the plane with the complex plane, the pair $(\rho,\theta)$ gives the [trigonometric form](../complex-numbers-trigonometric-form/) $z=\rho(\cos\theta+i\sin\theta)$ and the [exponential form](../complex-numbers-exponential-form/) $z=\rho e^{i\theta}$ of the number $z=x+iy$, with $\rho$ the modulus and $\theta$ the argument.
-
-## Determining the angle $\theta$
-
-Given the Cartesian coordinates of a point, recovering $\rho$ is immediate, while recovering $\theta$ requires more care, because the trigonometric functions involved are not injective on the full circle and the naive approach through the tangent leaves an ambiguity that must be resolved geometrically. If $x\neq 0$, we divide the second transformation formula by the first:
-
-$$\frac{y}{x}=\frac{\rho\sin\theta}{\rho\cos\theta}$$
-
-Since $\rho>0$, the factor $\rho$ cancels:
-
-$$\frac{y}{x}=\frac{\sin\theta}{\cos\theta}$$
-
-By definition of the [tangent function](../tangent-function/), we obtain:
-
-$$\tan\theta=\frac{y}{x}$$
-
-This equation alone does not determine $\theta$ uniquely, since:
-
-$$\tan\theta=\tan(\theta+\pi)$$
-
-The correct angle is chosen according to the [quadrant](../unit-circle/) in which the point lies. The value of $\theta$ is the angle satisfying:
-
-$$\cos\theta=\frac{x}{\rho}\qquad\sin\theta=\frac{y}{\rho}$$
-
-These two conditions pin down $\theta$ unambiguously, since the signs of $\cos\theta$ and $\sin\theta$ identify the quadrant and resolve the ambiguity left by the tangent alone.
-
-If $Q=O$, then $\rho=0$. The angular coordinate is then irrelevant, because every ray from the pole passes through the origin and the angle carries no geometric meaning. The origin is written as:
-
-$$O=(0,\theta)\quad\forall\ \theta$$
-
-Angular information collapses when the radial distance vanishes.
-
-## Non-uniqueness of polar representation
-
-Polar coordinates are not unique. For every integer $k$ we have:
-
-$$(\rho,\theta)=(\rho,\theta+2\pi k)$$
-
-The same geometric point is also represented by changing the sign of the radial coordinate while adding $\pi$ to the angular coordinate. Reversing the direction of the radial segment and rotating it by half a turn leaves the endpoint unchanged, so:
-
-$$(\rho,\theta)=(-\rho,\theta+\pi)$$
-
-Infinitely many pairs therefore represent the same point. A canonical representation is obtained by imposing:
-
-$$\rho\ge 0,\qquad\theta\in[0,2\pi)$$
-
-This non-uniqueness follows from the rotational symmetry of the plane, since angles are periodic and directions can be traversed in opposite orientations.
-
-## Example 1
-
-We work through a complete conversion from Cartesian to polar coordinates. The chosen point lies in the second quadrant, where the ambiguity of the tangent becomes relevant and must be resolved explicitly. Consider the point:
-
-$$(x,y)=(-3,\ \sqrt{3})$$
-
-We first compute the radial coordinate. Applying the Pythagorean relation:
-
-$$\rho=\sqrt{(-3)^2+(\sqrt{3})^2}=\sqrt{9+3}=2\sqrt{3}$$
-
-We then compute the angular coordinate. The tangent of $\theta$ is:
-
-$$\tan\theta=\frac{\sqrt{3}}{-3}=-\frac{\sqrt{3}}{3}$$
-
-This [equation](../equations/) admits two solutions in $[0,2\pi)$, differing by $\pi$. To select the correct one, we observe that the point has $x<0$ and $y>0$, placing it in the second quadrant. The angle consistent with this quadrant is:
-
-$$\theta=\frac{5\pi}{6}$$
-
-We verify this directly:
-
-$$\cos\frac{5\pi}{6}=-\frac{\sqrt{3}}{2}<0$$
-
-$$\sin\frac{5\pi}{6}=\frac{1}{2}>0$$
-
-These signs match those of $x$ and $y$ respectively. One polar representation of the point is:
-
-$$\left(2\sqrt{3},\ \frac{5\pi}{6}\right)$$
-
-## Example 2
-
-The conversion from polar to Cartesian coordinates is more direct, since it requires no quadrant analysis. We choose a point whose polar form is clean but whose Cartesian form is not obvious, so the calculation is worth carrying out in full. Consider the point given in polar coordinates by:
-
-$$\left(\sqrt{6},\ \frac{7\pi}{4}\right)$$
-
-The angle $\frac{7\pi}{4}$ lies in the fourth quadrant, just short of a full rotation. We apply the transformation formulas directly:
-
-$$x=\rho\cos\theta=\sqrt{6}\cos\frac{7\pi}{4}$$
-
-Recalling that $\cos\frac{7\pi}{4}=\frac{\sqrt{2}}{2}$, we obtain:
-
-$$x=\sqrt{6}\cdot\frac{\sqrt{2}}{2}=\frac{\sqrt{12}}{2}=\frac{2\sqrt{3}}{2}=\sqrt{3}$$
-
-For the vertical component:
-
-$$y=\rho\sin\theta=\sqrt{6}\sin\frac{7\pi}{4}$$
-
-Since $\sin\frac{7\pi}{4}=-\frac{\sqrt{2}}{2}$, the same calculation gives:
-
-$$y=\sqrt{6}\cdot\left(-\frac{\sqrt{2}}{2}\right)=-\sqrt{3}$$
-
-> The angle $\frac{7\pi}{4}$ lies in the fourth quadrant and can be written as $2\pi-\frac{\pi}{4}$. The sine is negative in the fourth quadrant and has the same absolute value as the [reference angle](../reduction-formulas-and-reference-angles/) $\frac{\pi}{4}$, so $\sin\frac{7\pi}{4}=-\frac{\sqrt{2}}{2}$
-
-The Cartesian representation of the point is:
-
-$$(x,y)=\left(\sqrt{3},\ -\sqrt{3}\right)$$
-
-## Canonical representation and bijectivity
-
-The non-uniqueness of polar coordinates raises a natural question. Although many pairs $(\rho,\theta)$ represent the same point, can we choose a single preferred representative? This is possible once we restrict the range of the coordinates suitably. Consider the correspondence $f$ that assigns to every point $Q\neq O$ the pair $(\rho,\theta)$ satisfying:
-
-$$\rho>0,\qquad\theta\in[0,2\pi)$$
-
-With these restrictions, each point of the punctured plane $\mathbb{R}^2\setminus\{O\}$ determines exactly one such pair, and each admissible pair determines exactly one point. The map $f$ is a [bijection](../inverse-function/) between the punctured plane and the half-open strip $(0,+\infty)\times[0,2\pi)$.
-
-To see why injectivity holds, take two distinct points $Q$ and $Q'$, neither equal to $O$. Each determines a unique ray from the pole.
-
-+ If these rays differ, they form different angles with the polar axis, so the angular coordinates differ.
-+ If the two points lie on the same ray, they sit at different distances from the pole, so the radial coordinates differ.
-
-In either case the associated pairs cannot coincide.
+Note that if we identify the Cartesian plane with the complex plane, equations $(4)$ allow us to write the [complex number](../complex-numbers/) $z=x+iy$ in both [trigonometric](../complex-numbers-trigonometric-form/) and [exponential form](../complex-numbers-exponential-form/).
 
 - - -
 
-The reverse implication follows by reversing the construction. Given any pair $(\rho,\theta)$ with $\rho>0$ and $\theta\in[0,2\pi)$, we take the ray forming angle $\theta$ with the polar axis and mark on it the point at distance $\rho$ from the pole. This produces a unique point $Q\neq O$, mapped back to the original pair. No ambiguity remains once $\rho$ is required to be strictly positive.
+We now examine why several pairs of polar coordinates can represent the same point in the plane and how to select a single pair for each point. We begin by showing that adding a whole number of turns to the angular coordinate of $Q$ leaves the ray $OQ$ unchanged. If we use $\sim$ to denote the relation between two pairs of polar coordinates that represent the same point, then for every $k\in\mathbb{Z}$ we have:
 
-- - -
-
-The origin is treated separately. When $\rho=0$ every ray from the pole passes through the same point, so including the origin in the domain would break injectivity. Its coordinates are written as $(0,\theta)$ for arbitrary $\theta$, with the understanding that the angular component carries no geometric information in this degenerate case.
-
-## Polar coordinates in space
-
-Polar coordinates extend to three dimensions through a radial distance and two angular parameters. Let $O$ be the origin of a Cartesian reference frame in space. For a point $Q$ with Cartesian coordinates $(x,y,z)$, we denote by $\rho$ the Euclidean distance from the origin:
-
-$$\rho=\sqrt{x^2+y^2+z^2}$$
-
-To describe the direction of $Q$, we proceed in two steps.
-
-+ We project $Q$ orthogonally onto the plane $XY$ and denote by $\theta$ the polar angle of this projection with respect to the positive $x$-axis.
-+ We introduce an angle $\psi$, measured from the positive $z$-axis to the segment $OQ$.
-
-![IMG. 2](svg/polar-coordinates-2.svg)
-
-The triple $(\rho,\theta,\psi)$ gives a radial and angular description of the point in space, where $\rho$ is the radial distance, $\theta$ the azimuthal angle in the $XY$-plane, and $\psi$ the zenith measured from the positive $z$-axis. From the [right-triangle relations](../right-triangle-trigonometry/) in the associated geometry:
-
-$$
+$$ \tag{5}
 \begin{align}
-x &= \rho\sin\psi\cos\theta \\[6pt]
-y &= \rho\sin\psi\sin\theta \\[6pt]
-z &= \rho\cos\psi
+(\rho,\theta) &\sim (\rho,\theta+2k\pi)
 \end{align}
 $$
 
-The Cartesian coordinates are recovered by decomposing the segment $OQ$ into a vertical component of length $\rho\cos\psi$ and a horizontal component of length $\rho\sin\psi$, the latter resolved in the plane through the planar polar relations. This coordinate system suits problems with spherical symmetry, where distance from the origin matters more than alignment with the coordinate axes.
+To remove the ambiguity in $(5)$ we can choose coordinates that satisfy the following conditions:
 
-## Integration in polar coordinates
+$$ \tag{6}
+\begin{align}
+\rho &\gt 0 \\[6pt]
+0 &\leq\theta\lt 2\pi
+\end{align}
+$$
 
-Polar coordinates are useful for [integration](../definite-integrals/) over planar regions with radial symmetry. When a region is described by distance from the origin and angular spread, Cartesian coordinates may obscure its structure. In polar coordinates the elementary area element is not the product of two independent differentials. A small region determined by variations $d\rho$ and $d\theta$ has area:
+Under conditions $(6),$ each point in the plane other than the pole corresponds to exactly one pair of polar coordinates $(\rho,\theta)$ and, conversely, each pair satisfying these conditions determines exactly one point in the plane. Indeed, each point other than the pole determines a unique ray starting at $O$ and a unique distance from $O.$ Conversely, on each ray there is exactly one point at the given distance.
 
-$$dA=\rho\ d\rho\ d\theta$$
+- - -
 
-The extra factor $\rho$ arises because circular arcs grow in length proportionally to the distance from the origin. A double integral over a region $D$ is rewritten as:
+As an example, let us find the polar coordinates of the point $Q(-3,\sqrt{3}).$ Applying $(1)$ and $(3)$ gives:
 
-$$\iint_D f(x,y)\ dx\ dy=\iint_{D'} f(\rho\cos\theta,\rho\sin\theta)\ \rho\ d\rho\ d\theta$$
+$$ \tag{7}
+\begin{align}
+\rho &= \sqrt{(-3)^2+(\sqrt{3})^2}=2\sqrt{3} \\[6pt]
+\tan\theta &= -\frac{\sqrt{3}}{3}
+\end{align}
+$$
 
-where $D'$ is the corresponding region in the $(\rho,\theta)$-plane. This transformation simplifies computations when the geometry of the problem is expressed in radial terms.
+From the second equation in $(7)$ we obtain:
+
+$$\beta=\arctan(-\sqrt{3}/3)=-\pi/6$$
+
+Since $x\lt 0$ and $y\gt 0,$ the point lies in the second quadrant, so we add $\pi$ to $\beta$ to obtain $\theta=5\pi/6.$ The polar coordinates of $Q$ are therefore:
+
+$$Q = (2\sqrt{3},5\pi/6)$$
+
+We now find the Cartesian coordinates of the point with polar coordinates $(\sqrt{6},7\pi/4).$ Since $7\pi/4=2\pi-\pi/4,$ the cosine and sine of the angle have the same absolute value. In the fourth quadrant the cosine is positive and the sine is negative, so substituting these values into $(4)$ gives:
+
+$$ \tag{8}
+\begin{align}
+x &= \sqrt{6}\cos\frac{7\pi}{4}=\sqrt{6}\frac{\sqrt{2}}{2}=\sqrt{3} \\[6pt]
+y &= \sqrt{6}\sin\frac{7\pi}{4}=-\sqrt{6}\frac{\sqrt{2}}{2}=-\sqrt{3}
+\end{align}
+$$
+
+Thus, from $(8)$ we obtain the following Cartesian coordinates for the point $Q$:
+
+$$Q = (\sqrt{3},-\sqrt{3})$$
+
+## Distance between two points in polar coordinates
+
+We now consider how to find the distance between two points given their polar coordinates:
+
+$$
+\begin{align}
+P_1 &=(\rho_1,\theta_1) \\[6pt]
+P_2 &=(\rho_2,\theta_2)
+\end{align}
+$$
+
+Suppose first that $O,$ $P_1$ and $P_2$ are not collinear, so that in the triangle $OP_1P_2$ we know the lengths $\rho_1$ and $\rho_2$ of the two sides that meet at the pole.
+
+![IMG. 3](svg/polar-coordinates-5.svg)
+
+The grey arc marks the angle $\theta_2-\theta_1$ between the two rays. The side opposite this angle is the line segment $P_1P_2,$ whose length $d$ is the distance we seek. Since the interior angle at $O$ has the same cosine as the difference $\theta_2-\theta_1$ (the cosine is an [even function](../even-and-odd-functions/) with period $2\pi$), applying the [law of cosines](../law-of-cosines/) to the side opposite this angle gives:
+
+$$ \tag{10}
+\begin{align}
+d(P_1,P_2) &= \sqrt{\rho_1^2+\rho_2^2-2\rho_1\rho_2\cos(\theta_2-\theta_1)}
+\end{align}
+$$
+
+As an example, let us calculate the distance between two points $P_1$ and $P_2$ with the following polar coordinates:
+
+$$ \tag{11}
+\begin{align}
+P_1 &= \left(8,\frac{\pi}{12}\right) \\[6pt]
+P_2 &= \left(5,\frac{5\pi}{12}\right)
+\end{align}
+$$
+
+From $(11)$ we find that the angle between the rays $OP_1$ and $OP_2$ measures $5\pi/12-\pi/12=\pi/3$ and, since $\cos(\pi/3)=1/2,$ applying $(10)$ gives:
+
+$$
+\begin{align}
+d(P_1,P_2) &= \sqrt{8^2+5^2-2\cdot 8\cdot 5\cos\frac{\pi}{3}} \\[6pt]
+&= \sqrt{64+25-40} \\[6pt]
+&= \sqrt{49}=7
+\end{align}
+$$
+
+The distance between $P_1$ and $P_2$ is therefore $7.$
+
+## Polar equations and loci
+
+So far we have used polar coordinates to locate a point in the plane, but we can also use them to describe a locus, that is, the set of points in the plane whose polar coordinates satisfy a given equation. We begin with the simplest cases, in which one coordinate remains constant while the other varies. We first fix $\rho=R,$ where $R\gt 0,$ and let $\theta$ vary from $0$ to $2\pi,$ obtaining all points at a distance $R$ from the pole, that is, the [circle](../circle/) with centre $O$ and radius $R.$ If instead we fix $\theta=\theta_0$ and let $\rho$ vary from $0$ to $+\infty,$ we obtain the ray starting at $O$ that makes an angle $\theta_0$ with the polar axis. By drawing circles centred at $O$ with equally spaced radii and rays from $O$ at equal angular intervals, we obtain the following polar grid:
+
+![IMG. 4](svg/polar-coordinates-3.svg)
+
+In the figure, the radii of successive circles differ by one unit and the angle between successive rays is $\pi/4.$ The point $Q$ lies on the third circle out from the pole and on the first ray we encounter as we rotate the polar axis anticlockwise, so its polar coordinates are $(3,\pi/4).$ More generally, a polar equation describes the locus of points for which at least one pair of polar coordinates satisfies the equation and takes the following form:
+
+$$F(\rho,\theta)=0$$
+
+When we can write the equation in the form $\rho=f(\theta),$ for each angle in the domain of $f$ for which $f(\theta)\geq 0,$ the value of $f(\theta)$ gives the distance from the pole to the point on the curve along the corresponding ray. For example, since $x=\rho\cos\theta,$ the polar equation $\rho\cos\theta=3$ describes the [line](../lines/) with Cartesian equation $x=3.$
+
+We now consider how to identify the locus described by the polar equation $\rho=2R\cos\theta,$ where $R\gt 0.$ To show that this locus is a circle and find its centre and radius, we rewrite the equation in Cartesian coordinates using $(4)$ and obtain:
+
+$$ \tag{12}
+\begin{align}
+\rho^2 &= 2R\rho\cos\theta \\[6pt]
+x^2+y^2 &= 2Rx \\[6pt]
+(x-R)^2+y^2 &= R^2
+\end{align}
+$$
+
+Equation $(12)$ thus gives the circle with centre $(R,0)$ and radius $R.$
+
+## Summary
+
+[class="entry-summary"]
+- **Radial coordinate** $\displaystyle \rho=\sqrt{x^2+y^2}$
+- **Angular coordinate** $\displaystyle \cos\theta=\frac{x}{\rho},\quad \sin\theta=\frac{y}{\rho}$ for $\rho\gt 0$
+- **Cartesian coordinates** $x=\rho\cos\theta,\quad y=\rho\sin\theta$
+- **Distance between two points** $\displaystyle d(P_1,P_2)=\sqrt{\rho_1^2+\rho_2^2-2\rho_1\rho_2\cos(\theta_2-\theta_1)}$
+[/class]
