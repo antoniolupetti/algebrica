@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="304px" height="225px" viewBox="0 0 304 225" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 29</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(1.000000, 0.000000)">
+            <path d="M0,192.5 L302.5,192.5 M294.5,188 L302.5,192.5 L294.5,197 M26.5,224 L26.5,32.5 M22,40.5 L26.5,32.5 L31,40.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M93.5,49.5 L106.9,20.9 M253.5,140.5 L292.79,131.5" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <path d="M80.1113,180.219 C76.3314307,163.718425 65.1637732,149.877662 49.8349,142.6956" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="9" y="212">O</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="295" y="212">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="2" y="42">y</tspan>
+            </text>
+            <polyline stroke="#312f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="187.710149 103.082022 93.5 49.5 26.5 192.5 253.5 140.5 200.875478 110.569803"></polyline>
+            <line x1="193.5" y1="33" x2="193.5" y2="89" stroke="#BEB8B7" stroke-linecap="round"></line>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="26.5" cy="192.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="253.5" cy="140.5" r="2.5"></circle>
+            <circle fill="#312f2f" fill-rule="nonzero" cx="93.5" cy="49.5" r="2.5"></circle>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="256" y="157">P₁</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="72" y="46">P₂</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="147" y="180">ρ₁</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="39" y="119">ρ₂</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="190" y="111">d</tspan>
+            </text>
+            <text fill="#312f2f" fill-rule="nonzero" font-size="13" font-weight="normal">
+                <tspan x="81" y="139">θ₂ − θ₁</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="136" y="10">The side opposite the angle at O</tspan>
+            </text>
+            <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
+                <tspan x="136" y="23">has length d = |P₁P₂|.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
