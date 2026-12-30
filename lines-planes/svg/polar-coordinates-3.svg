@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="329px" height="390px" viewBox="0 0 329 390" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 29</title>
+    <g id="NEW---Lines,-Planes,-Conic-Section" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-29">
+            <line x1="196.5" y1="43" x2="196.5" y2="99" id="Path" stroke="#BABABA" stroke-linecap="round"></line>
+            <text id="Each-circle-correspo" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+                <tspan x="122" y="10">Each circle corresponds to a constant </tspan>
+                <tspan x="122" y="23">radial coordinate, and each ray to a </tspan>
+                <tspan x="122" y="36">constant angular coordinate.</tspan>
+            </text>
+            <path d="M151,262 C168.673112,262 183,247.673112 183,230 C183,212.326888 168.673112,198 151,198 C133.326888,198 119,212.326888 119,230 C119,247.673112 133.326888,262 151,262 Z" id="Oval" stroke="#BEB8B7" stroke-dasharray="4"></path>
+            <path d="M151,294 C186.346224,294 215,265.346224 215,230 C215,194.653776 186.346224,166 151,166 C115.653776,166 87,194.653776 87,230 C87,265.346224 115.653776,294 151,294 Z" id="Oval" stroke="#BEB8B7" stroke-dasharray="4"></path>
+            <path d="M151,326 C204.019336,326 247,283.019336 247,230 C247,176.980664 204.019336,134 151,134 C97.980664,134 55,176.980664 55,230 C55,283.019336 97.980664,326 151,326 Z" id="Oval" stroke="#312F2F" stroke-width="1.5" stroke-dasharray="4"></path>
+            <path d="M151,358 C221.692448,358 279,300.692448 279,230 C279,159.307552 221.692448,102 151,102 C80.307552,102 23,159.307552 23,230 C23,300.692448 80.307552,358 151,358 Z" id="Oval" stroke="#BEB8B7" stroke-dasharray="4"></path>
+            <line x1="13" y1="230" x2="151" y2="230" id="Path" stroke="#BEB8B7"></line>
+            <line x1="151" y1="92" x2="151" y2="368" id="Path" stroke="#BEB8B7"></line>
+            <line x1="53" y1="132" x2="249" y2="328" id="Path" stroke="#BEB8B7"></line>
+            <line x1="53" y1="328" x2="151" y2="230" id="Path" stroke="#BEB8B7"></line>
+            <polyline id="Path" stroke="#312F2F" stroke-width="1.5" points="249 132 151 230 293 230"></polyline>
+            <polyline id="Path" stroke="#312F2F" stroke-width="1.5" points="285 226 293 230 285 234"></polyline>
+            <circle id="Oval" fill="#312F2F" fill-rule="nonzero" cx="151" cy="230" r="2.5"></circle>
+            <circle id="Oval" stroke="#F4EFEE" stroke-width="1.5" fill="#312F2F" fill-rule="nonzero" cx="218.88225" cy="162.11775" r="4"></circle>
+            <text id="Q" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica-Oblique, Helvetica" font-size="12" font-style="italic" font-weight="normal">
+                <tspan x="212" y="150">Q</tspan>
+            </text>
+            <text id="O" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica-Oblique, Helvetica" font-size="12" font-style="italic" font-weight="normal">
+                <tspan x="132" y="242">O</tspan>
+            </text>
+            <text id="1" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="176" y="245">1</tspan>
+            </text>
+            <text id="2" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="207" y="245">2</tspan>
+            </text>
+            <text id="3" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="239" y="245">3</tspan>
+            </text>
+            <text id="4" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="271" y="245">4</tspan>
+            </text>
+            <text id="0" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="306" y="235">0</tspan>
+            </text>
+            <text id="π/4" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="256" y="127">π/4</tspan>
+            </text>
+            <text id="π/2" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="144" y="84">π/2</tspan>
+            </text>
+            <text id="3π/4" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="37" y="125">3π/4</tspan>
+            </text>
+            <text id="π" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="0" y="235">π</tspan>
+            </text>
+            <text id="5π/4" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="37" y="346">5π/4</tspan>
+            </text>
+            <text id="3π/2" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="140" y="387">3π/2</tspan>
+            </text>
+            <text id="7π/4" fill="#312F2F" fill-rule="nonzero" font-family="Helvetica" font-size="12" font-weight="normal">
+                <tspan x="244" y="343">7π/4</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

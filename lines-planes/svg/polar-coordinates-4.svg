@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="220px" height="226px" viewBox="0 0 220 226" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 25</title>
+    <g id="NEW---Lines,-Planes,-Conic-Section" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-25">
+            <line x1="95.5" y1="35" x2="95.5" y2="91" id="Path" stroke="#BABABA" stroke-linecap="round"></line>
+            <polygon id="Path" fill="#BABABA" fill-rule="nonzero" points="26.6809184 29.5 27.1167062 30.2747338 31.6167062 38.2747338 31.8618368 38.7105216 30.9902613 39.2007828 30.7451306 38.764995 27.1809184 32.4270554 27.1809184 225.519864 26.1809184 225.519864 26.1809184 32.4270554 22.6167062 38.764995 22.3715755 39.2007828 21.5 38.7105216 21.7451306 38.2747338 26.2451306 30.2747338"></polygon>
+            <polygon id="Path" fill="#BABABA" fill-rule="nonzero" points="198.334079 184.319082 198.626761 184.564212 203.999678 189.064212 204.52 189.5 203.999678 189.935788 198.626761 194.435788 198.334079 194.680918 198.004813 193.809343 198.297494 193.564212 202.554275 189.999191 0 190 0 189 202.551589 188.999191 198.297494 185.435788 198.004813 185.190657"></polygon>
+            <text id="O" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="9.5" y="209">O</tspan>
+            </text>
+            <text id="x" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="198" y="209">x</tspan>
+            </text>
+            <text id="y" fill="#BABABA" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="3" y="39">y</tspan>
+            </text>
+            <polyline id="Path" stroke="#333333" stroke-width="2" stroke-linecap="round" points="27.5 77.5 27.5 189.5 139.5 189.5"></polyline>
+            <path d="M139,189.5 C139,127.644108 88.855892,77.5 27,77.5" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>
+            <path d="M106.196,110.304 C95.7960011,99.9037214 83.4493556,91.6537089 69.861,86.025" id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round"></path>
+            <polyline id="Path" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round" points="78.97 85.15 69.861 86.025 75.53 93.46"></polyline>
+            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="27" cy="189.5" r="2.5"></circle>
+            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="139" cy="189.5" r="2.5"></circle>
+            <circle id="Oval" fill="#333333" fill-rule="nonzero" cx="27" cy="77.5" r="2.5"></circle>
+            <text id="A" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="134.5" y="209">A</tspan>
+            </text>
+            <text id="B" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="9.5" y="81">B</tspan>
+            </text>
+            <text id="π/2" fill="#333333" fill-rule="nonzero" font-family="Helvetica" font-size="13" font-weight="normal">
+                <tspan x="59.5" y="147">π/2</tspan>
+            </text>
+            <text id="Every-point-on-the-arc-AB-is-at" fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+                <tspan x="71.5" y="10">Every point on the arc AB is at</tspan>
+            </text>
+            <text id="the-same-distance-from-O." fill="#636363" fill-rule="nonzero" font-family="Helvetica" font-size="11" font-weight="normal">
+                <tspan x="71.5" y="23">the same distance from O.</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
