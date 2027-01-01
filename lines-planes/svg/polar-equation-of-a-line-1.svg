@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="315px" height="352px" viewBox="0 0 315 352" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>polar-equation-of-a-line-1</title>
+    <defs>
+        <polygon id="path-1" points="0 216 282 216 282 0 117 0"></polygon>
+    </defs>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <g transform="translate(52.000000, 0.000000)" fill="#636060" fill-rule="nonzero" font-size="12" font-weight="normal">
+                <text>
+                    <tspan x="0" y="11">As P moves along r, its orthogonal projection</tspan>
+                </text>
+                <text>
+                    <tspan x="0" y="26">onto the line OH remains fixed at H.</tspan>
+                </text>
+            </g>
+            <line x1="150.5" y1="34" x2="150.5" y2="87" stroke="#BEB8B7"></line>
+            <path d="M0,321.5 L312,321.5 M304,317 L312,321 L304,325 M30.5,351 L30.5,85 M26,93 L30,85 L34,93" stroke="#BEB8B7"></path>
+            <g transform="translate(30.000000, 105.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g></g>
+                <g stroke-dasharray="4" mask="url(#mask-2)" stroke="#BEB8B7">
+                    <g transform="translate(-110.500000, 105.500000)">
+                        <path d="M110.5,163 C139.494949,163 163,139.494949 163,110.5 C163,81.5050506 139.494949,58 110.5,58 C81.5050506,58 58,81.5050506 58,110.5 C58,139.494949 81.5050506,163 110.5,163 Z"></path>
+                        <path d="M110.5,221 C171.527465,221 221,171.527465 221,110.5 C221,49.4725351 171.527465,0 110.5,0 C49.4725351,0 0,49.4725351 0,110.5 C0,171.527465 49.4725351,221 110.5,221 Z"></path>
+                    </g>
+                </g>
+            </g>
+            <line x1="137" y1="85" x2="270" y2="351" stroke="#312F2F"></line>
+            <path d="M147,105 L114.211467,165.532676 M101.936105,188.194883 L30,321 L162.436755,254.781622 M175.673175,248.163413 L210,231" stroke="#312F2F"></path>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="30" cy="321" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="147" cy="105" r="2.5"></circle>
+            <circle fill="#312F2F" fill-rule="nonzero" cx="210" cy="231" r="2.5"></circle>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="308" y="340">x</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="12" y="94">y</tspan>
+            </text>
+            <text fill="#BEB8B7" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="15" y="340">O</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="163" y="107">P</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="225" y="232">H</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="261" y="298">r</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="104" y="179">ρ</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="166" y="255">p</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="105" y="308">α</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="152" y="302">θ</tspan>
+            </text>
+            <text fill="#312F2F" fill-rule="nonzero" font-size="14" font-weight="normal">
+                <tspan x="95" y="249">θ − α</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
